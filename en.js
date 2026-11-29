@@ -34,7 +34,7 @@ sl38:"Car detailing website — from 15 000 ₽", sl39:"Medical centre website �
     ctc0:"Not a fan of forms —",
     "ey-p":"Pricing", "pr-h":"Prices known<br>before we talk",
     "pr-calc":"Got your own task? <a href=\"/kalkulyator-stoimosti-sayta.html\" style=\"color:#fff;text-decoration:underline;text-underline-offset:3px\">Estimate it in the calculator</a> \u2014 site type, pages and features, total instantly.","pr-l":"Every site comes in three levels: Start, Standard and Premium. They differ in scope, not quality — the design is custom at every level. Amounts and timelines below.",
-    "pr-l2":"Need something separate — the full 54-service list is below. Starting prices; the exact number comes after a short brief.",
+    "pr-l2":"Need something separate — the full service list is below. Starting prices; the exact number comes after a short brief. Minimum order is 8,000 ₽: hourly work and single slides are billed from that amount.",
     "cm-h":"What people compare us to",
     cm1b:"Site builder", cm1p:"from 20,000 ₽",
     cm1s:"A 10,900 ₽ template plus 490–800 ₽ a month: over 20,000 ₽ in a year and a half, and the payments never stop. The site lives on their platform — stop paying and it goes dark.",
