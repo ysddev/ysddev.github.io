@@ -401,6 +401,12 @@ faq=[
 ]),
 ]
 
+import re as _re, os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+from articles2 import MORE
+ARTICLES += MORE
+
 for _a in ARTICLES:
     for _k in ('body', 'short', 'lead'):
         _a[_k] = _a[_k].replace("' + NB + '", NB)
+        _a[_k] = _re.sub(r'(\d) (\d{3})(?!\d)', lambda m: m.group(1) + NB + m.group(2), _a[_k])
