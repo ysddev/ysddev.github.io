@@ -63,7 +63,11 @@
 .hwall img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:10px;border:1px solid rgba(255,255,255,.14);background:#0b0b0c;opacity:0;transition:opacity 1.2s;filter:grayscale(.25) brightness(.62)}
 .hwall img.ok{opacity:1}
 @keyframes hwup{from{transform:translateY(0)}to{transform:translateY(-50%)}}
-@media (min-width:1180px){.hwall.on{display:block}}
+.hwall.on{display:block}
+.hwall.bg{-webkit-mask-image:none;mask-image:none}
+.hwall.bg img{filter:grayscale(.35) brightness(.45) blur(1px)}
+.hwall.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5) 0,rgba(0,0,0,.7) 40%,rgba(0,0,0,.8) 100%)}
+.hwall.bg .hin{gap:12px}.hwall.bg .hcol{gap:12px}
 .hwall.two .hcol:nth-child(3){display:none}
 @media (prefers-reduced-motion:reduce){.hwall .hcol{animation:none}}
 
@@ -1337,8 +1341,16 @@ function textRight(el){
 }
 function place(){
   if (!built) return;
-  if (!mq.matches) { w.classList.remove("on"); return; }
   var wrap = hero.querySelector(".wrap"), h1 = wrap.querySelector("h1"), rot = document.getElementById("rot");
+  if (!mq.matches) {
+    // 01.12 владелец: на телефоне справа места нет — работы идут фоном за текстом, приглушённые, текст читается
+    var hb = hero.getBoundingClientRect(), cta = wrap.querySelector(".cta");
+    var bot = cta ? cta.getBoundingClientRect().bottom - hb.top + 40 : 900;
+    w.style.left = "0px"; w.style.width = hb.width + "px"; w.style.height = Math.min(Math.max(bot, 520), 1400) + "px";
+    w.classList.add("bg"); w.classList.toggle("two", hb.width < 560); w.classList.add("on");
+    return;
+  }
+  w.classList.remove("bg");
   var hr = hero.getBoundingClientRect(), right = 0;
   if (h1 && rot) {
     var h1r = h1.getBoundingClientRect(), cl = h1.cloneNode(true);
@@ -1367,14 +1379,14 @@ function place(){
   w.classList.add("on");
 }
 function build(){
-  if (built || !mq.matches) { place(); return; } built = true;
+  if (built) { place(); return; } built = true;
   var hin = w.querySelector(".hin");
   w.dataset.f.split("|").forEach(function(col){
     var d = document.createElement("div"); d.className = "hcol";
     var fs = col.split(","); fs = fs.concat(fs);
     fs.forEach(function(f){
       var im = new Image(); im.alt = ""; im.decoding = "async"; im.loading = "lazy";
-      im.sizes = "300px"; im.srcset = "/img/" + f + "-400.webp 400w, /img/" + f + "-800.webp 800w"; im.src = "/img/" + f + "-400.webp";
+      im.sizes = mq.matches ? "300px" : "180px"; im.srcset = "/img/" + f + "-400.webp 400w, /img/" + f + "-800.webp 800w"; im.src = "/img/" + f + "-400.webp";
       im.onload = function(){ im.classList.add("ok"); };
       d.appendChild(im);
     });
