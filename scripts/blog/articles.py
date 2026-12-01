@@ -405,6 +405,10 @@ import re as _re, os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from articles2 import MORE
 ARTICLES += MORE
+from articles3 import MORE3
+from articles4 import MORE4
+NEW_SLUGS = [a['slug'] for a in MORE3 + MORE4]
+ARTICLES += MORE3 + MORE4
 
 for _a in ARTICLES:
     for _k in ('body', 'short', 'lead'):
