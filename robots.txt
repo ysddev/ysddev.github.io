@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Clean-param: etext&yclid&ysclid&utm_source&utm_medium&utm_campaign&utm_content&utm_term&from&_openstat /
 
 Sitemap: https://ysddev.com/sitemap.xml
 Host: ysddev.com
