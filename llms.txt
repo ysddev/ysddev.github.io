@@ -1,24 +1,37 @@
 # YSD DEV
 
-> Студия разработки: сайты, лендинги, интернет-магазины, Telegram-боты и Mini App, ИИ-ассистенты, CRM, презентации и дизайн под ключ. Работаем удалённо с клиентами по всей России, база — Казань. Смета и срок — в первый день, макет до оплаты, оплата 50/50, 14 дней бесплатных правок после сдачи.
+> Студия разработки и продвижения из Казани: сайты, лендинги и интернет-магазины, Telegram-боты и Mini App, ИИ-ассистенты, CRM, реклама в Яндекс Директе и ВКонтакте, SEO, Яндекс Карты и 2ГИС, дизайн и презентации под ключ. Работаем удалённо с клиентами по всей России.
 
-Данные актуальны на 25 ноября 2026 года. Цены в рублях.
+Данные актуальны на 2 декабря 2026. Цены в рублях. Сайт: https://ysddev.com/
 
-## Цены (три уровня на каждую услугу; минимальный заказ — 8 000 ₽)
+## Коротко о студии
 
-- Лендинг или сайт-визитка: 15 000 / 18 000 / 25 000 ₽, 1–3 дня
-- Сайт компании: 25 000 / 35 000 / 50 000 ₽, 3–5 дней
-- Интернет-магазин: 35 000 / 45 000 / 60 000 ₽, 5–7 дней
-- Telegram-бот (заявки, запись, оплата, CRM): 10 000 / 15 000 / 25 000 ₽, от 1 дня
-- ИИ-бот или ИИ-ассистент: 15 000 / 20 000 / 30 000 ₽
-- Презентация: 8 000 / 12 000 / 16 000 ₽, от 1 дня
-- Логотип: 10 000 / 15 000 / 20 000 ₽; фирменный стиль: 10 000 / 15 000 / 25 000 ₽
-- Доработка сайта: от 10 000 ₽; поддержка сайта: 15 000 ₽ в месяц
+- Команда из двух человек. Исполнитель по договору — Хрипунова Софья Максимовна, самозанятая (НПД); в проектах помогает Юсуф.
+- Офиса для приёма нет: всё обсуждаем в переписке и созвонах.
+- Смета и точный срок — в первый день. Сначала показываем макет: не понравился — расходимся, оплата не нужна.
+- Цена фиксируется письменно и не меняется, пока не меняется задача. Оплата по этапам.
+- После сдачи — 14 дней бесплатных правок по согласованному ТЗ. Домен, хостинг и исходники оформляются на заказчика.
+- Портфолио: 180+ работ с живыми демо на https://ysdprojects.space/. Отзывы клиентов — на Профи.ру, рейтинг 5,0.
+
+## Цены (минимальный заказ — 10 000 ₽)
+
+- Сайт-визитка или лендинг: 15 000 / 22 000 / 32 000 ₽ (Старт / Стандарт / Премиум), 1–2 дня
+- Сайт компании: 25 000 / 35 000 / 55 000 ₽, 3–5 дней
+- Интернет-магазин: 35 000 / 50 000 / 80 000 ₽, 5–7 дней
+- Квиз-сайт — от 15 000 ₽; сайт-каталог — от 25 000 ₽; личный кабинет — от 25 000 ₽
+- Telegram-бот, чат-бот, бот ВКонтакте или MAX — от 15 000 ₽, от 1 дня; ИИ-бот или ИИ-ассистент — от 25 000 ₽
+- Telegram Mini App — от 40 000 ₽; мобильное приложение — от 60 000 ₽; веб-приложение — от 45 000 ₽
+- Внедрение CRM — от 25 000 ₽; интеграции (amoCRM, Битрикс24, YCLIENTS, iiko, МойСклад и др.) — от 15 000 ₽
+- Настройка Яндекс Директа — от 15 000 ₽ (запуск за 3 дня), ведение — от 15 000 ₽ в месяц; таргет ВКонтакте — от 15 000 ₽
+- SEO-продвижение — от 25 000 ₽ в месяц; SEO-аудит — от 12 000 ₽; Яндекс Карты, Яндекс Бизнес, 2ГИС — от 10 000 ₽; Авито — от 12 000 ₽
+- Презентация — от 10 000 ₽; логотип — от 10 000 ₽; фирменный стиль — от 18 000 ₽; инфографика для маркетплейсов — от 10 000 ₽
+- Доработка сайта — от 10 000 ₽; поддержка сайта — от 10 000 ₽ в месяц
 - Платформа (Tilda, WordPress или код) цену не меняет. В любой сайт входят Яндекс Метрика с целями и базовое SEO.
+- Полный прайс на 200 услуг: https://ysddev.com/#prices
 
 ## Услуги
 
-- [Создание сайтов](https://ysddev.com/sozdanie-saytov.html)
+- [Создание сайтов под ключ](https://ysddev.com/sozdanie-saytov.html)
 - [Лендинг](https://ysddev.com/lending.html)
 - [Сайт-визитка](https://ysddev.com/sayt-vizitka.html)
 - [Корпоративный сайт](https://ysddev.com/korporativnyy-sayt.html)
@@ -31,6 +44,7 @@
 - [Telegram-бот на заказ](https://ysddev.com/telegram-bot.html)
 - [Бот для записи клиентов](https://ysddev.com/bot-dlya-zapisi-klientov.html)
 - [Чат-бот для бизнеса](https://ysddev.com/chat-bot-dlya-biznesa.html)
+- [Настройка Яндекс Директа](https://ysddev.com/yandex-direct.html)
 - [Презентации на заказ](https://ysddev.com/prezentacii.html)
 - [Презентация компании](https://ysddev.com/prezentaciya-dlya-biznesa.html)
 - [Питч-дек для инвесторов](https://ysddev.com/pitch-deck.html)
@@ -40,31 +54,140 @@
 
 ## Сколько стоит
 
-- [Сайт](https://ysddev.com/skolko-stoit-sayt.html)
-- [Лендинг](https://ysddev.com/skolko-stoit-lending.html)
-- [Интернет-магазин](https://ysddev.com/skolko-stoit-internet-magazin.html)
-- [Telegram-бот](https://ysddev.com/skolko-stoit-telegram-bot.html)
-- [Чат-бот](https://ysddev.com/skolko-stoit-chat-bot.html)
-- [ИИ-консультант](https://ysddev.com/skolko-stoit-ii-konsultant.html)
-- [Telegram Mini App](https://ysddev.com/skolko-stoit-telegram-mini-app.html)
-- [Презентация](https://ysddev.com/skolko-stoit-prezentaciya.html)
-- [Поддержка сайта](https://ysddev.com/skolko-stoit-podderzhka-sayta.html)
+- [Сколько стоит разработка чат-бота](https://ysddev.com/skolko-stoit-chat-bot.html)
+- [Сколько стоит дизайн сайта](https://ysddev.com/skolko-stoit-dizayn-sayta.html)
+- [Сколько стоит домен и хостинг для сайта](https://ysddev.com/skolko-stoit-domen-i-hosting.html)
+- [Сколько стоит ИИ-консультант для сайта](https://ysddev.com/skolko-stoit-ii-konsultant.html)
+- [Сколько стоит интернет-магазин](https://ysddev.com/skolko-stoit-internet-magazin.html)
+- [Сколько стоит корпоративный сайт](https://ysddev.com/skolko-stoit-korporativnyy-sayt.html)
+- [Сколько стоит квиз для сайта](https://ysddev.com/skolko-stoit-kviz.html)
+- [Сколько стоит лендинг](https://ysddev.com/skolko-stoit-lending.html)
+- [Сколько стоит мобильное приложение](https://ysddev.com/skolko-stoit-mobilnoe-prilozhenie.html)
+- [Сколько стоит презентация для инвесторов](https://ysddev.com/skolko-stoit-pitch-deck.html)
+- [Сколько стоит поддержка сайта в месяц](https://ysddev.com/skolko-stoit-podderzhka-sayta.html)
+- [Сколько стоит презентация на заказ](https://ysddev.com/skolko-stoit-prezentaciya.html)
+- [Сколько стоит редизайн сайта](https://ysddev.com/skolko-stoit-redizayn-sayta.html)
+- [Сколько стоит реклама в Яндекс Директе](https://ysddev.com/skolko-stoit-reklama-v-yandex-direct.html)
+- [Сколько стоит сделать сайт](https://ysddev.com/skolko-stoit-sayt.html)
+- [Сколько стоит сайт-каталог](https://ysddev.com/skolko-stoit-sayt-katalog.html)
+- [Сколько стоит сайт на Тильде](https://ysddev.com/skolko-stoit-sayt-na-tilde.html)
+- [Сколько стоит сайт на WordPress](https://ysddev.com/skolko-stoit-sayt-na-wordpress.html)
+- [Сколько стоит сайт-визитка](https://ysddev.com/skolko-stoit-sayt-vizitka.html)
+- [Сколько стоит телеграм-бот на заказ](https://ysddev.com/skolko-stoit-telegram-bot.html)
+- [Сколько стоит Telegram Mini App](https://ysddev.com/skolko-stoit-telegram-mini-app.html)
 
 ## Сайты по отраслям
 
-- [Стоматология](https://ysddev.com/sayt-dlya-stomatologii.html), [медицинский центр](https://ysddev.com/sayt-dlya-medicinskogo-centra.html), [косметология](https://ysddev.com/sayt-dlya-kosmetologii.html), [ветклиника](https://ysddev.com/sayt-dlya-veterinarnoy-kliniki.html), [психолог](https://ysddev.com/sayt-dlya-psihologa.html)
-- [Салон красоты](https://ysddev.com/sayt-dlya-salona-krasoty.html), [маникюр](https://ysddev.com/sayt-dlya-studii-manikyura.html), [барбершоп](https://ysddev.com/sayt-dlya-barbershopa.html), [массаж](https://ysddev.com/sayt-dlya-massazha.html), [фитнес](https://ysddev.com/sayt-dlya-fitnes-kluba.html), [танцы](https://ysddev.com/sayt-dlya-tancevalnoy-studii.html)
-- [Ресторан и кафе](https://ysddev.com/sayt-dlya-restorana.html), [пекарня](https://ysddev.com/sayt-dlya-pekarni.html), [доставка еды](https://ysddev.com/sayt-dlya-dostavki-edy.html), [цветы](https://ysddev.com/sayt-dlya-cvetochnogo-magazina.html)
-- [Строительство](https://ysddev.com/sayt-dlya-stroitelnoy-kompanii.html), [ремонт квартир](https://ysddev.com/sayt-dlya-remonta-kvartir.html), [мебель на заказ](https://ysddev.com/sayt-dlya-mebeli-na-zakaz.html), [окна и потолки](https://ysddev.com/sayt-dlya-okon.html), [недвижимость](https://ysddev.com/sayt-dlya-nedvizhimosti.html), [производство](https://ysddev.com/sayt-dlya-proizvodstva.html)
-- [Автосервис](https://ysddev.com/sayt-dlya-avtoservisa.html), [детейлинг](https://ysddev.com/sayt-dlya-detejlinga.html), [автошкола](https://ysddev.com/sayt-dlya-avtoshkoly.html), [грузоперевозки](https://ysddev.com/sayt-dlya-gruzoperevozok.html), [сервисный центр](https://ysddev.com/sayt-dlya-servisnogo-centra.html), [клининг](https://ysddev.com/sayt-dlya-kliningovoy-kompanii.html)
-- [Юрист](https://ysddev.com/sayt-dlya-yurista.html), [бухгалтер](https://ysddev.com/sayt-dlya-buhgaltera.html), [гостиница](https://ysddev.com/sayt-dlya-gostinicy.html), [турагентство](https://ysddev.com/sayt-dlya-turagentstva.html), [франшиза](https://ysddev.com/sayt-dlya-franshizy.html), [дизайн-студия](https://ysddev.com/sayt-dlya-dizayn-studii.html)
-- [Фотограф](https://ysddev.com/sayt-dlya-fotografa.html), [эксперт и личный бренд](https://ysddev.com/sayt-dlya-eksperta.html), [самозанятый](https://ysddev.com/sayt-dlya-samozanyatogo.html)
-- [Детский центр](https://ysddev.com/sayt-dlya-detskogo-centra.html), [онлайн-школа](https://ysddev.com/sayt-dlya-onlayn-shkoly.html), [репетитор](https://ysddev.com/sayt-dlya-repetitora.html)
+- [Сайт для автосалона](https://ysddev.com/sayt-dlya-avtosalona.html)
+- [Сайт для автосервиса](https://ysddev.com/sayt-dlya-avtoservisa.html)
+- [Сайт для автошколы](https://ysddev.com/sayt-dlya-avtoshkoly.html)
+- [Сайт для бани и сауны](https://ysddev.com/sayt-dlya-bani-i-sauny.html)
+- [Сайт для барбершопа](https://ysddev.com/sayt-dlya-barbershopa.html)
+- [Сайт для бухгалтерских услуг](https://ysddev.com/sayt-dlya-buhgaltera.html)
+- [Сайт для цветочного магазина](https://ysddev.com/sayt-dlya-cvetochnogo-magazina.html)
+- [Сайт для детейлинга и автомойки](https://ysddev.com/sayt-dlya-detejlinga.html)
+- [Сайт для детского центра и школы](https://ysddev.com/sayt-dlya-detskogo-centra.html)
+- [Сайт для дизайн-студии](https://ysddev.com/sayt-dlya-dizayn-studii.html)
+- [Сайт для дизайнера интерьера](https://ysddev.com/sayt-dlya-dizaynera-interera.html)
+- [Сайт доставки еды](https://ysddev.com/sayt-dlya-dostavki-edy.html)
+- [Сайт для доставки грузов из Китая](https://ysddev.com/sayt-dlya-dostavki-iz-kitaya.html)
+- [Сайт для эксперта и личного бренда](https://ysddev.com/sayt-dlya-eksperta.html)
+- [Сайт для event-агентства](https://ysddev.com/sayt-dlya-event-agentstva.html)
+- [Сайт для фитнес-клуба и студии](https://ysddev.com/sayt-dlya-fitnes-kluba.html)
+- [Сайт для фотографа](https://ysddev.com/sayt-dlya-fotografa.html)
+- [Сайт для франшизы](https://ysddev.com/sayt-dlya-franshizy.html)
+- [Сайт для гостиницы и базы отдыха](https://ysddev.com/sayt-dlya-gostinicy.html)
+- [Сайт для грузоперевозок и логистики](https://ysddev.com/sayt-dlya-gruzoperevozok.html)
+- [Сайт для кейтеринга](https://ysddev.com/sayt-dlya-kejteringa.html)
+- [Сайт для клининговой компании](https://ysddev.com/sayt-dlya-kliningovoy-kompanii.html)
+- [Сайт для кофейни](https://ysddev.com/sayt-dlya-kofeyni.html)
+- [Сайт для клиники косметологии](https://ysddev.com/sayt-dlya-kosmetologii.html)
+- [Сайт для магазина косметики](https://ysddev.com/sayt-dlya-magazina-kosmetiki.html)
+- [Сайт для массажного салона](https://ysddev.com/sayt-dlya-massazha.html)
+- [Сайт для мастера на час](https://ysddev.com/sayt-dlya-mastera-na-chas.html)
+- [Сайт для мебели и кухонь на заказ](https://ysddev.com/sayt-dlya-mebeli-na-zakaz.html)
+- [Сайт для медицинского центра](https://ysddev.com/sayt-dlya-medicinskogo-centra.html)
+- [Сайт для агентства недвижимости и ЖК](https://ysddev.com/sayt-dlya-nedvizhimosti.html)
+- [Сайт для окон и натяжных потолков](https://ysddev.com/sayt-dlya-okon.html)
+- [Сайт для онлайн-школы и курсов](https://ysddev.com/sayt-dlya-onlayn-shkoly.html)
+- [Сайт для оптовой компании](https://ysddev.com/sayt-dlya-optovoy-kompanii.html)
+- [Сайт для пекарни и кондитерской](https://ysddev.com/sayt-dlya-pekarni.html)
+- [Сайт для пиццерии](https://ysddev.com/sayt-dlya-piccerii.html)
+- [Сайт для посуточной аренды квартир](https://ysddev.com/sayt-dlya-posutochnoy-arendy.html)
+- [Сайт для производства](https://ysddev.com/sayt-dlya-proizvodstva.html)
+- [Сайт для проката автомобилей](https://ysddev.com/sayt-dlya-prokata-avto.html)
+- [Сайт для психолога](https://ysddev.com/sayt-dlya-psihologa.html)
+- [Сайт для ремонта квартир](https://ysddev.com/sayt-dlya-remonta-kvartir.html)
+- [Сайт для репетитора](https://ysddev.com/sayt-dlya-repetitora.html)
+- [Сайт для ресторана и кафе](https://ysddev.com/sayt-dlya-restorana.html)
+- [Сайт для салона красоты](https://ysddev.com/sayt-dlya-salona-krasoty.html)
+- [Сайт для самозанятого](https://ysddev.com/sayt-dlya-samozanyatogo.html)
+- [Сайт для сервисного центра](https://ysddev.com/sayt-dlya-servisnogo-centra.html)
+- [Сайт для школы программирования](https://ysddev.com/sayt-dlya-shkoly-programmirovaniya.html)
+- [Сайт для спортивной секции](https://ysddev.com/sayt-dlya-sportivnoy-sekcii.html)
+- [Сайт для стоматологии](https://ysddev.com/sayt-dlya-stomatologii.html)
+- [Сайт для строительной компании](https://ysddev.com/sayt-dlya-stroitelnoy-kompanii.html)
+- [Сайт для студии маникюра](https://ysddev.com/sayt-dlya-studii-manikyura.html)
+- [Сайт для свадебного агентства](https://ysddev.com/sayt-dlya-svadebnogo-agentstva.html)
+- [Сайт для танцевальной студии](https://ysddev.com/sayt-dlya-tancevalnoy-studii.html)
+- [Сайт для тату-салона](https://ysddev.com/sayt-dlya-tatu-salona.html)
+- [Сайт для турагентства](https://ysddev.com/sayt-dlya-turagentstva.html)
+- [Сайт для ветеринарной клиники](https://ysddev.com/sayt-dlya-veterinarnoy-kliniki.html)
+- [Сайт для установки видеонаблюдения](https://ysddev.com/sayt-dlya-videonablyudeniya.html)
+- [Сайт для языковой школы](https://ysddev.com/sayt-dlya-yazykovoy-shkoly.html)
+- [Сайт для йога-студии](https://ysddev.com/sayt-dlya-yoga-studii.html)
+- [Сайт для юриста и адвоката](https://ysddev.com/sayt-dlya-yurista.html)
 
-## Портфолио и контакты
+## Статьи
 
-- Работы с живыми демо: https://ysdprojects.space/ — сайты, магазины, боты, ИИ-ассистенты, приложения, презентации, дизайн
-- Отзывы клиентов: https://profi.ru/profile/KhripunovaSM/
-- Telegram: https://t.me/ysddev
+- [Все статьи](https://ysddev.com/stati.html)
+- [Как создать сайт для бизнеса: 7 шагов](https://ysddev.com/kak-sozdat-sayt.html)
+- [Как обслуживать сайт: чек-лист на неделю, месяц и год](https://ysddev.com/kak-obsluzhivat-sayt.html)
+- [Почему сайт не приносит заявки: 12 причин](https://ysddev.com/pochemu-sayt-ne-prinosit-zayavki.html)
+- [Как продвигать сайт: какой канал выбрать](https://ysddev.com/kak-prodvigat-sayt.html)
+- [Как настроить Яндекс Директ: пошагово и без слива бюджета](https://ysddev.com/kak-nastroit-yandex-direct.html)
+- [Как создать Telegram-бота для бизнеса](https://ysddev.com/kak-sozdat-telegram-bota.html)
+- [Как сделать презентацию: пошагово](https://ysddev.com/kak-sdelat-prezentaciyu.html)
+- [Где создать сайт бесплатно: 5 способов](https://ysddev.com/gde-sozdat-sayt-besplatno.html)
+- [Как продвигать объявления на Авито](https://ysddev.com/kak-prodvigat-obyavleniya-na-avito.html)
+- [Как сделать логотип: пошагово](https://ysddev.com/kak-sdelat-logotip.html)
+- [Как создать чат-бота для бизнеса](https://ysddev.com/kak-sozdat-chat-bota.html)
+- [Как добавить сайт в Яндекс](https://ysddev.com/kak-dobavit-sayt-v-yandeks.html)
+- [Как создать интернет-магазин: пошагово](https://ysddev.com/kak-sozdat-internet-magazin.html)
+- [Как попасть в топ Яндекса](https://ysddev.com/kak-popast-v-top-yandeksa.html)
+- [SEO-продвижение сайта самостоятельно: план на 30 дней](https://ysddev.com/seo-prodvizhenie-samostoyatelno.html)
+- [Как добавить организацию в Яндекс Карты](https://ysddev.com/kak-dobavit-organizaciyu-v-yandeks-karty.html)
+- [Как добавить компанию в 2ГИС](https://ysddev.com/kak-dobavit-kompaniyu-v-2gis.html)
+- [Как настроить Яндекс Метрику и цели](https://ysddev.com/kak-nastroit-yandex-metriku.html)
+- [Сколько стоит реклама в Яндекс Директе](https://ysddev.com/skolko-stoit-reklama-v-yandex-direct.html)
+- [Как настроить таргет ВКонтакте](https://ysddev.com/kak-nastroit-target-vkontakte.html)
+- [Как создать мобильное приложение для бизнеса](https://ysddev.com/kak-sozdat-mobilnoe-prilozhenie.html)
+- [Сколько стоит мобильное приложение](https://ysddev.com/skolko-stoit-mobilnoe-prilozhenie.html)
+- [Telegram Mini App: что это и как создать](https://ysddev.com/telegram-mini-app.html)
+- [ИИ-бот для бизнеса: что умеет и как внедрить](https://ysddev.com/ii-bot-dlya-biznesa.html)
+- [CRM для малого бизнеса: какую выбрать](https://ysddev.com/crm-dlya-malogo-biznesa.html)
+- [Онлайн-запись на сайт: как сделать](https://ysddev.com/onlayn-zapis-na-sayt.html)
+- [Как сделать квиз для сайта](https://ysddev.com/kak-sdelat-kviz.html)
+- [Как выбрать домен для сайта](https://ysddev.com/kak-vybrat-domen.html)
+- [Как ускорить загрузку сайта](https://ysddev.com/kak-uskorit-sayt.html)
+- [Мобильная версия сайта: как сделать](https://ysddev.com/mobilnaya-versiya-sayta.html)
+- [Как перенести сайт на другой хостинг](https://ysddev.com/perenos-sayta-na-drugoy-hosting.html)
+- [Политика конфиденциальности для сайта по 152-ФЗ](https://ysddev.com/politika-konfidencialnosti-dlya-sayta.html)
+- [Как оформить карточку товара для маркетплейса](https://ysddev.com/kartochki-dlya-marketpleysov.html)
+- [Лендинг или сайт-визитка: чем отличаются](https://ysddev.com/lending-ili-sayt.html)
+- [Тильда или WordPress: что выбрать в 2026 году](https://ysddev.com/tilda-ili-wordpress.html)
+- [Сайт или Telegram-бот: что выбрать бизнесу](https://ysddev.com/sayt-ili-telegram-bot.html)
+- [Сайт или Авито: где искать клиентов на услуги](https://ysddev.com/sayt-ili-avito.html)
+- [Фрилансер или веб-студия: кому заказать сайт](https://ysddev.com/frilanser-ili-studiya.html)
+- [Что входит в создание сайта под ключ](https://ysddev.com/chto-vhodit-v-sozdanie-sayta.html)
+- [Нейросеть для создания сайта: что получается, а что нет](https://ysddev.com/neyroset-dlya-sozdaniya-sayta.html)
+- [Нейросеть для презентаций: что получится, а что придётся переделать](https://ysddev.com/neyroset-dlya-prezentacii.html)
+
+## Контакты
+
+- Заявка на сайте: https://ysddev.com/#brief
+- Telegram: https://t.me/ysddev, бот для заявок: https://t.me/ysd_dev_bot
 - Почта: hello@ysddev.com
 - Телефон: +7 909 098-27-37
+- Профи.ру: https://profi.ru/profile/KhripunovaSM/ и https://profi.ru/profile/SherzodaYN/
+- Портфолио с живыми демо: https://ysdprojects.space/
