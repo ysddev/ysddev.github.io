@@ -1465,7 +1465,8 @@ var R=document.documentElement,hero=document.querySelector('.hero'),qs=hero&&her
 if(!qs||!cta)return;var mq=matchMedia('(min-width:900px)'),last=null,t=0;
 function fit(){var on=document.body.classList.contains('cc-on'),ch=on&&cc?cc.offsetHeight:0,gap=0;
 R.style.setProperty('--cch',ch+'px');
-if(mq.matches)gap=Math.max(0,Math.round(innerHeight-(ch?ch+16:22)-qs.offsetHeight-(cta.getBoundingClientRect().bottom+scrollY)));
+/* 03.12 21:30 владелец: «закрепи их в этом месте» — плашки стоят у нижнего края и при открытом окне куки не прыгают */
+if(mq.matches)gap=Math.max(0,Math.round(innerHeight-26-qs.offsetHeight-(cta.getBoundingClientRect().bottom+scrollY)));
 if(gap===last)return;last=gap;R.style.setProperty('--qsgap',gap+'px');
 clearTimeout(t);t=setTimeout(function(){try{dispatchEvent(new Event('resize'))}catch(e){}},520)}
 fit();requestAnimationFrame(function(){requestAnimationFrame(function(){R.classList.add('qs-anim')})});
