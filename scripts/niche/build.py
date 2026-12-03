@@ -93,7 +93,9 @@ def page(n):
     s = re.sub(r'(<section id="works">.*?<div class="swk r">).*?(</div></div></section>)', lambda m: m.group(1) + ''.join(work(i) for i in n['works']) + m.group(2), s, count=1, flags=re.S)
     qas = ''.join('<details class="qa"><summary>%s</summary><p>%s</p></details>' % (esc(q), nb(esc(a))) for q, a in n['faq'])
     s = re.sub(r'(<section id="faq">.*?<div class="qas r">).*?(</div></div></section>)', lambda m: m.group(1) + qas + m.group(2), s, count=1, flags=re.S)
-    body = s[s.find('<main'):s.find('<section id="works">')] + s[s.find('<section id="faq">'):s.find('<section id="brief">')]
+    # 03.12: работы стоят сразу под первым экраном — проверяем весь текст страницы, кроме самого раздела работ
+    w0 = s.find('<section id="works">'); w1 = s.find('</section>', w0)
+    body = s[s.find('<main'):w0] + s[w1:s.find('<section id="brief">')]
     left = [w for w in ('детейл', 'Детейл', 'POLISH', 'автомойк') if w in body or w in s[:s.find('<body')]]
     assert not left, (n['slug'], left)
     return s
