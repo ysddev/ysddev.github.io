@@ -79,7 +79,7 @@ for s in ('lending-ili-sayt', 'tilda-ili-wordpress', 'sayt-ili-telegram-bot', 's
 out += ['', '## Контакты', '',
         '- Заявка на сайте: %s#brief' % B,
         '- Telegram: https://t.me/ysddev, бот для заявок: https://t.me/ysd_dev_bot',
-        '- Почта: hello@ysddev.com',
+        '- Почта: ysddev@yandex.ru',
         '- Телефон: +7 909 098-27-37',
         '- Профи.ру: https://profi.ru/profile/KhripunovaSM/ и https://profi.ru/profile/SherzodaYN/',
         '- Портфолио с живыми демо: https://ysdprojects.space/', '']
