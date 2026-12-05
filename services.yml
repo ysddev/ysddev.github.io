@@ -1,0 +1,1701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-05 20:04">
+<shop>
+<name>YSD DEV</name>
+<company>YSD DEV</company>
+<url>https://ysddev.com/</url>
+<email>hello@ysddev.com</email>
+<currencies><currency id="RUR" rate="1"/></currencies>
+<categories>
+<category id="1">Услуги</category>
+<category id="2" parentId="1">Создание сайтов</category>
+<category id="3" parentId="1">Чат-боты</category>
+<category id="4" parentId="1">Презентации</category>
+<category id="5" parentId="1">Реклама</category>
+</categories>
+<sets>
+<set id="s-bot-dlya-zapisi-klientov"><name>Бот для записи клиентов</name><url>https://ysddev.com/bot-dlya-zapisi-klientov.html</url></set>
+<set id="s-chat-bot-dlya-biznesa"><name>Разработка чат-бота</name><url>https://ysddev.com/chat-bot-dlya-biznesa.html</url></set>
+<set id="s-dorabotka-sayta"><name>Доработка сайта</name><url>https://ysddev.com/dorabotka-sayta.html</url></set>
+<set id="s-internet-magazin"><name>Создание интернет-магазина</name><url>https://ysddev.com/internet-magazin.html</url></set>
+<set id="s-korporativnyy-sayt"><name>Разработка корпоративного сайта</name><url>https://ysddev.com/korporativnyy-sayt.html</url></set>
+<set id="s-lending"><name>Создание лендинга</name><url>https://ysddev.com/lending.html</url></set>
+<set id="s-pitch-deck"><name>Презентация для инвесторов</name><url>https://ysddev.com/pitch-deck.html</url></set>
+<set id="s-prezentacii"><name>Оформление презентации</name><url>https://ysddev.com/prezentacii.html</url></set>
+<set id="s-prezentaciya-dlya-biznesa"><name>Презентация компании</name><url>https://ysddev.com/prezentaciya-dlya-biznesa.html</url></set>
+<set id="s-prezentaciya-dlya-tendera"><name>Презентация для тендера</name><url>https://ysddev.com/prezentaciya-dlya-tendera.html</url></set>
+<set id="s-sayt-katalog"><name>Создание сайта-каталога</name><url>https://ysddev.com/sayt-katalog.html</url></set>
+<set id="s-sayt-na-tilda"><name>Создание сайта на Tilda</name><url>https://ysddev.com/sayt-na-tilda.html</url></set>
+<set id="s-sayt-na-wordpress"><name>Создание сайта на WordPress</name><url>https://ysddev.com/sayt-na-wordpress.html</url></set>
+<set id="s-sayt-vizitka"><name>Создание сайта-визитки</name><url>https://ysddev.com/sayt-vizitka.html</url></set>
+<set id="s-sozdanie-saytov"><name>Создание сайта под ключ</name><url>https://ysddev.com/sozdanie-saytov.html</url></set>
+<set id="s-telegram-bot"><name>Разработка Telegram-бота</name><url>https://ysddev.com/telegram-bot.html</url></set>
+<set id="s-verstka-figma"><name>Вёрстка сайта из макета Figma или PSD</name><url>https://ysddev.com/verstka-figma.html</url></set>
+<set id="s-video-prezentaciya"><name>Видеопрезентация</name><url>https://ysddev.com/video-prezentaciya.html</url></set>
+<set id="s-yandex-direct"><name>Настройка Яндекс Директа</name><url>https://ysddev.com/yandex-direct.html</url></set>
+<set id="s-sayt-dlya-avtosalona"><name>Сайт для автосалона</name><url>https://ysddev.com/sayt-dlya-avtosalona.html</url></set>
+<set id="s-sayt-dlya-avtoservisa"><name>Сайт для автосервиса</name><url>https://ysddev.com/sayt-dlya-avtoservisa.html</url></set>
+<set id="s-sayt-dlya-avtoshkoly"><name>Сайт для автошколы</name><url>https://ysddev.com/sayt-dlya-avtoshkoly.html</url></set>
+<set id="s-sayt-dlya-bani-i-sauny"><name>Сайт для бани и сауны</name><url>https://ysddev.com/sayt-dlya-bani-i-sauny.html</url></set>
+<set id="s-sayt-dlya-barbershopa"><name>Сайт для барбершопа</name><url>https://ysddev.com/sayt-dlya-barbershopa.html</url></set>
+<set id="s-sayt-dlya-buhgaltera"><name>Сайт для бухгалтерских услуг</name><url>https://ysddev.com/sayt-dlya-buhgaltera.html</url></set>
+<set id="s-sayt-dlya-cvetochnogo-magazina"><name>Сайт для цветочного магазина</name><url>https://ysddev.com/sayt-dlya-cvetochnogo-magazina.html</url></set>
+<set id="s-sayt-dlya-detejlinga"><name>Сайт для детейлинга и автомойки</name><url>https://ysddev.com/sayt-dlya-detejlinga.html</url></set>
+<set id="s-sayt-dlya-detskogo-centra"><name>Сайт для детского центра и школы</name><url>https://ysddev.com/sayt-dlya-detskogo-centra.html</url></set>
+<set id="s-sayt-dlya-dizayn-studii"><name>Сайт для дизайн-студии</name><url>https://ysddev.com/sayt-dlya-dizayn-studii.html</url></set>
+<set id="s-sayt-dlya-dizaynera-interera"><name>Сайт для дизайнера интерьера</name><url>https://ysddev.com/sayt-dlya-dizaynera-interera.html</url></set>
+<set id="s-sayt-dlya-dostavki-edy"><name>Сайт доставки еды</name><url>https://ysddev.com/sayt-dlya-dostavki-edy.html</url></set>
+<set id="s-sayt-dlya-dostavki-iz-kitaya"><name>Сайт для доставки грузов из Китая</name><url>https://ysddev.com/sayt-dlya-dostavki-iz-kitaya.html</url></set>
+<set id="s-sayt-dlya-eksperta"><name>Сайт для эксперта и личного бренда</name><url>https://ysddev.com/sayt-dlya-eksperta.html</url></set>
+<set id="s-sayt-dlya-event-agentstva"><name>Сайт для event-агентства</name><url>https://ysddev.com/sayt-dlya-event-agentstva.html</url></set>
+<set id="s-sayt-dlya-fitnes-kluba"><name>Сайт для фитнес-клуба и студии</name><url>https://ysddev.com/sayt-dlya-fitnes-kluba.html</url></set>
+<set id="s-sayt-dlya-fotografa"><name>Сайт для фотографа</name><url>https://ysddev.com/sayt-dlya-fotografa.html</url></set>
+<set id="s-sayt-dlya-franshizy"><name>Сайт для франшизы</name><url>https://ysddev.com/sayt-dlya-franshizy.html</url></set>
+<set id="s-sayt-dlya-gostinicy"><name>Сайт для гостиницы и базы отдыха</name><url>https://ysddev.com/sayt-dlya-gostinicy.html</url></set>
+<set id="s-sayt-dlya-gruming-salona"><name>Сайт для груминг-салона</name><url>https://ysddev.com/sayt-dlya-gruming-salona.html</url></set>
+<set id="s-sayt-dlya-gruzoperevozok"><name>Сайт для грузоперевозок и логистики</name><url>https://ysddev.com/sayt-dlya-gruzoperevozok.html</url></set>
+<set id="s-sayt-dlya-himchistki"><name>Сайт для химчистки</name><url>https://ysddev.com/sayt-dlya-himchistki.html</url></set>
+<set id="s-sayt-dlya-kejteringa"><name>Сайт для кейтеринга</name><url>https://ysddev.com/sayt-dlya-kejteringa.html</url></set>
+<set id="s-sayt-dlya-kliningovoy-kompanii"><name>Сайт для клининговой компании</name><url>https://ysddev.com/sayt-dlya-kliningovoy-kompanii.html</url></set>
+<set id="s-sayt-dlya-kofeyni"><name>Сайт для кофейни</name><url>https://ysddev.com/sayt-dlya-kofeyni.html</url></set>
+<set id="s-sayt-dlya-kondicionerov"><name>Сайт для установки кондиционеров</name><url>https://ysddev.com/sayt-dlya-kondicionerov.html</url></set>
+<set id="s-sayt-dlya-kosmetologii"><name>Сайт для клиники косметологии</name><url>https://ysddev.com/sayt-dlya-kosmetologii.html</url></set>
+<set id="s-sayt-dlya-landshaftnogo-dizayna"><name>Сайт для ландшафтного дизайна</name><url>https://ysddev.com/sayt-dlya-landshaftnogo-dizayna.html</url></set>
+<set id="s-sayt-dlya-magazina-avtozapchastey"><name>Сайт для магазина автозапчастей</name><url>https://ysddev.com/sayt-dlya-magazina-avtozapchastey.html</url></set>
+<set id="s-sayt-dlya-magazina-kosmetiki"><name>Сайт для магазина косметики</name><url>https://ysddev.com/sayt-dlya-magazina-kosmetiki.html</url></set>
+<set id="s-sayt-dlya-magazina-odezhdy"><name>Сайт для магазина одежды</name><url>https://ysddev.com/sayt-dlya-magazina-odezhdy.html</url></set>
+<set id="s-sayt-dlya-massazha"><name>Сайт для массажного салона</name><url>https://ysddev.com/sayt-dlya-massazha.html</url></set>
+<set id="s-sayt-dlya-mastera-na-chas"><name>Сайт для мастера на час</name><url>https://ysddev.com/sayt-dlya-mastera-na-chas.html</url></set>
+<set id="s-sayt-dlya-mebeli-na-zakaz"><name>Сайт для мебели и кухонь на заказ</name><url>https://ysddev.com/sayt-dlya-mebeli-na-zakaz.html</url></set>
+<set id="s-sayt-dlya-medicinskogo-centra"><name>Сайт для медицинского центра</name><url>https://ysddev.com/sayt-dlya-medicinskogo-centra.html</url></set>
+<set id="s-sayt-dlya-natyazhnyh-potolkov"><name>Сайт для натяжных потолков</name><url>https://ysddev.com/sayt-dlya-natyazhnyh-potolkov.html</url></set>
+<set id="s-sayt-dlya-nedvizhimosti"><name>Сайт для агентства недвижимости и ЖК</name><url>https://ysddev.com/sayt-dlya-nedvizhimosti.html</url></set>
+<set id="s-sayt-dlya-okon"><name>Сайт для окон и натяжных потолков</name><url>https://ysddev.com/sayt-dlya-okon.html</url></set>
+<set id="s-sayt-dlya-onlayn-shkoly"><name>Сайт для онлайн-школы и курсов</name><url>https://ysddev.com/sayt-dlya-onlayn-shkoly.html</url></set>
+<set id="s-sayt-dlya-optovoy-kompanii"><name>Сайт для оптовой компании</name><url>https://ysddev.com/sayt-dlya-optovoy-kompanii.html</url></set>
+<set id="s-sayt-dlya-pekarni"><name>Сайт для пекарни и кондитерской</name><url>https://ysddev.com/sayt-dlya-pekarni.html</url></set>
+<set id="s-sayt-dlya-piccerii"><name>Сайт для пиццерии</name><url>https://ysddev.com/sayt-dlya-piccerii.html</url></set>
+<set id="s-sayt-dlya-posutochnoy-arendy"><name>Сайт для посуточной аренды квартир</name><url>https://ysddev.com/sayt-dlya-posutochnoy-arendy.html</url></set>
+<set id="s-sayt-dlya-proizvodstva"><name>Сайт для производства</name><url>https://ysddev.com/sayt-dlya-proizvodstva.html</url></set>
+<set id="s-sayt-dlya-prokata-avto"><name>Сайт для проката автомобилей</name><url>https://ysddev.com/sayt-dlya-prokata-avto.html</url></set>
+<set id="s-sayt-dlya-psihologa"><name>Сайт для психолога</name><url>https://ysddev.com/sayt-dlya-psihologa.html</url></set>
+<set id="s-sayt-dlya-remonta-kvartir"><name>Сайт для ремонта квартир</name><url>https://ysddev.com/sayt-dlya-remonta-kvartir.html</url></set>
+<set id="s-sayt-dlya-repetitora"><name>Сайт для репетитора</name><url>https://ysddev.com/sayt-dlya-repetitora.html</url></set>
+<set id="s-sayt-dlya-restorana"><name>Сайт для ресторана и кафе</name><url>https://ysddev.com/sayt-dlya-restorana.html</url></set>
+<set id="s-sayt-dlya-salona-krasoty"><name>Сайт для салона красоты</name><url>https://ysddev.com/sayt-dlya-salona-krasoty.html</url></set>
+<set id="s-sayt-dlya-samozanyatogo"><name>Сайт для самозанятого</name><url>https://ysddev.com/sayt-dlya-samozanyatogo.html</url></set>
+<set id="s-sayt-dlya-servisnogo-centra"><name>Сайт для сервисного центра</name><url>https://ysddev.com/sayt-dlya-servisnogo-centra.html</url></set>
+<set id="s-sayt-dlya-shinomontazha"><name>Сайт для шиномонтажа</name><url>https://ysddev.com/sayt-dlya-shinomontazha.html</url></set>
+<set id="s-sayt-dlya-shkoly-programmirovaniya"><name>Сайт для школы программирования</name><url>https://ysddev.com/sayt-dlya-shkoly-programmirovaniya.html</url></set>
+<set id="s-sayt-dlya-sportivnoy-sekcii"><name>Сайт для спортивной секции</name><url>https://ysddev.com/sayt-dlya-sportivnoy-sekcii.html</url></set>
+<set id="s-sayt-dlya-stomatologii"><name>Сайт для стоматологии</name><url>https://ysddev.com/sayt-dlya-stomatologii.html</url></set>
+<set id="s-sayt-dlya-stroitelnoy-kompanii"><name>Сайт для строительной компании</name><url>https://ysddev.com/sayt-dlya-stroitelnoy-kompanii.html</url></set>
+<set id="s-sayt-dlya-studii-manikyura"><name>Сайт для студии маникюра</name><url>https://ysddev.com/sayt-dlya-studii-manikyura.html</url></set>
+<set id="s-sayt-dlya-svadebnogo-agentstva"><name>Сайт для свадебного агентства</name><url>https://ysddev.com/sayt-dlya-svadebnogo-agentstva.html</url></set>
+<set id="s-sayt-dlya-tancevalnoy-studii"><name>Сайт для танцевальной студии</name><url>https://ysddev.com/sayt-dlya-tancevalnoy-studii.html</url></set>
+<set id="s-sayt-dlya-tatu-salona"><name>Сайт для тату-салона</name><url>https://ysddev.com/sayt-dlya-tatu-salona.html</url></set>
+<set id="s-sayt-dlya-turagentstva"><name>Сайт для турагентства</name><url>https://ysddev.com/sayt-dlya-turagentstva.html</url></set>
+<set id="s-sayt-dlya-veterinarnoy-kliniki"><name>Сайт для ветеринарной клиники</name><url>https://ysddev.com/sayt-dlya-veterinarnoy-kliniki.html</url></set>
+<set id="s-sayt-dlya-videonablyudeniya"><name>Сайт для установки видеонаблюдения</name><url>https://ysddev.com/sayt-dlya-videonablyudeniya.html</url></set>
+<set id="s-sayt-dlya-yazykovoy-shkoly"><name>Сайт для языковой школы</name><url>https://ysddev.com/sayt-dlya-yazykovoy-shkoly.html</url></set>
+</sets>
+<offers>
+<offer id="bot-dlya-zapisi-klientov">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/bot-dlya-zapisi-klientov.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>3</categoryId>
+<set-ids>s-bot-dlya-zapisi-klientov</set-ids>
+<picture>https://ysddev.com/img/88-1200.webp</picture>
+<description>Бот для записи клиентов за 15 000 ₽ и 1 день: выбор услуги и времени, напоминания, перенос и отмена, выгрузка в Google Таблицы или CRM.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/bot-dlya-zapisi-klientov.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="chat-bot-dlya-biznesa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/chat-bot-dlya-biznesa.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>3</categoryId>
+<set-ids>s-chat-bot-dlya-biznesa</set-ids>
+<picture>https://ysddev.com/img/91-1200.webp</picture>
+<description>Чат-бот для бизнеса за 15 000 ₽ и 1 день: приём заявок, ответы на частые вопросы, выгрузка в Google Таблицы или CRM, уведомления владельцу.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/chat-bot-dlya-biznesa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="dorabotka-sayta">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/dorabotka-sayta.html#brief</url>
+<price from="true">8000</price>
+<currencyId>RUR</currencyId>
+<categoryId>3</categoryId>
+<set-ids>s-dorabotka-sayta</set-ids>
+<picture>https://ysddev.com/img/66-1200.webp</picture>
+<description>Доработка сайта от 10 000 ₽ за задачу: правки, новые блоки, починка форм и вёрстки. WordPress, Bitrix, Joomla, OpenCart, MODx, Tilda, чистый код.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/dorabotka-sayta.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="internet-magazin">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/internet-magazin.html#brief</url>
+<price from="true">35000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-internet-magazin</set-ids>
+<picture>https://ysddev.com/img/85-1200.webp</picture>
+<description>Интернет-магазин под ключ от 35 000 ₽: каталог с фильтрами, карточки товаров, корзина и оформление заказа, админка, адаптив от 320 px.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/internet-magazin.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="korporativnyy-sayt">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/korporativnyy-sayt.html#brief</url>
+<price from="true">25000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-korporativnyy-sayt</set-ids>
+<picture>https://ysddev.com/img/80-1200.webp</picture>
+<description>Корпоративный сайт под ключ за 25 000 ₽ и 3–5 дней: разделы, каталог услуг, кейсы, формы заявок, админка, базовое SEO, домен и SSL.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/korporativnyy-sayt.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="lending">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/lending.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-lending</set-ids>
+<picture>https://ysddev.com/img/82-1200.webp</picture>
+<description>Лендинг под ключ от 15 000 ₽ за 1–2 дня: оффер, выгоды, работы, цены, форма заявки с уведомлением в Telegram. Макет показываю до оплаты.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/lending.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="pitch-deck">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/pitch-deck.html#brief</url>
+<price from="true">10000</price>
+<currencyId>RUR</currencyId>
+<categoryId>4</categoryId>
+<set-ids>s-pitch-deck</set-ids>
+<picture>https://ysddev.com/img/94-1200.webp</picture>
+<description>Питч-дек для инвестора от 10 000 ₽: структура из 10–14 слайдов, проблема, решение, рынок, финмодель на графиках. Срок от 1 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/pitch-deck.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="prezentacii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/prezentacii.html#brief</url>
+<price from="true">8000</price>
+<currencyId>RUR</currencyId>
+<categoryId>4</categoryId>
+<set-ids>s-prezentacii</set-ids>
+<picture>https://ysddev.com/img/95-1200.webp</picture>
+<description>Оформление презентаций под ключ: структура, дизайн, инфографика. До 10 слайдов — 10 000 ₽, до 20 — 14 000 ₽, дальше 600 ₽ за слайд, срок от 1 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/prezentacii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="prezentaciya-dlya-biznesa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/prezentaciya-dlya-biznesa.html#brief</url>
+<price from="true">8000</price>
+<currencyId>RUR</currencyId>
+<categoryId>4</categoryId>
+<set-ids>s-prezentaciya-dlya-biznesa</set-ids>
+<picture>https://ysddev.com/img/93-1200.webp</picture>
+<description>Презентация компании и услуг для клиентов и партнёров: структура, дизайн, инфографика, единый стиль. От 10 000 ₽ (до 10 слайдов), дальше 600 ₽ за слайд, срок от 1 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/prezentaciya-dlya-biznesa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="prezentaciya-dlya-tendera">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/prezentaciya-dlya-tendera.html#brief</url>
+<price from="true">8000</price>
+<currencyId>RUR</currencyId>
+<categoryId>4</categoryId>
+<set-ids>s-prezentaciya-dlya-tendera</set-ids>
+<picture>https://ysddev.com/img/96-1200.webp</picture>
+<description>Презентация компании для тендера и закупки: опыт, ресурсы, выполненные объекты, допуски и документы, команда, сроки. От 10 000 ₽, срок 1 день, срочные беру.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/prezentaciya-dlya-tendera.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-katalog">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-katalog.html#brief</url>
+<price from="true">25000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-katalog</set-ids>
+<picture>https://ysddev.com/img/86-1200.webp</picture>
+<description>Сайт-каталог товаров или услуг от 25 000 ₽ за 3–5 дней: разделы, фильтры, карточки с фото и ценами, заявка на товар в Telegram. Без корзины, если она не нужна.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-katalog.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-na-tilda">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-na-tilda.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-na-tilda</set-ids>
+<picture>https://ysddev.com/img/64-1200.webp</picture>
+<description>Сайт на Tilda под ключ за 15 000 ₽: своя структура и дизайн, адаптив, формы заявок, подключение домена и SSL, обучение работе в редакторе. Срок 1–2 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-na-tilda.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-na-wordpress">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-na-wordpress.html#brief</url>
+<price from="true">20000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-na-wordpress</set-ids>
+<picture>https://ysddev.com/img/70-1200.webp</picture>
+<description>Сайт на WordPress под ключ за 20 000 ₽: дизайн, адаптивная вёрстка, админка, формы заявок, базовое SEO, домен и SSL. Срок 2–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-na-wordpress.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-vizitka">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-vizitka.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-vizitka</set-ids>
+<picture>https://ysddev.com/img/65-1200.webp</picture>
+<description>Сайт-визитка под ключ за 15 000 ₽ и 1–2 дня: услуги, цены, работы, контакты и форма заявки с уведомлением в Telegram. Домен, SSL и правки 14 дней включены.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-vizitka.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sozdanie-saytov">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sozdanie-saytov.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sozdanie-saytov</set-ids>
+<picture>https://ysddev.com/img/83-1200.webp</picture>
+<description>Разработка сайтов в Казани и удалённо по России: визитка и Tilda от 15 000 ₽, WordPress от 20 000 ₽, корпоративный от 25 000 ₽, магазин от 35 000 ₽. Макет до оплаты.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sozdanie-saytov.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="telegram-bot">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/telegram-bot.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>3</categoryId>
+<set-ids>s-telegram-bot</set-ids>
+<picture>https://ysddev.com/img/87-1200.webp</picture>
+<description>Telegram-бот под ключ за 15 000 ₽ и 1 день: приём заявок и записи, меню и каталог, выгрузка в Google Таблицы или CRM, уведомления владельцу.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/telegram-bot.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="verstka-figma">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/verstka-figma.html#brief</url>
+<price from="true">10000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-verstka-figma</set-ids>
+<picture>https://ysddev.com/img/53-1200.webp</picture>
+<description>Вёрстка сайта из макета Figma или PSD: HTML, CSS, JS, адаптив от 320 px, кроссбраузерность, подключённые формы. От 10 000 ₽, срок от 1 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/verstka-figma.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="video-prezentaciya">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/video-prezentaciya.html#brief</url>
+<price from="true">10000</price>
+<currencyId>RUR</currencyId>
+<categoryId>4</categoryId>
+<set-ids>s-video-prezentaciya</set-ids>
+<picture>https://ysddev.com/img/97-1200.webp</picture>
+<description>Видеопрезентация от 10 000 ₽ за 1–2 дня: оформление слайдов, анимация переходов, озвучка и субтитры, экспорт в MP4 под любую площадку.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/video-prezentaciya.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="yandex-direct">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/yandex-direct.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>5</categoryId>
+<set-ids>s-yandex-direct</set-ids>
+<picture>https://ysddev.com/img/48-1200.webp</picture>
+<description>Настройка Яндекс Директа для готового сайта: поиск, рекламная сеть Яндекса и ретаргетинг. Поиск — 15 000 ₽, поиск и сети — 25 000 ₽, запуск за 3 дня. Ведение — от 15 000 ₽ в месяц.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/yandex-direct.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-avtosalona">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-avtosalona.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-avtosalona</set-ids>
+<picture>https://ysddev.com/img/132-1200.webp</picture>
+<description>Сайт автосалона или компании по продаже авто с пробегом: каталог с фильтрами, кредит и trade-in калькулятор, запись на тест-драйв. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-avtosalona.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-avtoservisa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-avtoservisa.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-avtoservisa</set-ids>
+<picture>https://ysddev.com/img/89-1200.webp</picture>
+<description>Сайт автосервиса: прайс по работам, запись на диагностику, марки и виды ремонта, отзывы, адрес и карта. От 15 000 ₽, срок 1–3 дня, адаптив от 320 px.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-avtoservisa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-avtoshkoly">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-avtoshkoly.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-avtoshkoly</set-ids>
+<picture>https://ysddev.com/img/125-1200.webp</picture>
+<description>Сайт автошколы: категории и цены, калькулятор обучения, расписание групп, автопарк, запись. От 15 000 ₽, срок 1–4 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-avtoshkoly.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-bani-i-sauny">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-bani-i-sauny.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-bani-i-sauny</set-ids>
+<picture>https://ysddev.com/img/77-1200.webp</picture>
+<description>Сайт бани, сауны или банного комплекса: залы и парные, цены по часам, бронирование времени, услуги парильщика, сертификаты. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-bani-i-sauny.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-barbershopa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-barbershopa.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-barbershopa</set-ids>
+<picture>https://ysddev.com/img/49-1200.webp</picture>
+<description>Сайт барбершопа: услуги и цены, барберы, онлайн-запись к мастеру, абонементы, адрес. От 15 000 ₽, срок 1–3 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-barbershopa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-buhgaltera">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-buhgaltera.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-buhgaltera</set-ids>
+<picture>https://ysddev.com/img/81-1200.webp</picture>
+<description>Сайт бухгалтера и бухгалтерской фирмы: услуги для ИП и ООО, тарифы обслуживания, калькулятор, заявка на консультацию. От 15 000 ₽, срок 1–3 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-buhgaltera.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-cvetochnogo-magazina">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-cvetochnogo-magazina.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-cvetochnogo-magazina</set-ids>
+<picture>https://ysddev.com/img/50-1200.webp</picture>
+<description>Сайт цветочного магазина и доставки цветов: каталог букетов, доставка ко времени, онлайн-оплата, открытка, заказ в Telegram. От 15 000 ₽, срок 2–7 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-cvetochnogo-magazina.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-detejlinga">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-detejlinga.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-detejlinga</set-ids>
+<picture>https://ysddev.com/img/67-1200.webp</picture>
+<description>Сайт детейлинг-центра или автомойки: пакеты услуг и цены по классу авто, калькулятор, фото работ, онлайн-запись. От 15 000 ₽, 1–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-detejlinga.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-detskogo-centra">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-detskogo-centra.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-detskogo-centra</set-ids>
+<picture>https://ysddev.com/img/78-1200.webp</picture>
+<description>Сайт детского центра, кружка или частной школы: программы по возрасту, расписание, педагоги, цены, запись на пробное. От 15 000 ₽, 1–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-detskogo-centra.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-dizayn-studii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-dizayn-studii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-dizayn-studii</set-ids>
+<picture>https://ysddev.com/img/134-1200.webp</picture>
+<description>Сайт дизайн-студии, архитектурного бюро или агентства: кейсы с задачей и результатом, услуги и цены, процесс работы, бриф. От 15 000 ₽, срок 2–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-dizayn-studii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-dizaynera-interera">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-dizaynera-interera.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-dizaynera-interera</set-ids>
+<picture>https://ysddev.com/img/69-1200.webp</picture>
+<description>Сайт дизайнера интерьера или студии: портфолио проектов, квиз стиля, калькулятор по площади, этапы работы и договор. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-dizaynera-interera.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-dostavki-edy">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-dostavki-edy.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-dostavki-edy</set-ids>
+<picture>https://ysddev.com/img/113-1200.webp</picture>
+<description>Сайт доставки еды: меню с фото, корзина, зоны и стоимость доставки, онлайн-оплата, заказ в Telegram. От 15 000 ₽, срок 2–7 дней, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-dostavki-edy.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-dostavki-iz-kitaya">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-dostavki-iz-kitaya.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-dostavki-iz-kitaya</set-ids>
+<picture>https://ysddev.com/img/101-1200.webp</picture>
+<description>Сайт карго-компании и доставки грузов из Китая: калькулятор по весу и объёму, маршруты и сроки, выкуп товара, трекинг, заявка. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-dostavki-iz-kitaya.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-eksperta">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-eksperta.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-eksperta</set-ids>
+<picture>https://ysddev.com/img/51-1200.webp</picture>
+<description>Сайт эксперта, наставника или спикера: кто вы и для кого, форматы работы и цены, кейсы, выступления, тест или чек-лист за контакт, запись. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-eksperta.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-event-agentstva">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-event-agentstva.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-event-agentstva</set-ids>
+<picture>https://ysddev.com/img/127-1200.webp</picture>
+<description>Сайт event-агентства: кейсы мероприятий, форматы и смета, корпоративы и тимбилдинги, презентация для заказчиков, заявка. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-event-agentstva.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-fitnes-kluba">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-fitnes-kluba.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-fitnes-kluba</set-ids>
+<picture>https://ysddev.com/img/68-1200.webp</picture>
+<description>Сайт фитнес-клуба, йога- или танцевальной студии: расписание, абонементы, тренеры, запись на пробное занятие. От 15 000 ₽, срок 2–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-fitnes-kluba.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-fotografa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-fotografa.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-fotografa</set-ids>
+<picture>https://ysddev.com/img/71-1200.webp</picture>
+<description>Сайт-портфолио фотографа: галереи по жанрам, пакеты съёмки и цены, календарь свободных дат, бронь с предоплатой. От 15 000 ₽, 1–3 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-fotografa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-franshizy">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-franshizy.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-franshizy</set-ids>
+<picture>https://ysddev.com/img/73-1200.webp</picture>
+<description>Сайт франшизы: инвестиции и окупаемость, калькулятор доходности, что получает партнёр, этапы запуска, заявка. От 15 000 ₽, срок 2–5 дней. Удалённо по России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-franshizy.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-gostinicy">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-gostinicy.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-gostinicy</set-ids>
+<picture>https://ysddev.com/img/72-1200.webp</picture>
+<description>Сайт гостиницы, отеля или базы отдыха: номера и цены, календарь бронирования, фото, услуги, как добраться. От 15 000 ₽, срок 2–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-gostinicy.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-gruming-salona">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-gruming-salona.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-gruming-salona</set-ids>
+<picture>https://ysddev.com/img/111-1200.webp</picture>
+<description>Сайт груминг-салона: цены по породам и размеру, онлайн-запись к мастеру, фото до и после, уход на дому. От 15 000 ₽, срок 1–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-gruming-salona.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-gruzoperevozok">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-gruzoperevozok.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-gruzoperevozok</set-ids>
+<picture>https://ysddev.com/img/74-1200.webp</picture>
+<description>Сайт транспортной компании, грузоперевозок или доставки из Китая: калькулятор стоимости, направления, трекинг, заявка. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-gruzoperevozok.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-himchistki">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-himchistki.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-himchistki</set-ids>
+<picture>https://ysddev.com/img/114-1200.webp</picture>
+<description>Сайт химчистки мебели, ковров и одежды: цены по видам изделий, калькулятор, фото до и после, заказ выезда мастера или курьера. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-himchistki.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-kejteringa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-kejteringa.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-kejteringa</set-ids>
+<picture>https://ysddev.com/img/75-1200.webp</picture>
+<description>Сайт кейтеринга: форматы мероприятий, меню и сеты на человека, калькулятор банкета, фото событий, заявка. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-kejteringa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-kliningovoy-kompanii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-kliningovoy-kompanii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-kliningovoy-kompanii</set-ids>
+<picture>https://ysddev.com/img/76-1200.webp</picture>
+<description>Сайт клининговой компании: калькулятор стоимости уборки, виды уборки, что входит, онлайн-заказ, заявка в Telegram. От 15 000 ₽, срок 2–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-kliningovoy-kompanii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-kofeyni">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-kofeyni.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-kofeyni</set-ids>
+<picture>https://ysddev.com/img/107-1200.webp</picture>
+<description>Сайт кофейни: меню с ценами, заказ навынос, Mini App в Telegram, карта точек, программа лояльности. От 15 000 ₽, 1–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-kofeyni.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-kondicionerov">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-kondicionerov.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-kondicionerov</set-ids>
+<picture>https://ysddev.com/img/138-1200.webp</picture>
+<description>Сайт компании по кондиционерам: подбор по площади, цена с монтажом, каталог моделей, заявка на установку и обслуживание. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-kondicionerov.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-kosmetologii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-kosmetologii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-kosmetologii</set-ids>
+<picture>https://ysddev.com/img/119-1200.webp</picture>
+<description>Сайт клиники косметологии: подбор процедуры, цены, врачи, онлайн-запись, лицензия и отзывы. От 15 000 ₽, срок 2–4 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-kosmetologii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-landshaftnogo-dizayna">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-landshaftnogo-dizayna.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-landshaftnogo-dizayna</set-ids>
+<picture>https://ysddev.com/img/79-1200.webp</picture>
+<description>Сайт студии ландшафтного дизайна и озеленения: портфолио участков до и после, услуги и этапы, расчёт проекта по площади, заявка на выезд. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-landshaftnogo-dizayna.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-magazina-avtozapchastey">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-magazina-avtozapchastey.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-magazina-avtozapchastey</set-ids>
+<picture>https://ysddev.com/img/105-1200.webp</picture>
+<description>Сайт магазина автозапчастей: подбор по марке и модели, заявка по VIN, каталог с наличием и ценой, заказ и доставка. Лендинг — 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-magazina-avtozapchastey.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-magazina-kosmetiki">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-magazina-kosmetiki.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-magazina-kosmetiki</set-ids>
+<picture>https://ysddev.com/img/84-1200.webp</picture>
+<description>Сайт или интернет-магазин косметики: каталог с фильтрами по типу кожи, подбор ухода, корзина, оплата и доставка, бонусы. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-magazina-kosmetiki.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-magazina-odezhdy">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-magazina-odezhdy.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-magazina-odezhdy</set-ids>
+<picture>https://ysddev.com/img/90-1200.webp</picture>
+<description>Интернет-магазин одежды: каталог с фильтрами по размеру и цвету, размерная сетка, корзина, оплата и доставка. Лендинг — 15 000 ₽, магазин — от 35 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-magazina-odezhdy.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-massazha">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-massazha.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-massazha</set-ids>
+<picture>https://ysddev.com/img/92-1200.webp</picture>
+<description>Сайт массажного кабинета и SPA: виды массажа, длительность и цены, мастера, подарочные сертификаты, онлайн-запись. От 15 000 ₽, срок 1–3 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-massazha.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-mastera-na-chas">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-mastera-na-chas.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-mastera-na-chas</set-ids>
+<picture>https://ysddev.com/img/123-1200.webp</picture>
+<description>Сайт мастера на час, сантехника, электрика: прайс на работы, калькулятор вызова, районы выезда, отзывы, заявка в Telegram. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-mastera-na-chas.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-mebeli-na-zakaz">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-mebeli-na-zakaz.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-mebeli-na-zakaz</set-ids>
+<picture>https://ysddev.com/img/106-1200.webp</picture>
+<description>Сайт для мебели и кухонь на заказ: каталог проектов, материалы, квиз-расчёт стоимости, вызов замерщика. От 15 000 ₽, срок 1–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-mebeli-na-zakaz.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-medicinskogo-centra">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-medicinskogo-centra.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-medicinskogo-centra</set-ids>
+<picture>https://ysddev.com/img/108-1200.webp</picture>
+<description>Сайт медицинского центра: направления и врачи, прайс на приёмы и анализы, онлайн-запись, лицензия и документы. От 15 000 ₽, срок 3–7 дней. Удалённо по России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-medicinskogo-centra.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-natyazhnyh-potolkov">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-natyazhnyh-potolkov.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-natyazhnyh-potolkov</set-ids>
+<picture>https://ysddev.com/img/115-1200.webp</picture>
+<description>Сайт компании по натяжным потолкам: калькулятор по площади и углам, фото работ, виды полотен, заявка на бесплатный замер. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-natyazhnyh-potolkov.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-nedvizhimosti">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-nedvizhimosti.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-nedvizhimosti</set-ids>
+<picture>https://ysddev.com/img/98-1200.webp</picture>
+<description>Сайт агентства недвижимости, риелтора или ЖК: объекты и планировки, фильтры, ипотечный калькулятор, запись на показ. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-nedvizhimosti.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-okon">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-okon.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-okon</set-ids>
+<picture>https://ysddev.com/img/99-1200.webp</picture>
+<description>Сайт для установки окон и натяжных потолков: калькулятор стоимости, квиз для рекламы, фото объектов, запись на бесплатный замер. От 15 000 ₽, срок 1–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-okon.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-onlayn-shkoly">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-onlayn-shkoly.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-onlayn-shkoly</set-ids>
+<picture>https://ysddev.com/img/100-1200.webp</picture>
+<description>Сайт онлайн-школы или курса: программа по модулям, результат, преподаватели, тарифы, оплата, запись на вебинар. От 15 000 ₽, 1–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-onlayn-shkoly.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-optovoy-kompanii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-optovoy-kompanii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-optovoy-kompanii</set-ids>
+<picture>https://ysddev.com/img/102-1200.webp</picture>
+<description>Сайт оптового поставщика: каталог с оптовыми ценами, прайс-лист, личный кабинет покупателя, выгрузка из 1С и МойСклад, заявки в CRM. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-optovoy-kompanii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-pekarni">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-pekarni.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-pekarni</set-ids>
+<picture>https://ysddev.com/img/103-1200.webp</picture>
+<description>Сайт пекарни, кондитерской или домашнего кондитера: каталог с фото и ценами, заказ тортов, доставка и самовывоз. От 15 000 ₽, 1–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-pekarni.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-piccerii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-piccerii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-piccerii</set-ids>
+<picture>https://ysddev.com/img/104-1200.webp</picture>
+<description>Сайт пиццерии: меню с фильтрами, конструктор пиццы, корзина, зоны доставки, статус заказа, Telegram-бот. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-piccerii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-posutochnoy-arendy">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-posutochnoy-arendy.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-posutochnoy-arendy</set-ids>
+<picture>https://ysddev.com/img/109-1200.webp</picture>
+<description>Сайт посуточной аренды квартир и апартаментов: каталог объектов, календарь занятости, бронирование без комиссии, правила заезда. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-posutochnoy-arendy.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-proizvodstva">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-proizvodstva.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-proizvodstva</set-ids>
+<picture>https://ysddev.com/img/124-1200.webp</picture>
+<description>Сайт производственной компании: каталог продукции с характеристиками, мощности и оборудование, запрос КП, документы. От 15 000 ₽, срок 3–7 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-proizvodstva.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-prokata-avto">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-prokata-avto.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-prokata-avto</set-ids>
+<picture>https://ysddev.com/img/110-1200.webp</picture>
+<description>Сайт проката автомобилей: автопарк с ценами по дням, подбор по датам и классу, залог и условия, бронирование онлайн. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-prokata-avto.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-psihologa">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-psihologa.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-psihologa</set-ids>
+<picture>https://ysddev.com/img/116-1200.webp</picture>
+<description>Сайт психолога: с какими запросами работаете, образование и подход, формат и цена сессии, запись онлайн. От 15 000 ₽, срок 1–3 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-psihologa.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-remonta-kvartir">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-remonta-kvartir.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-remonta-kvartir</set-ids>
+<picture>https://ysddev.com/img/112-1200.webp</picture>
+<description>Сайт для ремонта квартир и отделки: калькулятор стоимости по м², примеры объектов, этапы и договор, вызов замерщика. От 15 000 ₽, 1–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-remonta-kvartir.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-repetitora">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-repetitora.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-repetitora</set-ids>
+<picture>https://ysddev.com/img/117-1200.webp</picture>
+<description>Сайт репетитора: предметы и классы, подготовка к ОГЭ и ЕГЭ, цена занятия, расписание, запись на пробный урок. От 15 000 ₽, срок 1–3 дня. Удалённо по России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-repetitora.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-restorana">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-restorana.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-restorana</set-ids>
+<picture>https://ysddev.com/img/118-1200.webp</picture>
+<description>Сайт ресторана или кафе: меню с ценами и фото, бронь столика, доставка, банкеты, адрес и часы. От 15 000 ₽, срок 1–4 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-restorana.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-salona-krasoty">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-salona-krasoty.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-salona-krasoty</set-ids>
+<picture>https://ysddev.com/img/121-1200.webp</picture>
+<description>Сайт салона красоты с онлайн-записью: услуги и цены, мастера, портфолио работ, запись в один клик. От 15 000 ₽, срок 1–3 дня, адаптив от 320 px.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-salona-krasoty.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-samozanyatogo">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-samozanyatogo.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-samozanyatogo</set-ids>
+<picture>https://ysddev.com/img/120-1200.webp</picture>
+<description>Сайт для самозанятого: услуги и цены, работы, запись и оплата онлайн с чеком из «Мой налог», документы по персональным данным. От 15 000 ₽, 1–3 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-samozanyatogo.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-servisnogo-centra">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-servisnogo-centra.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-servisnogo-centra</set-ids>
+<picture>https://ysddev.com/img/122-1200.webp</picture>
+<description>Сайт сервисного центра по ремонту телефонов, ноутбуков и техники: цены по моделям и неисправностям, статус ремонта, запись. От 15 000 ₽, срок 1–4 дня.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-servisnogo-centra.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-shinomontazha">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-shinomontazha.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-shinomontazha</set-ids>
+<picture>https://ysddev.com/img/126-1200.webp</picture>
+<description>Сайт шиномонтажа: цены по радиусу и типу авто, онлайн-запись на время, хранение шин, выездной шиномонтаж. От 15 000 ₽, срок 1–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-shinomontazha.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-shkoly-programmirovaniya">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-shkoly-programmirovaniya.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-shkoly-programmirovaniya</set-ids>
+<picture>https://ysddev.com/img/139-1200.webp</picture>
+<description>Сайт школы программирования и робототехники для детей: подбор курса по возрасту, программы, пробное занятие, расписание. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-shkoly-programmirovaniya.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-sportivnoy-sekcii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-sportivnoy-sekcii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-sportivnoy-sekcii</set-ids>
+<picture>https://ysddev.com/img/128-1200.webp</picture>
+<description>Сайт спортивной секции или клуба единоборств, плавания, футбола: группы по возрасту, расписание, тренеры, пробная тренировка, абонементы. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-sportivnoy-sekcii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-stomatologii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-stomatologii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-stomatologii</set-ids>
+<picture>https://ysddev.com/img/129-1200.webp</picture>
+<description>Сайт стоматологии: цены на лечение и имплантацию, врачи с опытом, онлайн-запись, лицензия и отзывы. От 15 000 ₽, срок 2–5 дней, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-stomatologii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-stroitelnoy-kompanii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-stroitelnoy-kompanii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-stroitelnoy-kompanii</set-ids>
+<picture>https://ysddev.com/img/130-1200.webp</picture>
+<description>Сайт строительной компании: услуги и этапы, объекты с фото, калькулятор стоимости, документы и допуски, заявка на расчёт. От 15 000 ₽, срок 3–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-stroitelnoy-kompanii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-studii-manikyura">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-studii-manikyura.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-studii-manikyura</set-ids>
+<picture>https://ysddev.com/img/131-1200.webp</picture>
+<description>Сайт студии маникюра и нейл-мастера: прайс, фото работ, мастера, онлайн-запись и запись через Telegram-бота. От 15 000 ₽, срок 1–3 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-studii-manikyura.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-svadebnogo-agentstva">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-svadebnogo-agentstva.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-svadebnogo-agentstva</set-ids>
+<picture>https://ysddev.com/img/133-1200.webp</picture>
+<description>Сайт свадебного или event-агентства: портфолио свадеб, пакеты и смета, планировщик бюджета, квиз и заявка. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-svadebnogo-agentstva.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-tancevalnoy-studii">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-tancevalnoy-studii.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-tancevalnoy-studii</set-ids>
+<picture>https://ysddev.com/img/135-1200.webp</picture>
+<description>Сайт танцевальной студии: направления и уровни, расписание, тренеры, абонементы, запись на пробное занятие. От 15 000 ₽, срок 1–3 дня, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-tancevalnoy-studii.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-tatu-salona">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-tatu-salona.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-tatu-salona</set-ids>
+<picture>https://ysddev.com/img/136-1200.webp</picture>
+<description>Сайт тату-салона или мастера: портфолио по стилям, эскизы, цены и расчёт, запись на консультацию, уход после сеанса. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-tatu-salona.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-turagentstva">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-turagentstva.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-turagentstva</set-ids>
+<picture>https://ysddev.com/img/137-1200.webp</picture>
+<description>Сайт турагентства и авторских туров: направления, программы по дням, цены и даты, подбор тура, заявка в Telegram. От 15 000 ₽, срок 2–5 дней.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-turagentstva.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-veterinarnoy-kliniki">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-veterinarnoy-kliniki.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-veterinarnoy-kliniki</set-ids>
+<picture>https://ysddev.com/img/140-1200.webp</picture>
+<description>Сайт ветеринарной клиники: услуги и цены, врачи, запись на приём, круглосуточный телефон, карта. От 15 000 ₽, срок 2–5 дней, удалённо по всей России.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-veterinarnoy-kliniki.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-videonablyudeniya">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-videonablyudeniya.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-videonablyudeniya</set-ids>
+<picture>https://ysddev.com/img/141-1200.webp</picture>
+<description>Сайт компании по видеонаблюдению и охранным системам: расстановка камер на плане, калькулятор комплекта, готовые решения, заявка на выезд. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-videonablyudeniya.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+<offer id="sayt-dlya-yazykovoy-shkoly">
+<name>Студия YSD DEV</name>
+<url>https://ysddev.com/sayt-dlya-yazykovoy-shkoly.html#brief</url>
+<price from="true">15000</price>
+<currencyId>RUR</currencyId>
+<categoryId>2</categoryId>
+<set-ids>s-sayt-dlya-yazykovoy-shkoly</set-ids>
+<picture>https://ysddev.com/img/142-1200.webp</picture>
+<description>Сайт школы иностранных языков: тест уровня, курсы и форматы, расписание, пробный урок, преподаватели, онлайн-оплата. От 15 000 ₽.</description>
+<param name="Рейтинг">4.89</param>
+<param name="Число отзывов">35</param>
+<param name="Годы опыта">4</param>
+<param name="Регион">Казань</param>
+<param name="Конверсия">1.2</param>
+<param name="Выполняется удаленно">true</param>
+<param name="Ссылка на создание заказа">https://ysddev.com/sayt-dlya-yazykovoy-shkoly.html#brief</param>
+<param name="Ссылка на чат">https://t.me/ysddev</param>
+<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
