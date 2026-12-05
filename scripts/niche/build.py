@@ -6,11 +6,12 @@ import glob, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data1 import N1
 from data2 import N2
+from data3 import N3
 
-NICHES = N1 + N2
+NICHES = N1 + N2 + N3
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 TPL = open('sayt-dlya-detejlinga.html', encoding='utf-8').read()
-DATE_RU, DATE_ISO = '2 декабря 2026', '2026-12-02'
+DATE_RU, DATE_ISO = '5 декабря 2026', '2026-12-05'  # дата новых страниц; готовые страницы не пересобираем
 NB = ' '
 
 # ---------- портфолио: id → (url, название, описание) ----------
@@ -102,9 +103,13 @@ def page(n):
 
 
 # ---------- страницы ----------
+made = 0
 for n in NICHES:
-    open('sayt-dlya-%s.html' % n['slug'], 'w', encoding='utf-8').write(page(n))
-print('pages:', len(NICHES))
+    path = 'sayt-dlya-%s.html' % n['slug']
+    if os.path.exists(path) and '--all' not in sys.argv:
+        continue  # готовую страницу не трогаем: в неё могли вноситься правки после сборки
+    open(path, 'w', encoding='utf-8').write(page(n)); made += 1
+print('pages:', made, 'of', len(NICHES))
 
 # ---------- «Сайты по отраслям» на всех страницах ----------
 ANCHOR = '<a href="/sayt-dlya-samozanyatogo.html">Сайт для самозанятого</a>'
