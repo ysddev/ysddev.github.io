@@ -55,7 +55,7 @@ for f in pages:
 
 now = datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
 x = ['<?xml version="1.0" encoding="UTF-8"?>', '<yml_catalog date="%s">' % now, '<shop>',
-     '<name>YSD DEV</name>', '<company>YSD DEV</company>', '<url>%s</url>' % BASE, '<email>hello@ysddev.com</email>',
+     '<name>YSD DEV</name>', '<company>YSD DEV</company>', '<url>%s</url>' % BASE, '<email>ysddev@yandex.ru</email>',
      '<currencies><currency id="RUR" rate="1"/></currencies>', '<categories>']
 x += ['<category id="%d"%s>%s</category>' % (i, ' parentId="%d"' % p if p else '', n) for i, p, n in CATS]
 x += ['</categories>', '<sets>']

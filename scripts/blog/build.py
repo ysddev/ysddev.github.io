@@ -124,7 +124,7 @@ def tail_from_brief(exclude):
 AUTHOR = {"@type": "Person", "name": "Софья Хрипунова", "jobTitle": "Разработчик сайтов и Telegram-ботов", "url": "https://ysddev.com/#about",
           "worksFor": {"@type": "Organization", "name": "YSD DEV", "url": "https://ysddev.com/"},
           "sameAs": ["https://profi.ru/profile/KhripunovaSM/", "https://profi.ru/profile/SherzodaYN/"]}
-PUB = {"@type": "ProfessionalService", "name": "YSD DEV", "url": "https://ysddev.com/", "email": "hello@ysddev.com", "image": "https://ysddev.com/og.png",
+PUB = {"@type": "ProfessionalService", "name": "YSD DEV", "url": "https://ysddev.com/", "email": "ysddev@yandex.ru", "image": "https://ysddev.com/og.png",
        "telephone": "+7 909 098-27-37", "sameAs": ["https://t.me/ysddev", "https://profi.ru/profile/KhripunovaSM/", "https://profi.ru/profile/SherzodaYN/"]}
 ARROW = re.search(r'<a class="btn" href="#brief">(<svg.*?</svg>)<span>Оценить мою задачу</span>', TPL, re.S).group(1)
 
