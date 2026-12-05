@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Фид услуг для поиска Яндекса (Вебмастер → «Услуги и предложения в поиске», категория «Исполнители»), 05.12.2026.
 Берёт услуги, цены и описания со страниц сайта (разметка Service) — своих цифр не добавляет.
-python3 scripts/feed/build.py → services.yml в корне сайта.
+python3 scripts/feed/build.py → services.xml в корне сайта (YML-фид; расширение .xml — чтобы сервер отдавал его как XML).
 Формат: https://yandex.ru/support/webmaster/search-appearance/services.html — одно предложение исполнителя на сет,
 сет = услуга, адрес сета = страница услуги."""
 import datetime, glob, html, json, os, re
@@ -75,5 +75,5 @@ for o in offers:
           '<param name="Об исполнителе">Студия YSD DEV, Казань: сайты, Telegram-боты и презентации под ключ. Работаем удалённо по всей России, смета и срок в первый день.</param>',
           '</offer>']
 x += ['</offers>', '</shop>', '</yml_catalog>']
-open('services.yml', 'w', encoding='utf-8').write('\n'.join(x) + '\n')
+open('services.xml', 'w', encoding='utf-8').write('\n'.join(x) + '\n')
 print('offers:', len(offers), '| pictures unique:', len(used) == len(offers))
