@@ -121,11 +121,9 @@ def tail_from_brief(exclude):
     t = re.sub(r'<div class="artnav">.*?</div>', lambda m: '<div class="artnav">' + artnav(exclude) + '</div>', t, count=1, flags=re.S)
     return t
 
-AUTHOR = {"@type": "Person", "name": "Софья Хрипунова", "jobTitle": "Разработчик сайтов и Telegram-ботов", "url": "https://ysddev.com/#about",
-          "worksFor": {"@type": "Organization", "name": "YSD DEV", "url": "https://ysddev.com/"},
-          "sameAs": ["https://profi.ru/profile/KhripunovaSM/", "https://profi.ru/profile/SherzodaYN/"]}
+AUTHOR = {"@type": "Organization", "name": "YSD DEV", "url": "https://ysddev.com/", "sameAs": ["https://profi.ru/profile/SherzodaYN/"]}
 PUB = {"@type": "ProfessionalService", "name": "YSD DEV", "url": "https://ysddev.com/", "email": "ysddev@yandex.ru", "image": "https://ysddev.com/og.png",
-       "telephone": "+7 909 098-27-37", "sameAs": ["https://t.me/ysddev", "https://profi.ru/profile/KhripunovaSM/", "https://profi.ru/profile/SherzodaYN/"]}
+       "telephone": "+7 909 098-27-37", "sameAs": ["https://t.me/ysddev", "https://profi.ru/profile/SherzodaYN/"]}
 ARROW = re.search(r'<a class="btn" href="#brief">(<svg.*?</svg>)<span>Оценить мою задачу</span>', TPL, re.S).group(1)
 
 for a in ARTICLES:
@@ -145,8 +143,8 @@ for a in ARTICLES:
     cta_href, cta_txt = a['cta']
     main = ('<main id="top"><section class="hero svc"><div class="wrap"><nav class="crumbs" aria-label="Хлебные крошки"><a href="/">YSD DEV</a><span>/</span>'
             '<a href="/stati.html">Статьи</a></nav><h1>%s</h1><p class="lead">%s</p>'
-            '<p class="byline">Автор — <a href="/#about">Софья Хрипунова</a>, разработчик YSD DEV · отзывы клиентов на '
-            '<a href="https://profi.ru/profile/KhripunovaSM/" target="_blank" rel="noopener">Профи.ру</a> · <time datetime="%s">%s</time></p>'
+            '<p class="byline">Автор — <a href="/#about">студия YSD DEV</a> · отзывы клиентов на '
+            '<a href="https://profi.ru/profile/SherzodaYN/" target="_blank" rel="noopener">Профи.ру</a> · <time datetime="%s">%s</time></p>'
             '<div class="ansbox"><b>Коротко</b><p>%s</p></div>'
             '<div class="cta" style="margin-top:34px"><a class="btn" href="#brief">%s<span>Оценить мою задачу</span></a>'
             '<a class="btn ghost" href="%s">%s</a></div></div></section>'
