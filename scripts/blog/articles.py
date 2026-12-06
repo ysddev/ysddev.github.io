@@ -407,8 +407,9 @@ from articles2 import MORE
 ARTICLES += MORE
 from articles3 import MORE3
 from articles4 import MORE4
-NEW_SLUGS = [a['slug'] for a in MORE3 + MORE4]
-ARTICLES += MORE3 + MORE4
+from articles5 import MORE5
+NEW_SLUGS = [a['slug'] for a in MORE3 + MORE4 + MORE5]
+ARTICLES += MORE3 + MORE4 + MORE5
 
 for _a in ARTICLES:
     for _k in ('body', 'short', 'lead'):
