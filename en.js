@@ -67,7 +67,7 @@ sl38:"Car detailing website — from 15 000 ₽", sl39:"Medical centre website �
     pn1:"off your first order — any service<small>applied right in the quote, no promo codes; a website is still from 15 000 ₽</small>", pn2:"scoping and the quote", pn3:"days of revisions after handover — depends on the package", pn3b:"up to 60",
     status:"Taking new projects",
     h1a:"Websites and online stores, Telegram bots, AI assistants, Yandex Direct and VK ads, SEO, design and decks", h1b:"end to end.",
-    sub:"You get a fixed quote and a firm deadline on day one, progress every day, and 14 days of free revisions.", proof:'<a href="#works"><b>180+</b> live projects</a><a href="#reviews"><b>60+</b> reviews, rated 5.0</a><a href="#prices"><b>200</b> services, one price list</a>',
+    sub:"You get a fixed quote and a firm deadline on day one, progress every day, and 14 days of free revisions.", proof:'<a href="#works"><b>180+</b> live projects</a><a href="#reviews"><b>60+</b> reviews, average 4.9</a><a href="#prices"><b>200</b> services, one price list</a>',
     cta1:"Send a request", cta2:"Services & pricing",
     st0v:"★★★★★", st1:"Reviews from Profi.ru", st2:"Specialists", st2v:"2", st3:"Services", st4:"Lead time", st4v:"from 1 day",
     ey1:"Services", "s-h":"What we build",
