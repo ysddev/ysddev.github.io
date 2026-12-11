@@ -98,7 +98,7 @@ HQ = ('<!--cro:hq--><form class="hq" id="hq" onsubmit="return false" aria-label=
       '<p class="hq-s">Оставьте контакт — ответим в течение 5 минут, уточним задачу и назовём точную цену. Оценка бесплатная.</p>'
       '<input id="hqC" type="text" placeholder="Телефон, Telegram или почта" autocomplete="on" aria-label="Куда ответить">'
       '<small class="cerr" id="hqE" hidden>Напишите, как с вами связаться: телефон, почта или Telegram.</small>'
-      '<textarea id="hqD" rows="2" placeholder="Что нужно сделать — можно в двух словах" aria-label="Что нужно сделать"></textarea>'
+      '<textarea id="hqD" rows="2" placeholder="Что нужно сделать" aria-label="Что нужно сделать — можно в двух словах"></textarea>'
       '<label class="agree"><input type="checkbox" id="hqA"><span>Даю <a class="lk" href="/soglasie.html" target="_blank">согласие на обработку персональных данных</a></span></label>'
       '<button class="btn" id="hqS" type="button"><span>Получить смету</span></button>'
       '<p class="hint" id="hqH">Отвечаем круглосуточно. Как обрабатываются данные — в <a class="lk" href="/privacy.html" target="_blank">политике</a>.</p>'
@@ -127,7 +127,7 @@ CSS_SVC = '''<style id="cro-svc">
 .hq{display:grid;gap:14px;border:1px solid rgba(255,255,255,.2);border-radius:20px;background:rgba(255,255,255,.05);padding:26px 26px 22px}
 .hq-t{font-size:23px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
 .hq-s{margin:-6px 0 2px;color:var(--dim);font-size:14px;line-height:1.5}
-.hq textarea{min-height:0;height:76px;resize:none}
+.hq textarea{min-height:0;height:84px;resize:none}
 .hq .cerr{margin-top:-6px}
 .hq .btn{justify-content:center;width:100%}
 .hq .hint{text-align:center}
@@ -191,24 +191,30 @@ CC_NEW = ('Сайт использует cookie и Яндекс Метрику<s
           'можно отказаться</span>. <a class="lk" href="/privacy.html#cookie">Подробнее</a>')
 
 
+def strip(s):
+    """Убрать всё, что скрипт ставил раньше (кроме блока отзывов — он пересобирается на месте): так правка
+    вёрстки или стилей в этом файле доезжает до уже обработанных страниц."""
+    s = re.sub(r'<style id="cro-(?:svc|cc)">.*?</style>', '', s, flags=re.S)
+    s = re.sub(r'<script id="cro-hq">.*?</script>', '', s, flags=re.S)
+    s = re.sub(r'<!--cro:(rate|hq)-->.*?<!--/cro:\1-->', '', s, flags=re.S)
+    return s
+
+
 def patch(f, s):
     o = s
+    s = strip(s)
     # --- все страницы: плашка cookie ---
     if 'id="cc"' in s:
-        if 'id="cro-cc"' not in s:
-            s = s.replace('</head>', CSS_CC + '</head>', 1)
+        s = s.replace('</head>', CSS_CC + '</head>', 1)
         s = s.replace(CC_OLD, CC_NEW)
     # --- страницы услуг ---
     svc = 'class="hero svc"' in s and 'class="facts"' in s and 'id="form"' in s and 'class="upd"' in s
     if svc:
-        if 'id="cro-svc"' not in s:
-            s = s.replace('</head>', CSS_SVC + '</head>', 1)
+        s = s.replace('</head>', CSS_SVC + '</head>', 1)
         i = s.find('<section class="hero svc">'); j = s.find('</section>', i)
         hero = s[i:j]
-        if '<!--cro:hq-->' not in hero:
-            assert hero.endswith('</div></div>'), f
-            hero = hero[:-6] + ('' if '<!--cro:rate-->' in hero else RATE) + HQ + '</div>'
-            s = s[:i] + hero + s[j:]
+        assert hero.endswith('</div></div>'), f
+        s = s[:i] + hero[:-6] + RATE + HQ + '</div>' + s[j:]
         if '<!--cro:rev-->' in s:  # отзывы могли обновиться на главной — блок пересобираем
             s = re.sub(r'<!--cro:rev-->.*?<!--/cro:rev-->', lambda m: reviews(f), s, count=1, flags=re.S)
         else:
@@ -221,8 +227,7 @@ def patch(f, s):
             s = s[:at] + reviews(f) + s[at:]
         a = s.find('<header'); b = s.find('</header>')
         s = s[:a] + s[a:b].replace('<a href="/#reviews">Отзывы</a>', '<a href="#reviews">Отзывы</a>') + s[b:]
-        if 'id="cro-hq"' not in s:
-            s = s.replace('</body>', JS_HQ + '</body>', 1)
+        s = s.replace('</body>', JS_HQ + '</body>', 1)
     return s, s != o
 
 
