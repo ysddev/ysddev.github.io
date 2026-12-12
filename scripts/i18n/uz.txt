@@ -216,7 +216,7 @@ bs2 = Smeta va muddatni yuboramiz
 bs2d = Birinchi kuni va bepul. Narxni yozma ravishda belgilaymiz.
 bs3 = Ishni boshlaymiz
 bs3d = Har kuni bosqichlarni koʻrsatamiz, topshirgandan keyin 14 kun tuzatish — bepul.
-ctc0 = Shakllarni yoqtirmaysizmi —
+ctc0 = Formalarni yoqtirmaysizmi? Toʻgʻridan-toʻgʻri yozing
 f1 = Ismingiz
 f2 = Qayerga javob beraylik
 f3 = Nima qilish kerak
@@ -339,7 +339,7 @@ aiS = Darhol javob beramiz · kerak boʻlsa, odamni chaqiramiz
 mb1 = Ariza qoldirish
 lb-z = Ishni bosing — kattalashtirish
 ph0 = Sizga qanday murojaat qilaylik
-ph1 = Telefon, pochta yoki Telegram
+ph1 = Telefon, pochta yoki ijtimoiy tarmoq
 ph2 = Qisqacha: qanday biznes va nima qilish kerak
 aiPh = Buyurtma haqida xohlagan narsani soʻrang
 _left = Qoldi:
@@ -460,3 +460,7 @@ _h = /soat
 =Документы = Hujjatlar
 =Консультант = Maslahatchi
 _trn = Rus tilidan tarjima
+ctc1 = Telegram-bot
+ctc2 = Pochta
+ctc3 = Telefon
+cerr0 = Siz bilan qanday bogʻlanishni yozing: telefon, pochta yoki ijtimoiy tarmoq.
