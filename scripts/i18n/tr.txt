@@ -333,3 +333,6 @@ ctc1 = Telegram botu
 ctc2 = E-posta
 ctc3 = Telefon
 cerr0 = Size nasıl ulaşabileceğimizi yazın: telefon, e-posta veya sosyal medya.
+~Previous = Geri
+~Next = İleri
+=Открыть проект ↗ = Projeyi aç ↗

@@ -47,7 +47,17 @@
   }
   var names = null;
   try { names = new Intl.DisplayNames([loc('d')], { type: 'region' }); } catch (e) {}
-  function cname(k) { if (k === 'EU') return t('_eu'); try { return names ? names.of(k) : k; } catch (e) { return k; } }
+  var CN = { // названия стран там, где браузер не знает язык страницы: RU KZ UZ TJ KG AZ AM TR US EU
+    tg: 'Русия,Қазоқистон,Ӯзбекистон,Тоҷикистон,Қирғизистон,Озарбойҷон,Арманистон,Туркия,ИМА,Минтақаи евро',
+    uz: 'Rossiya,Qozogʻiston,Oʻzbekiston,Tojikiston,Qirgʻiziston,Ozarbayjon,Armaniston,Turkiya,AQSH,Yevrozona',
+    kk: 'Ресей,Қазақстан,Өзбекстан,Тәжікстан,Қырғызстан,Әзербайжан,Армения,Түркия,АҚШ,Еуроаймақ',
+    ky: 'Россия,Казакстан,Өзбекстан,Тажикстан,Кыргызстан,Азербайжан,Армения,Түркия,АКШ,Евроаймак',
+    az: 'Rusiya,Qazaxıstan,Özbəkistan,Tacikistan,Qırğızıstan,Azərbaycan,Ermənistan,Türkiyə,ABŞ,Avrozona',
+    hy: 'Ռուսաստան,Ղազախստան,Ուզբեկստան,Տաջիկստան,Ղրղզստան,Ադրբեջան,Հայաստան,Թուրքիա,ԱՄՆ,Եվրոգոտի' };
+  var CNK = ['RU', 'KZ', 'UZ', 'TJ', 'KG', 'AZ', 'AM', 'TR', 'US', 'EU'];
+  function cname(k) {
+    if (CN[UL]) { var i = CNK.indexOf(k); if (i >= 0) return CN[UL].split(',')[i]; }
+    if (k === 'EU') return t('_eu'); try { return names ? names.of(k) : k; } catch (e) { return k; } }
   function sym(cur) {
     try {
       var p = new Intl.NumberFormat(UL, { style: 'currency', currency: cur, currencyDisplay: 'narrowSymbol' }).formatToParts(1);

@@ -65,6 +65,45 @@ def load_dict(code):
 LABEL = {'tg': 'TJ', 'kk': 'KZ', 'ky': 'KG', 'hy': 'AM', 'ka': 'GE', 'tk': 'TM'}
 
 
+def _ex_src():
+    out = {}
+    for ln in open(os.path.join(HERE, 'ex', 'src.txt'), encoding='utf-8'):
+        ln = ln.rstrip('\n')
+        if ln and not ln.startswith('#'):
+            k, v = ln.split(' = ', 1)
+            out[int(k)] = v
+    return out
+
+
+def _ru2en(src_html):
+    """рус. → англ. для работ и прайса (англ. текст — ключ словаря у языков с запасным английским)."""
+    m = {}
+    for t, te, s_, se in re.findall(r'\{c:"[a-z]+",t:"((?:[^"\\]|\\.)*)",te:"((?:[^"\\]|\\.)*)",s:"((?:[^"\\]|\\.)*)",se:"((?:[^"\\]|\\.)*)"', src_html):
+        m[t] = te
+        m[s_] = se
+    for ru, en in re.findall(r'ru:"([^"]*)", *en:"([^"]*)", *items', src_html) + re.findall(r'^\["([^"]+)","([^"]+)","[^"]*"\]', src_html, re.M):
+        m[ru] = en
+    return m
+
+
+def load_ex(code, fb, src_html):
+    """Переводы работ, меток и прайса: scripts/i18n/ex/<lang>.txt («номер = перевод», номер из ex/src.txt)."""
+    p = os.path.join(HERE, 'ex', code + '.txt')
+    if not os.path.exists(p):
+        return {}
+    src, r2e, d = _ex_src(), _ru2en(src_html), {}
+    for ln in open(p, encoding='utf-8'):
+        ln = ln.rstrip('\n')
+        if not ln.strip() or ln.startswith('#'):
+            continue
+        k, v = ln.split(' = ', 1)
+        ru = src[int(k)]
+        d['~' + ru] = v.strip()
+        if fb == 'en' and ru in r2e:
+            d['~' + r2e[ru]] = v.strip()
+    return d
+
+
 def load_rev(code):
     """Переводы отзывов: scripts/i18n/rev/<lang>.txt — «N = текст», «w:услуга = перевод», «m = 12 месяцев через запятую»."""
     p = os.path.join(HERE, 'rev', code + '.txt')
@@ -155,7 +194,12 @@ def with_chrome(s, code):
 def localize(src, code, dirn, fb, ogl):
     d = load_dict(code)
     if fb == 'en' and code != 'en':  # чего нет в словаре — по-английски, а не по-русски
-        d = {**{k: v for k, v in load_dict('en').items() if not k.startswith('_')}, **d}
+        d = {**{k: v for k, v in load_dict('en').items() if not k.startswith('_')}, **load_ex('en', 'en', src), **d}
+    d = {**d, **load_ex(code, fb, src)}
+    if code != 'ru':  # статьи только на русском: блок статей и ссылку «Статьи» на других языках не показываем
+        s0 = src
+        src = re.sub(r'<!--blog--><section id="blog">.*?</section>', '', src, count=1, flags=re.S)
+        src = re.sub(r'<a href="/stati\.html" data-i="nav8">[^<]*</a>', '', src)
     s = src
     # тексты data-i: с конца, чтобы не сбить позиции
     fr = fragments(s)
@@ -232,7 +276,8 @@ def _swap(s, src, val):
         return s
     e = html.escape(src, quote=False)
     v = html.escape(val, quote=False)
-    s = re.sub(r'>(\s*)' + re.escape(e) + r'(\s*)<', lambda m: '>' + m.group(1) + v + m.group(2) + '<', s)
+    for e2 in {e, src}:  # в разметке «&» бывает и неэкранированным
+        s = re.sub(r'>(\s*)' + re.escape(e2) + r'(\s*)<', lambda m: '>' + m.group(1) + v + m.group(2) + '<', s)
     s = s.replace('="%s"' % html.escape(src, quote=True), '="%s"' % html.escape(re.sub('<[^>]+>', '', val), quote=True))
     return s
 

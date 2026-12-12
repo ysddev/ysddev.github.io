@@ -379,3 +379,6 @@ ctc1 = Telegram bot
 ctc2 = E-poçt
 ctc3 = Telefon
 cerr0 = Sizinlə necə əlaqə saxlayaq, yazın: telefon, e-poçt və ya sosial şəbəkə.
+~Назад = Geri
+~Вперёд = İrəli
+=Открыть проект ↗ = Layihəni aç ↗

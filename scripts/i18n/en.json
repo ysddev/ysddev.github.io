@@ -470,5 +470,6 @@
  "ctc1": "Telegram bot",
  "ctc2": "E-mail",
  "ctc3": "Phone",
- "cerr0": "Tell us how to reach you: phone, e-mail or social media."
+ "cerr0": "Tell us how to reach you: phone, e-mail or social media.",
+ "=Открыть проект ↗": "Open project ↗"
 }
