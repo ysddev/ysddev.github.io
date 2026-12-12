@@ -19,17 +19,15 @@ from htmlfrag import fragments  # noqa: E402
 
 SITE = 'https://ysddev.com'
 # код, название, направление, язык подстановки для списков (работы, прайс), локаль og
-LANGS = [
+LANGS = [  # топ-10 (решение владельца 13.12.2026); словари остальных языков лежат в папке, но не собираются
     ('ru', 'Русский', 'ltr', 'ru', 'ru_RU'), ('en', 'English', 'ltr', 'en', 'en_US'),
     ('tg', 'Тоҷикӣ', 'ltr', 'ru', 'tg_TJ'), ('uz', 'Oʻzbekcha', 'ltr', 'ru', 'uz_UZ'), ('kk', 'Қазақша', 'ltr', 'ru', 'kk_KZ'),
     ('ky', 'Кыргызча', 'ltr', 'ru', 'ky_KG'), ('az', 'Azərbaycanca', 'ltr', 'ru', 'az_AZ'), ('hy', 'Հայերեն', 'ltr', 'ru', 'hy_AM'),
-    ('ka', 'ქართული', 'ltr', 'ru', 'ka_GE'), ('tk', 'Türkmençe', 'ltr', 'ru', 'tk_TM'), ('mn', 'Монгол', 'ltr', 'en', 'mn_MN'),
-    ('tr', 'Türkçe', 'ltr', 'en', 'tr_TR'), ('de', 'Deutsch', 'ltr', 'en', 'de_DE'), ('fr', 'Français', 'ltr', 'en', 'fr_FR'),
-    ('es', 'Español', 'ltr', 'en', 'es_ES'), ('it', 'Italiano', 'ltr', 'en', 'it_IT'), ('pt', 'Português', 'ltr', 'en', 'pt_PT'),
-    ('pl', 'Polski', 'ltr', 'en', 'pl_PL'), ('sr', 'Srpski', 'ltr', 'en', 'sr_RS'), ('ro', 'Română', 'ltr', 'en', 'ro_RO'),
-    ('ar', 'العربية', 'rtl', 'en', 'ar_AE'), ('he', 'עברית', 'rtl', 'en', 'he_IL'), ('zh', '中文', 'ltr', 'en', 'zh_CN'),
-    ('ja', '日本語', 'ltr', 'en', 'ja_JP'), ('hi', 'हिन्दी', 'ltr', 'en', 'hi_IN'),
+    ('tr', 'Türkçe', 'ltr', 'en', 'tr_TR'), ('de', 'Deutsch', 'ltr', 'en', 'de_DE'),
 ]
+# убранные языки: старый адрес ведёт на ближайшую версию
+GONE = {'ka': '/', 'tk': '/', 'mn': '/en/', 'fr': '/en/', 'es': '/en/', 'it': '/en/', 'pt': '/en/', 'pl': '/en/',
+        'sr': '/en/', 'ro': '/en/', 'ar': '/en/', 'he': '/en/', 'zh': '/en/', 'ja': '/en/', 'hi': '/en/'}
 
 
 # строки из скриптов с пробелом по краю: в файлах .txt пишутся без пробелов
@@ -243,6 +241,8 @@ def static_text(s, d, fb):
 def sitemap(codes):
     p = os.path.join(ROOT, 'sitemap.xml')
     sm = open(p, encoding='utf-8').read()
+    for g in GONE:
+        sm = re.sub(r'<url><loc>%s</loc>.*?</url>\n?' % re.escape(url(g)), '', sm)
     add = ''
     for c in codes:
         loc = url(c)
@@ -250,7 +250,14 @@ def sitemap(codes):
             add += f'<url><loc>{loc}</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>\n'
     if add:
         sm = sm.replace('</urlset>', add + '</urlset>')
-        open(p, 'w', encoding='utf-8').write(sm)
+    open(p, 'w', encoding='utf-8').write(sm)
+    for g, to in GONE.items():
+        os.makedirs(os.path.join(ROOT, g), exist_ok=True)
+        open(os.path.join(ROOT, g, 'index.html'), 'w', encoding='utf-8').write(
+            '<!DOCTYPE html><html><head><meta charset="utf-8"><title>YSD DEV</title>'
+            f'<meta name="robots" content="noindex"><link rel="canonical" href="{SITE}{to}">'
+            f'<meta http-equiv="refresh" content="0;url={to}"></head>'
+            f'<body><a href="{to}">ysddev.com</a></body></html>')
 
 
 def main():
