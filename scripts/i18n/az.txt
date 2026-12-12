@@ -216,7 +216,7 @@ bs2 = Smeta və müddəti göndəririk
 bs2d = İlk gün və pulsuz. Qiyməti yazılı təsbit edirik.
 bs3 = İşə başlayırıq
 bs3d = Mərhələləri hər gün göstəririk, təhvildən sonra 14 gün düzəliş — pulsuz.
-ctc0 = Formaları sevmirsinizsə —
+ctc0 = Formaları sevmirsiniz? Birbaşa yazın
 f1 = Adınız
 f2 = Haraya cavab verək
 f3 = Nə etmək lazımdır
@@ -254,7 +254,7 @@ aiS = Dərhal cavab veririk · lazım olsa, insanı çağırırıq
 mb1 = Müraciət et
 lb-z = İşə toxunun — böyütmək
 ph0 = Sizə necə müraciət edək
-ph1 = Telefon, poçt və ya Telegram
+ph1 = Telefon, e-poçt və ya sosial şəbəkə
 ph2 = Qısaca: hansı biznes və nə etmək lazımdır
 aiPh = Sifariş haqqında istədiyinizi soruşun
 _left = Qaldı:
@@ -375,3 +375,7 @@ _h = /saat
 =Документы = Sənədlər
 =Консультант = Məsləhətçi
 _trn = Rus dilindən tərcümə
+ctc1 = Telegram bot
+ctc2 = E-poçt
+ctc3 = Telefon
+cerr0 = Sizinlə necə əlaqə saxlayaq, yazın: telefon, e-poçt və ya sosial şəbəkə.

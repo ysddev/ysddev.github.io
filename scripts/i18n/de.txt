@@ -207,7 +207,7 @@ bs2 = Wir senden Angebot und Termin
 bs2d = Am ersten Tag und kostenlos. Der Preis wird schriftlich festgehalten.
 bs3 = Wir legen los
 bs3d = Fortschritt jeden Tag; 14 Tage kostenlose Korrekturen nach Übergabe.
-ctc0 = Keine Lust auf Formulare —
+ctc0 = Keine Lust auf Formulare? Schreiben Sie uns direkt
 f1 = Ihr Name
 f2 = Wohin antworten
 f3 = Was soll gemacht werden
@@ -245,7 +245,7 @@ aiS = Sofortige Antworten · bei Bedarf übernimmt ein Mensch
 mb1 = Anfrage senden
 lb-z = Zum Vergrößern antippen
 ph0 = Wie dürfen wir Sie ansprechen
-ph1 = Telefon, E-Mail oder Telegram
+ph1 = Telefon, E-Mail oder Social Media
 ph2 = Kurz: Ihr Geschäft und was zu tun ist
 aiPh = Fragen Sie alles zu Ihrem Auftrag
 _left = Noch:
@@ -329,3 +329,7 @@ _h = /Std.
 =Софья на Профи.ру, = Sofya auf Profi.ru,
 =Юсуф на Профи.ру = Yusuf auf Profi.ru
 _trn = Aus dem Russischen übersetzt
+ctc1 = Telegram-Bot
+ctc2 = E-Mail
+ctc3 = Telefon
+cerr0 = Schreiben Sie, wie wir Sie erreichen: Telefon, E-Mail oder Social Media.
