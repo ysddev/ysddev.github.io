@@ -459,3 +459,4 @@ _h = /soat
 =Студия = Studiya
 =Документы = Hujjatlar
 =Консультант = Maslahatchi
+_trn = Rus tilidan tarjima
