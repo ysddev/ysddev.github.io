@@ -75,7 +75,7 @@
   var CF = {};
   // где Intl пишет код валюты, ставим местное обозначение
   var SYM = { TJS: 'смн', UZS: UL === 'uz' ? 'soʻm' : 'сум', KGS: 'сом', KZT: '₸', TMT: 'manat', AZN: '₼', AMD: '֏', GEL: '₾',
-    MNT: '₮', BYN: 'Br', MDL: 'lei', RON: 'lei', RSD: UL === 'sr' ? 'din.' : 'RSD', TRY: '₺', INR: '₹', PLN: 'zł', AED: 'AED' };
+    MNT: '₮', BYN: 'Br', MDL: 'lei', RON: 'lei', RSD: UL === 'sr' ? 'din.' : 'RSD', AED: 'AED' };
   function money(v, cur) {
     try {
       var L = FB === 'ru' ? 'ru-RU' : loc('n');

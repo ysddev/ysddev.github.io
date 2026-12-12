@@ -127,7 +127,9 @@ def localize(src, code, dirn, fb, ogl):
     s = re.sub(r'<(?:input|textarea)\b[^>]*>', ph, s)
     s = static_text(s, d, fb)
     t, desc = d.get('_title'), d.get('_desc')
-    s = s.replace('<html lang="ru">', f'<html lang="{code}" class="en"' + (' dir="rtl"' if dirn == 'rtl' else '') + '>', 1)
+    s = s.replace('<html lang="ru">', f'<html lang="{code}" class="en">', 1)
+    if dirn == 'rtl':  # сетка сайта остаётся как есть, а текст в блоках идёт справа налево
+        s = s.replace('</head>', '<style>p,h1,h2,h3,h4,li,summary,figcaption,blockquote,label,.lead,.who,.trm,.amt,.nm,.pt,.cty,.ft-col a,.slinks a{direction:rtl;text-align:right}</style></head>', 1)
     if t:
         s = re.sub(r'<title>.*?</title>', '<title>%s</title>' % html.escape(t, quote=False), s, count=1)
         s = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + html.escape(t, quote=True), s, count=1)
