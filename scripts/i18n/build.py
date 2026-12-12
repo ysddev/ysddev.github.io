@@ -1,0 +1,231 @@
+#!/usr/bin/env python3
+"""Языковые версии главной: /en/, /tg/, /uz/ … — тот же сайт, переведённый.
+
+Запуск: python3 scripts/i18n/build.py
+Тексты: scripts/i18n/<lang>.json (ключи как data-i на главной; «_title», «_desc» — заголовок и описание;
+«~строка» — перевод строк из списков работ, прайса и отзывов). Чего нет в словаре — остаётся как на русской главной.
+Русская главная index.html — основа: сборщик только вписывает в неё переключатель языков и hreflang.
+"""
+import html
+import json
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
+sys.path.insert(0, HERE)
+from htmlfrag import fragments  # noqa: E402
+
+SITE = 'https://ysddev.com'
+# код, название, направление, язык подстановки для списков (работы, прайс), локаль og
+LANGS = [
+    ('ru', 'Русский', 'ltr', 'ru', 'ru_RU'), ('en', 'English', 'ltr', 'en', 'en_US'),
+    ('tg', 'Тоҷикӣ', 'ltr', 'ru', 'tg_TJ'), ('uz', 'Oʻzbekcha', 'ltr', 'ru', 'uz_UZ'), ('kk', 'Қазақша', 'ltr', 'ru', 'kk_KZ'),
+    ('ky', 'Кыргызча', 'ltr', 'ru', 'ky_KG'), ('az', 'Azərbaycanca', 'ltr', 'ru', 'az_AZ'), ('hy', 'Հայերեն', 'ltr', 'ru', 'hy_AM'),
+    ('ka', 'ქართული', 'ltr', 'ru', 'ka_GE'), ('tk', 'Türkmençe', 'ltr', 'ru', 'tk_TM'), ('mn', 'Монгол', 'ltr', 'en', 'mn_MN'),
+    ('tr', 'Türkçe', 'ltr', 'en', 'tr_TR'), ('de', 'Deutsch', 'ltr', 'en', 'de_DE'), ('fr', 'Français', 'ltr', 'en', 'fr_FR'),
+    ('es', 'Español', 'ltr', 'en', 'es_ES'), ('it', 'Italiano', 'ltr', 'en', 'it_IT'), ('pt', 'Português', 'ltr', 'en', 'pt_PT'),
+    ('pl', 'Polski', 'ltr', 'en', 'pl_PL'), ('sr', 'Srpski', 'ltr', 'en', 'sr_RS'), ('ro', 'Română', 'ltr', 'en', 'ro_RO'),
+    ('ar', 'العربية', 'rtl', 'en', 'ar_AE'), ('he', 'עברית', 'rtl', 'en', 'he_IL'), ('zh', '中文', 'ltr', 'en', 'zh_CN'),
+    ('ja', '日本語', 'ltr', 'en', 'ja_JP'), ('hi', 'हिन्दी', 'ltr', 'en', 'hi_IN'),
+]
+
+
+# строки из скриптов с пробелом по краю: в файлах .txt пишутся без пробелов
+SPACED = ['от ', 'from ', 'заказ на ', 'order ', 'Исполнитель: ', 'Specialist: ', 'Оценка ', 'Rating ',
+          ' на Профи.ру', ' on Profi.ru']
+# поля заявки, которую читает владелец: всегда по-русски
+LEAD = ['_greet', '_task', '_name', '_contact', '_from', '_noTask']
+
+
+def load_dict(code):
+    """<lang>.json или <lang>.txt (строки «ключ = текст»)."""
+    pj, pt = os.path.join(HERE, code + '.json'), os.path.join(HERE, code + '.txt')
+    if os.path.exists(pj):
+        d = json.load(open(pj, encoding='utf-8'))
+    else:
+        d = {}
+        for ln in open(pt, encoding='utf-8'):
+            ln = ln.rstrip('\n')
+            if not ln.strip() or ln.startswith('#'):
+                continue
+            k, v = ln.split(' = ', 1)
+            d[k.strip()] = v.strip()
+    sp = {s.strip(): s for s in SPACED}
+    for k in list(d):
+        if k.startswith('~') and k[1:] in sp:
+            src = sp[k[1:]]
+            v = d.pop(k)
+            d['~' + src] = (' ' if src.startswith(' ') else '') + v.strip() + (' ' if src.endswith(' ') else '')
+    for k in LEAD:
+        d.pop(k, None)
+    return d
+
+
+def available():
+    return [l for l in LANGS if l[0] == 'ru' or any(os.path.exists(os.path.join(HERE, l[0] + x)) for x in ('.json', '.txt'))]
+
+
+def url(code):
+    return SITE + ('/' if code == 'ru' else f'/{code}/')
+
+
+def lang_select(cur):
+    opts = ''.join(f'<option value="{"/" if c == "ru" else "/" + c + "/"}" lang="{c}"{" selected" if c == cur else ""}>{n}</option>'
+                   for c, n, *_ in available())
+    return (f'<!--i18n:lang--><div class="lang"><span class="lcur" aria-hidden="true">{cur.upper()}</span>'
+            f'<select id="langSel" aria-label="Language / Язык">{opts}</select></div><!--/i18n:lang-->')
+
+
+def alternates():
+    a = ''.join(f'<link rel="alternate" hreflang="{c}" href="{url(c)}">' for c, *_ in available())
+    return f'<!--i18n:alt-->{a}<link rel="alternate" hreflang="x-default" href="{SITE}/"><!--/i18n:alt-->'
+
+
+LANG_DIV = re.compile(r'(<!--i18n:lang-->.*?<!--/i18n:lang-->|<div class="lang" role="group" aria-label="Language">.*?</div>)', re.S)
+ALT = re.compile(r'<!--i18n:alt-->.*?<!--/i18n:alt-->', re.S)
+
+
+def with_chrome(s, code):
+    """Переключатель языков и hreflang (одинаковые на всех версиях)."""
+    s, n = LANG_DIV.subn(lambda m: lang_select(code), s, count=1)
+    assert n == 1, 'lang switch not found'
+    if ALT.search(s):
+        s = ALT.sub(lambda m: alternates(), s, count=1)
+    else:
+        s = s.replace('<link rel="canonical"', alternates() + '\n<link rel="canonical"', 1)
+    return s
+
+
+def localize(src, code, dirn, fb, ogl):
+    d = load_dict(code)
+    if fb == 'en' and code != 'en':  # чего нет в словаре — по-английски, а не по-русски
+        d = {**{k: v for k, v in load_dict('en').items() if not k.startswith('_')}, **d}
+    s = src
+    # тексты data-i: с конца, чтобы не сбить позиции
+    fr = fragments(s)
+    seen = {}
+    occ = []
+    for k, a, b in fr:  # номер вхождения ключа: «nav4@1» — второе вхождение, если текст у него другой
+        occ.append((k, a, b, seen.get(k, 0)))
+        seen[k] = seen.get(k, 0) + 1
+    for k, a, b, n in sorted(occ, key=lambda x: -x[1]):
+        if re.fullmatch(r'\d+', k):
+            continue
+        v = d.get(f'{k}@{n}', d.get(k))
+        if v is None:
+            continue
+        s = s[:a] + v + s[b:]
+
+    def ph(m):
+        t = m.group(0)
+        k = re.search(r'data-ph="([^"]+)"', t)
+        if k and k.group(1) in d:
+            t = re.sub(r'placeholder="[^"]*"', 'placeholder="%s"' % html.escape(d[k.group(1)], quote=True), t)
+        return t
+    s = re.sub(r'<(?:input|textarea)\b[^>]*>', ph, s)
+    s = static_text(s, d, fb)
+    t, desc = d.get('_title'), d.get('_desc')
+    s = s.replace('<html lang="ru">', f'<html lang="{code}" class="en"' + (' dir="rtl"' if dirn == 'rtl' else '') + '>', 1)
+    if t:
+        s = re.sub(r'<title>.*?</title>', '<title>%s</title>' % html.escape(t, quote=False), s, count=1)
+        s = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + html.escape(t, quote=True), s, count=1)
+    if desc:
+        s = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), s, count=1)
+        s = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + html.escape(desc, quote=True), s, count=1)
+    # FAQ и WebSite в разметке — на языке страницы
+    def faq(m):
+        qa = [(d.get(f'q{i}'), d.get(f'fa{i}')) for i in range(1, 9)]
+        if not all(q and a for q, a in qa):
+            return ''
+        strip = lambda x: html.unescape(re.sub('<[^>]+>', '', x))
+        j = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": code,
+             "mainEntity": [{"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}} for q, a in qa]}
+        return '<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False).replace('</', '<\\/') + '</script>'
+    s = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@type":"FAQPage"[\s\S]*?</script>', faq, s, count=1)
+    s = s.replace('"@type":"WebSite","name":"YSD DEV","url":"https://ysddev.com/","inLanguage":"ru"',
+                  f'"@type":"WebSite","name":"YSD DEV","url":"{url(code)}","inLanguage":"{code}"', 1)
+    s = s.replace(f'<link rel="canonical" href="{SITE}/">', f'<link rel="canonical" href="{url(code)}">', 1)
+    s = s.replace(f'<meta property="og:url" content="{SITE}/">', f'<meta property="og:url" content="{url(code)}">', 1)
+    s = s.replace('<meta property="og:locale" content="ru_RU">', f'<meta property="og:locale" content="{ogl}">', 1)
+    # относительные пути картинок → от корня (страница лежит в /xx/)
+    s = re.sub(r'(?<=["\s,(])img/', '/img/', s)
+    s = s.replace('var IMG = "/img/"', 'var IMG = "/img/"')
+    # словарь — до основного скрипта
+    boot = ('<script>window.__EN=%s;window.__UL="%s";window.__FB="%s";</script>'
+            % (json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), code, fb))
+    s = s.replace('</head>', boot + '</head>', 1)
+    return with_chrome(s, code)
+
+
+def _swap(s, src, val):
+    """Текст между тегами и значения атрибутов, полностью равные src."""
+    if not val or val == src:
+        return s
+    e = html.escape(src, quote=False)
+    v = html.escape(val, quote=False)
+    s = re.sub(r'>(\s*)' + re.escape(e) + r'(\s*)<', lambda m: '>' + m.group(1) + v + m.group(2) + '<', s)
+    s = s.replace('="%s"' % html.escape(src, quote=True), '="%s"' % html.escape(re.sub('<[^>]+>', '', val), quote=True))
+    return s
+
+
+def static_text(s, d, fb):
+    """Готовый HTML без скриптов: прайс, список работ, подвал — как их покажет скрипт страницы."""
+    head, sep, body = s.partition('<body')
+    parts = re.split(r'(<script\b[\s\S]*?</script>)', body)
+    js = s
+    pairs = []
+    # «=текст» в словаре — статичный текст страницы
+    pairs += [(k[1:], v) for k, v in d.items() if k.startswith('=')]
+    # работы: t (рус) / te (англ)
+    for t, te in re.findall(r'\{c:"[a-z]+",t:"((?:[^"\\]|\\.)*)",te:"((?:[^"\\]|\\.)*)"', js):
+        src = t if fb == 'ru' else te
+        pairs.append((t, d.get('~' + src, src)))
+    # прайс: группы и услуги
+    for ru, en in re.findall(r'ru:"([^"]*)", *en:"([^"]*)", *items', js):
+        src = ru if fb == 'ru' else en
+        pairs.append((ru, d.get('~' + src, src)))
+    for ru, en in re.findall(r'^\["([^"]+)","([^"]+)","[^"]*"\]', js, re.M):
+        src = ru if fb == 'ru' else en
+        pairs.append((ru, d.get('~' + src, src)))
+    for i in range(0, len(parts), 2):
+        x = parts[i]
+        for src, val in pairs:
+            x = _swap(x, src, val)
+        parts[i] = x
+    return head + sep + ''.join(parts)
+
+
+def sitemap(codes):
+    p = os.path.join(ROOT, 'sitemap.xml')
+    sm = open(p, encoding='utf-8').read()
+    add = ''
+    for c in codes:
+        loc = url(c)
+        if f'<loc>{loc}</loc>' not in sm:
+            add += f'<url><loc>{loc}</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>\n'
+    if add:
+        sm = sm.replace('</urlset>', add + '</urlset>')
+        open(p, 'w', encoding='utf-8').write(sm)
+
+
+def main():
+    p = os.path.join(ROOT, 'index.html')
+    src = open(p, encoding='utf-8').read()
+    src = with_chrome(src, 'ru')
+    open(p, 'w', encoding='utf-8').write(src)
+    built = []
+    for code, name, dirn, fb, ogl in available():
+        if code == 'ru':
+            continue
+        out = localize(src, code, dirn, fb, ogl)
+        os.makedirs(os.path.join(ROOT, code), exist_ok=True)
+        open(os.path.join(ROOT, code, 'index.html'), 'w', encoding='utf-8').write(out)
+        built.append(code)
+    sitemap(built)
+    print('ok', built)
+
+
+if __name__ == '__main__':
+    main()
