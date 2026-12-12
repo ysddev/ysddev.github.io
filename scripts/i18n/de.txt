@@ -333,3 +333,6 @@ ctc1 = Telegram-Bot
 ctc2 = E-Mail
 ctc3 = Telefon
 cerr0 = Schreiben Sie, wie wir Sie erreichen: Telefon, E-Mail oder Social Media.
+~Previous = Zurück
+~Next = Weiter
+=Открыть проект ↗ = Projekt öffnen ↗

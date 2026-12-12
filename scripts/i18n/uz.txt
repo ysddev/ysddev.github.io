@@ -464,3 +464,6 @@ ctc1 = Telegram-bot
 ctc2 = Pochta
 ctc3 = Telefon
 cerr0 = Siz bilan qanday bogʻlanishni yozing: telefon, pochta yoki ijtimoiy tarmoq.
+~Назад = Orqaga
+~Вперёд = Oldinga
+=Открыть проект ↗ = Loyihani ochish ↗
