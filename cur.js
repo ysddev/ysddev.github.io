@@ -3,27 +3,19 @@
    остальное — в той же пропорции. Заказ (от 10 000 ₽) не дешевле порога 8–10 тыс. ₽ по курсу ЦБ на 12.12.2026.
    Не трогаем: сравнение с конкурентами и цены домена/хостинга (это российские цены третьих лиц), отзывы. */
 (function () {
-  var M = { // страна: [валюта, цена лендинга «Старт», порог в местной валюте]
-    RU: ['RUB', 15000, 10000], BY: ['BYN', 450, 370], KZ: ['KZT', 70000, 56000], UZ: ['UZS', 1500000, 1470000],
-    TJ: ['TJS', 1100, 900], KG: ['KGS', 10000, 8500], AM: ['AMD', 50000, 43000], GE: ['GEL', 350, 310], AZ: ['AZN', 230, 205],
-    TM: ['TMT', 450, 425], MN: ['MNT', 500000, 437000], MD: ['MDL', 4500, 2250], TR: ['TRY', 12000, 6200],
-    IN: ['INR', 15000, 11200], CN: ['CNY', 1500, 810], JP: ['JPY', 55000, 19500], AE: ['AED', 1400, 444], IL: ['USD', 390, 121],
-    US: ['USD', 390, 121], GB: ['GBP', 320, 94], EU: ['EUR', 390, 112], PL: ['PLN', 1290, 500], RS: ['RSD', 30000, 13200],
-    RO: ['RON', 1300, 600]
+  var M = { // страна: [валюта, цена лендинга «Старт», порог в местной валюте]; топ-10 (13.12.2026)
+    RU: ['RUB', 15000, 10000], KZ: ['KZT', 70000, 56000], UZ: ['UZS', 1500000, 1470000], TJ: ['TJS', 1100, 900],
+    KG: ['KGS', 10000, 8500], AM: ['AMD', 50000, 43000], AZ: ['AZN', 230, 205], TR: ['TRY', 12000, 6200],
+    US: ['USD', 390, 121], EU: ['EUR', 390, 112]
   };
   var CM = { DE: 'EU', FR: 'EU', ES: 'EU', IT: 'EU', PT: 'EU', NL: 'EU', AT: 'EU', BE: 'EU', FI: 'EU', IE: 'EU', GR: 'EU', SK: 'EU',
     SI: 'EU', LV: 'EU', LT: 'EU', EE: 'EU', HR: 'EU', CY: 'EU', MT: 'EU', LU: 'EU' };
-  var ORDER = ['RU', 'BY', 'KZ', 'UZ', 'TJ', 'KG', 'TM', 'AZ', 'AM', 'GE', 'MN', 'MD', 'TR', 'AE', 'IL', 'IN', 'CN', 'JP',
-    'US', 'GB', 'EU', 'DE', 'FR', 'ES', 'IT', 'PT', 'PL', 'RS', 'RO'];
+  var ORDER = ['RU', 'KZ', 'UZ', 'TJ', 'KG', 'AZ', 'AM', 'TR', 'US', 'EU'];
   var TZ = { 'Asia/Dushanbe': 'TJ', 'Asia/Tashkent': 'UZ', 'Asia/Samarkand': 'UZ', 'Asia/Almaty': 'KZ', 'Asia/Qostanay': 'KZ',
     'Asia/Aqtobe': 'KZ', 'Asia/Aqtau': 'KZ', 'Asia/Atyrau': 'KZ', 'Asia/Oral': 'KZ', 'Asia/Qyzylorda': 'KZ', 'Asia/Bishkek': 'KG',
-    'Asia/Yerevan': 'AM', 'Asia/Tbilisi': 'GE', 'Asia/Baku': 'AZ', 'Asia/Ashgabat': 'TM', 'Asia/Ulaanbaatar': 'MN',
-    'Europe/Chisinau': 'MD', 'Europe/Minsk': 'BY', 'Europe/Istanbul': 'TR', 'Asia/Kolkata': 'IN', 'Asia/Calcutta': 'IN',
-    'Asia/Shanghai': 'CN', 'Asia/Tokyo': 'JP', 'Asia/Dubai': 'AE', 'Asia/Jerusalem': 'IL', 'Europe/London': 'GB',
-    'Europe/Berlin': 'DE', 'Europe/Paris': 'FR', 'Europe/Madrid': 'ES', 'Europe/Rome': 'IT', 'Europe/Lisbon': 'PT',
-    'Europe/Warsaw': 'PL', 'Europe/Belgrade': 'RS', 'Europe/Bucharest': 'RO' };
-  var LDEF = { ru: 'RU', en: 'US', tg: 'TJ', uz: 'UZ', kk: 'KZ', ky: 'KG', az: 'AZ', hy: 'AM', ka: 'GE', tk: 'TM', mn: 'MN', tr: 'TR',
-    de: 'DE', fr: 'FR', es: 'ES', it: 'IT', pt: 'PT', pl: 'PL', sr: 'RS', ro: 'RO', ar: 'AE', he: 'IL', zh: 'CN', ja: 'JP', hi: 'IN' };
+    'Asia/Yerevan': 'AM', 'Asia/Baku': 'AZ', 'Europe/Istanbul': 'TR', 'Europe/Berlin': 'DE', 'Europe/Paris': 'FR',
+    'Europe/Madrid': 'ES', 'Europe/Rome': 'IT', 'Europe/Lisbon': 'PT' };
+  var LDEF = { ru: 'RU', en: 'US', tg: 'TJ', uz: 'UZ', kk: 'KZ', ky: 'KG', az: 'AZ', hy: 'AM', tr: 'TR', de: 'DE' };
   var UL = window.__UL || 'ru', D = window.__EN || {};
   var RUS = { _cty: 'Цены для страны:', _eu: 'Еврозона', _mo: '/мес', _h: '/ч' };
   var ENS = { _cty: 'Prices for:', _eu: 'Eurozone', _mo: '/mo', _h: '/h' };
@@ -42,6 +34,8 @@
       || (UL !== 'ru' && /^Europe\//.test(tz) && !/Kyiv|Kiev|Uzhgorod|Zaporozhye/.test(tz) ? 'EU' : null)
       || (UL !== 'ru' && /^America\//.test(tz) ? 'US' : null) || LDEF[UL] || 'RU';
   }
+  if (CM[c]) c = CM[c];
+  if (!M[c]) c = UL === 'ru' || (window.__FB || 'ru') === 'ru' ? 'RU' : 'US';
   function mk() { return M[CM[c] || c]; }
   function mark() { window.YSD_CTY = c + ' (' + mk()[0] + ')'; }
   mark();
