@@ -63,6 +63,10 @@ def load_dict(code):
     return d
 
 
+# подпись в шапке: для языков СНГ — код страны, как привычно людям (адрес страницы остаётся по стандарту: /tg/, /kk/ …)
+LABEL = {'tg': 'TJ', 'kk': 'KZ', 'ky': 'KG', 'hy': 'AM', 'ka': 'GE', 'tk': 'TM'}
+
+
 def available():
     return [l for l in LANGS if l[0] == 'ru' or any(os.path.exists(os.path.join(HERE, l[0] + x)) for x in ('.json', '.txt'))]
 
@@ -74,7 +78,7 @@ def url(code):
 def lang_select(cur):
     opts = ''.join(f'<option value="{"/" if c == "ru" else "/" + c + "/"}" lang="{c}"{" selected" if c == cur else ""}>{n}</option>'
                    for c, n, *_ in available())
-    return (f'<!--i18n:lang--><div class="lang"><span class="lcur" aria-hidden="true">{cur.upper()}</span>'
+    return (f'<!--i18n:lang--><div class="lang"><span class="lcur" aria-hidden="true">{LABEL.get(cur, cur.upper())}</span>'
             f'<select id="langSel" aria-label="Language / Язык">{opts}</select></div><!--/i18n:lang-->')
 
 
