@@ -1108,15 +1108,18 @@ var meta = (r.p ? EX(lang === "en" ? "order " : "\u0437\u0430\u043a\u0430\u0437 
 return '<figure' + (r.p ? '' : ' class="nop"') + '>' + revStars(r.r, r.m) +
 '<blockquote>\u00ab' + (rt || EX(lang === "en" ? r.te : r.t)) + '\u00bb</blockquote>' + (UL !== "ru" && (rt || (lang === "en" && r.te !== r.t)) ? '<p class="trn">' + T("_trn") + '</p>' : '') +
 (r.a ? '<p class="reply"><b>' + EX(lang === "en" ? "Reply" : "\u041e\u0442\u0432\u0435\u0442") + ':</b> ' + EX(lang === "en" ? r.ae : r.a) + '</p>' : '') +
-'<figcaption><b>' + r.n + '</b> \u2014 ' + (rw || EX(lang === "en" ? r.we : r.w)) +
-'<span class="amt">' + meta + '</span><span class="who">' + EX(lang === "en" ? "Specialist: " : "\u0418\u0441\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c: ") + WHO[r.s || "y"][lang === "en" ? 1 : 0] + '</span></figcaption></figure>';
+'<figcaption><b>' + tlit(r.n) + '</b> \u2014 ' + (rw || EX(lang === "en" ? r.we : r.w)) +
+'<span class="amt">' + meta + '</span><span class="who">' + EX(lang === "en" ? "Specialist: " : "\u0418\u0441\u043f\u043e\u043b\u043d\u0438\u0442\u0435\u043b\u044c: ") + whoN(r.s || "y") + '</span></figcaption></figure>';
 }
 var revWho = "all", WHO = {y:["Юсуф","Yusuf"], s:["Софья","Sofya"]};
+var LAT = /^(en|uz|az|tr|de|hy)$/.test(UL) || lang === "en";
+function whoN(k){ return LAT ? WHO[k][1] : WHO[k][0]; }
+function tlit(n){ if (!LAT || !/[А-яЁё]/.test(n)) return n; var m = {"а":"a","б":"b","в":"v","г":"g","д":"d","е":"e","ё":"yo","ж":"zh","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"kh","ц":"ts","ч":"ch","ш":"sh","щ":"shch","ъ":"","ы":"y","ь":"","э":"e","ю":"yu","я":"ya"}; return n.replace(/[А-яЁё]/g, function(c){ var l = c.toLowerCase(), r = m[l]; if (r === undefined) return c; return c === l ? r : r.charAt(0).toUpperCase() + r.slice(1); }); }
 function drawReviews(){
 var ord = function(r){ return ((r.s || "y") === "s" ? 0 : 2) + (r.p ? 0 : 1); };
 var pool = REVIEWS.filter(function(r){ return revWho === "all" || (r.s || "y") === revWho; }).map(function(r, k){ return [r, k]; }).sort(function(a, b){ return ord(a[0]) - ord(b[0]) || a[1] - b[1]; }).map(function(x){ return x[0]; });
 var rf = document.getElementById("revWho");
-if (rf) rf.innerHTML = [["all", EX(lang === "en" ? "All" : "Все"), PROFI_N("s") + PROFI_N("y")]].concat(["s","y"].map(function(k){ var l = REVIEWS.filter(function(r){ return (r.s || "y") === k; }); var avg = l.reduce(function(a,r){ return a + r.r; }, 0) / l.length; var rt = k === "y" ? 4.89 : avg; return [k, WHO[k][lang === "en" ? 1 : 0] + '<span class="sr" aria-label="' + (lang === "en" ? rt.toFixed(2) + " out of 5" : UL !== "ru" ? rt.toFixed(2).replace(".", ",") + " / 5" : rt.toFixed(2).replace(".", ",") + " из 5") + '"><span class="sr-b">\u2605\u2605\u2605\u2605\u2605</span><span class="sr-f" style="width:' + (rt / 5 * 100).toFixed(1) + '%">\u2605\u2605\u2605\u2605\u2605</span></span>', PROFI_N(k)]; })).map(function(b){ return '<button type="button" data-w="' + b[0] + '" aria-pressed="' + (b[0] === revWho) + '">' + b[1] + '</button>'; }).join("");
+if (rf) rf.innerHTML = [["all", EX(lang === "en" ? "All" : "Все"), PROFI_N("s") + PROFI_N("y")]].concat(["s","y"].map(function(k){ var l = REVIEWS.filter(function(r){ return (r.s || "y") === k; }); var avg = l.reduce(function(a,r){ return a + r.r; }, 0) / l.length; var rt = k === "y" ? 4.89 : avg; return [k, whoN(k) + '<span class="sr" aria-label="' + (lang === "en" ? rt.toFixed(2) + " out of 5" : UL !== "ru" ? rt.toFixed(2).replace(".", ",") + " / 5" : rt.toFixed(2).replace(".", ",") + " из 5") + '"><span class="sr-b">\u2605\u2605\u2605\u2605\u2605</span><span class="sr-f" style="width:' + (rt / 5 * 100).toFixed(1) + '%">\u2605\u2605\u2605\u2605\u2605</span></span>', PROFI_N(k)]; })).map(function(b){ return '<button type="button" data-w="' + b[0] + '" aria-pressed="' + (b[0] === revWho) + '">' + b[1] + '</button>'; }).join("");
 var cols = getComputedStyle(revGrid).gridTemplateColumns.split(" ").length || 1;
 var main = pool.slice(0, cols * 2);
 var rest = pool.slice(main.length);

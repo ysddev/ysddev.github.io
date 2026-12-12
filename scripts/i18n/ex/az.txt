@@ -699,3 +699,4 @@
 707 = Power BI-da dashboard
 708 = API hazırlanması
 709 = REST API hazırlanması
+373 = Telegram-bot
