@@ -67,6 +67,32 @@ def load_dict(code):
 LABEL = {'tg': 'TJ', 'kk': 'KZ', 'ky': 'KG', 'hy': 'AM', 'ka': 'GE', 'tk': 'TM'}
 
 
+def load_rev(code):
+    """Переводы отзывов: scripts/i18n/rev/<lang>.txt — «N = текст», «w:услуга = перевод», «m = 12 месяцев через запятую»."""
+    p = os.path.join(HERE, 'rev', code + '.txt')
+    if not os.path.exists(p):
+        return None
+    t, w, m = {}, {}, None
+    for ln in open(p, encoding='utf-8'):
+        ln = ln.rstrip('\n')
+        if not ln.strip() or ln.startswith('#'):
+            continue
+        k, v = ln.split(' = ', 1)
+        k, v = k.strip(), v.strip()
+        if k == 'm':
+            m = [x.strip() for x in v.split(',')]
+            assert len(m) == 12, code
+        elif k.startswith('w:'):
+            w[k[2:]] = v
+        else:
+            t[int(k)] = v
+    n = max(t) + 1 if t else 0
+    out = {'t': [t.get(i, '') for i in range(n)], 'w': w}
+    if m:
+        out['m'] = m
+    return out
+
+
 def available():
     return [l for l in LANGS if l[0] == 'ru' or any(os.path.exists(os.path.join(HERE, l[0] + x)) for x in ('.json', '.txt'))]
 
@@ -159,8 +185,19 @@ def localize(src, code, dirn, fb, ogl):
     s = re.sub(r'(?<=["\s,(])img/', '/img/', s)
     s = s.replace('var IMG = "/img/"', 'var IMG = "/img/"')
     # словарь — до основного скрипта
-    boot = ('<script>window.__EN=%s;window.__UL="%s";window.__FB="%s";</script>'
-            % (json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), code, fb))
+    rv = load_rev(code)
+    if fb == 'en' and code != 'en':
+        # нет своего перевода отзыва — берём английский
+        base = load_rev('en') or {'t': [], 'w': {}}
+        if rv:
+            n = max(len(rv['t']), len(base['t']))
+            rv['t'] = [(rv['t'][i] if i < len(rv['t']) and rv['t'][i] else (base['t'][i] if i < len(base['t']) else '')) for i in range(n)]
+            rv['w'] = {**base['w'], **rv['w']}
+        else:
+            rv = base
+    boot = ('<script>window.__EN=%s;window.__UL="%s";window.__FB="%s";%s</script>'
+            % (json.dumps(d, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'), code, fb,
+               ('window.__REV=%s;' % json.dumps(rv, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')) if rv else ''))
     s = s.replace('</head>', boot + '</head>', 1)
     return with_chrome(s, code)
 

@@ -328,3 +328,4 @@ _h = /sat
 =Напишите, как с вами связаться: телефон, почта или Telegram. = Napišite kako da vas kontaktiramo: telefon, e-pošta ili Telegram.
 =Софья на Профи.ру, = Sofija na Profi.ru,
 =Юсуф на Профи.ру = Jusuf na Profi.ru
+_trn = Prevedeno sa ruskog

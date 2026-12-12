@@ -374,3 +374,4 @@ _h = /sagat
 =Студия = Studiýa
 =Документы = Resminamalar
 =Консультант = Maslahatçy
+_trn = Rus dilinden terjime

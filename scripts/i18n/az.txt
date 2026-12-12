@@ -374,3 +374,4 @@ _h = /saat
 =Студия = Studiya
 =Документы = Sənədlər
 =Консультант = Məsləhətçi
+_trn = Rus dilindən tərcümə

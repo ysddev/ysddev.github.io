@@ -328,3 +328,4 @@ _h = /h
 =Напишите, как с вами связаться: телефон, почта или Telegram. = Indique cómo contactarle: teléfono, e-mail o Telegram.
 =Софья на Профи.ру, = Sofya en Profi.ru,
 =Юсуф на Профи.ру = Yusuf en Profi.ru
+_trn = Traducido del ruso

@@ -328,3 +328,4 @@ _h = /saat
 =Напишите, как с вами связаться: телефон, почта или Telegram. = Size nasıl ulaşacağımızı yazın: telefon, e-posta veya Telegram.
 =Софья на Профи.ру, = Sofya Profi.ru'da,
 =Юсуф на Профи.ру = Yusuf Profi.ru'da
+_trn = Rusçadan çevrildi

@@ -328,3 +328,4 @@ _h = /oră
 =Напишите, как с вами связаться: телефон, почта или Telegram. = Scrieți cum vă putem contacta: telefon, e-mail sau Telegram.
 =Софья на Профи.ру, = Sofia pe Profi.ru,
 =Юсуф на Профи.ру = Yusuf pe Profi.ru
+_trn = Tradus din rusă
