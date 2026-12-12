@@ -99,11 +99,37 @@ def url(code):
     return SITE + ('/' if code == 'ru' else f'/{code}/')
 
 
+# названия языков на языке страницы (строка — язык страницы, порядок как в LANGS)
+LNAMES = {
+    'ru': 'Русский, Английский, Таджикский, Узбекский, Казахский, Киргизский, Азербайджанский, Армянский, Турецкий, Немецкий',
+    'en': 'Russian, English, Tajik, Uzbek, Kazakh, Kyrgyz, Azerbaijani, Armenian, Turkish, German',
+    'tg': 'Русӣ, Англисӣ, Тоҷикӣ, Ӯзбекӣ, Қазоқӣ, Қирғизӣ, Озарбойҷонӣ, Арманӣ, Туркӣ, Олмонӣ',
+    'uz': 'Ruscha, Inglizcha, Tojikcha, Oʻzbekcha, Qozoqcha, Qirgʻizcha, Ozarbayjoncha, Armancha, Turkcha, Nemischa',
+    'kk': 'Орысша, Ағылшынша, Тәжікше, Өзбекше, Қазақша, Қырғызша, Әзербайжанша, Армянша, Түрікше, Немісше',
+    'ky': 'Орусча, Англисче, Тажикче, Өзбекче, Казакча, Кыргызча, Азербайжанча, Армянча, Түркчө, Немисче',
+    'az': 'Rus dili, İngilis dili, Tacik dili, Özbək dili, Qazax dili, Qırğız dili, Azərbaycan dili, Erməni dili, Türk dili, Alman dili',
+    'hy': 'Ռուսերեն, Անգլերեն, Տաջիկերեն, Ուզբեկերեն, Ղազախերեն, Ղրղզերեն, Ադրբեջաներեն, Հայերեն, Թուրքերեն, Գերմաներեն',
+    'tr': 'Rusça, İngilizce, Tacikçe, Özbekçe, Kazakça, Kırgızca, Azerbaycanca, Ermenice, Türkçe, Almanca',
+    'de': 'Russisch, Englisch, Tadschikisch, Usbekisch, Kasachisch, Kirgisisch, Aserbaidschanisch, Armenisch, Türkisch, Deutsch',
+}
+LTITLE = {'ru': 'Язык', 'en': 'Language', 'tg': 'Забон', 'uz': 'Til', 'kk': 'Тіл', 'ky': 'Тил', 'az': 'Dil', 'hy': 'Լեզու',
+          'tr': 'Dil', 'de': 'Sprache'}
+
+
 def lang_select(cur):
-    opts = ''.join(f'<option value="{"/" if c == "ru" else "/" + c + "/"}" lang="{c}"{" selected" if c == cur else ""}>{n}</option>'
-                   for c, n, *_ in available())
-    return (f'<!--i18n:lang--><div class="lang"><span class="lcur" aria-hidden="true">{LABEL.get(cur, cur.upper())}</span>'
-            f'<select id="langSel" aria-label="Language / Язык">{opts}</select></div><!--/i18n:lang-->')
+    codes = [c for c, *_ in LANGS]
+    loc = dict(zip(codes, [x.strip() for x in LNAMES[cur].split(',')]))
+    items = ''
+    for c, native, *_ in available():
+        href = '/' if c == 'ru' else '/' + c + '/'
+        nm = loc.get(c, native)
+        sub = '' if nm == native else f'<i>{native}</i>'
+        cur_attr = ' aria-current="true"' if c == cur else ''
+        items += f'<a href="{href}" lang="{c}" hreflang="{c}"{cur_attr}><b>{nm}</b>{sub}</a>'
+    lab = LABEL.get(cur, cur.upper())
+    return (f'<!--i18n:lang--><div class="lang" id="langBox"><button type="button" class="lcur" id="langBtn" aria-haspopup="true" '
+            f'aria-expanded="false" aria-controls="langMenu" aria-label="{LTITLE[cur]}: {loc[cur]}">{lab}</button>'
+            f'<div class="lmenu" id="langMenu" hidden>{items}</div></div><!--/i18n:lang-->')
 
 
 def alternates():
