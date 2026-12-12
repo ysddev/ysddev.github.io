@@ -86,6 +86,21 @@ def _ru2en(src_html):
     return m
 
 
+_TL = {'а': 'a', 'б': 'b', 'в': 'v', 'г': 'g', 'д': 'd', 'е': 'e', 'ё': 'yo', 'ж': 'zh', 'з': 'z', 'и': 'i', 'й': 'y',
+       'к': 'k', 'л': 'l', 'м': 'm', 'н': 'n', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't', 'у': 'u', 'ф': 'f',
+       'х': 'kh', 'ц': 'ts', 'ч': 'ch', 'ш': 'sh', 'щ': 'shch', 'ъ': '', 'ы': 'y', 'ь': '', 'э': 'e', 'ю': 'yu', 'я': 'ya'}
+LATIN = {'en', 'uz', 'az', 'tr', 'de', 'hy'}  # на этих версиях русские названия пишем латиницей
+
+
+def translit(t):
+    def one(c):
+        r = _TL.get(c.lower())
+        if r is None:
+            return c
+        return r if c.islower() else r[:1].upper() + r[1:]
+    return ''.join(one(c) for c in t)
+
+
 def load_ex(code, fb, src_html):
     """Переводы работ, меток и прайса: scripts/i18n/ex/<lang>.txt («номер = перевод», номер из ex/src.txt)."""
     p = os.path.join(HERE, 'ex', code + '.txt')
@@ -98,9 +113,12 @@ def load_ex(code, fb, src_html):
             continue
         k, v = ln.split(' = ', 1)
         ru = src[int(k)]
-        d['~' + ru] = v.strip()
+        v = v.strip()
+        if code in LATIN:
+            v = translit(v)
+        d['~' + ru] = v
         if fb == 'en' and ru in r2e:
-            d['~' + r2e[ru]] = v.strip()
+            d['~' + r2e[ru]] = v
     return d
 
 
@@ -195,7 +213,7 @@ def localize(src, code, dirn, fb, ogl):
     d = load_dict(code)
     if fb == 'en' and code != 'en':  # чего нет в словаре — по-английски, а не по-русски
         d = {**{k: v for k, v in load_dict('en').items() if not k.startswith('_')}, **load_ex('en', 'en', src), **d}
-    d = {**d, **load_ex(code, fb, src)}
+    d = {**load_ex(code, fb, src), **d}  # словарь страницы важнее (короткие слова в шапке)
     if code != 'ru':  # статьи только на русском: блок статей и ссылку «Статьи» на других языках не показываем
         s0 = src
         src = re.sub(r'<!--blog--><section id="blog">.*?</section>', '', src, count=1, flags=re.S)
