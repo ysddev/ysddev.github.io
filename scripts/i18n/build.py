@@ -359,6 +359,8 @@ def main():
         if code == 'ru':
             continue
         out = localize(src, code, dirn, fb, ogl)
+        # 13.12: бот для клиентов на 10 языках — с языковой страницы сразу на нужном языке, без выбора
+        out = out.replace('ysd_dev_bot?start=site_ru', 'ysd_dev_bot?start=site_' + code)
         os.makedirs(os.path.join(ROOT, code), exist_ok=True)
         open(os.path.join(ROOT, code, 'index.html'), 'w', encoding='utf-8').write(out)
         built.append(code)
