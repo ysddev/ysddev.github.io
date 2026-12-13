@@ -12,7 +12,7 @@ h1a = Web siteleri ve online mağazalar, Telegram botları, <span class="nw">yap
 sub = Fiyat teklifini ve kesin süreyi ilk gün gönderiyoruz, ilerlemeyi her gün gösteriyoruz, 14 gün düzeltme — ücretsiz.
 proof = <a href="#works"><b>180+</b> canlı proje</a><a href="#reviews"><b>60+</b> yorum, ortalama 4,9</a><a href="#prices"><b>200</b> hizmet, tek fiyat listesi</a>
 cta1 = Talep bırakın
-cta2 = Telegram'dan yazın
+cta2 = 15 dakikada ücretsiz fiyat teklifi
 qs0 = Hızlı başlangıç:
 qsg1 = Web siteleri
 qs1 = Web sitesi

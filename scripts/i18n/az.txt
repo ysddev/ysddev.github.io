@@ -12,7 +12,7 @@ h1a = Saytlar və onlayn mağazalar, Telegram botları, <span class="nw">Sİ ass
 sub = Smeta və dəqiq müddəti ilk gün göndəririk, mərhələləri hər gün göstəririk, 14 gün düzəlişlər — pulsuz.
 proof = <a href="#works"><b>180+</b> onlayn iş</a><a href="#reviews"><b>60+</b> rəy, qiymət 4,9</a><a href="#prices"><b>200</b> xidmət vahid qiymət siyahısı ilə</a>
 cta1 = Müraciət et
-cta2 = Telegram-da yazın
+cta2 = 15 dəqiqəyə pulsuz smeta
 qs0 = Sürətli başlanğıc:
 qsg1 = Saytlar
 qs1 = Sayt

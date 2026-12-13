@@ -12,7 +12,7 @@ h1a = Websites und Onlineshops, Telegram-Bots, <span class="nw">KI-Assistenten</
 sub = Angebot und fester Termin am ersten Tag, Fortschritt jeden Tag, 14 Tage Korrekturen — kostenlos.
 proof = <a href="#works"><b>180+</b> Projekte online</a><a href="#reviews"><b>60+</b> Bewertungen, Schnitt 4,9</a><a href="#prices"><b>200</b> Leistungen, eine Preisliste</a>
 cta1 = Anfrage senden
-cta2 = In Telegram schreiben
+cta2 = Kostenloser Kostenvoranschlag in 15 Min.
 qs0 = Schnellstart:
 qsg1 = Websites
 qs1 = Website
