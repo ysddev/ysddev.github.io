@@ -12,7 +12,7 @@ h1a = Websites und Onlineshops, Telegram-Bots, <span class="nw">KI-Assistenten</
 sub = Angebot und fester Termin am ersten Tag, Fortschritt jeden Tag, 14 Tage Korrekturen — kostenlos.
 proof = <a href="#works"><b>180+</b> Projekte online</a><a href="#reviews"><b>60+</b> Bewertungen, Schnitt 4,9</a><a href="#prices"><b>200</b> Leistungen, eine Preisliste</a>
 cta1 = Anfrage senden
-cta2 = Preise ansehen
+cta2 = In Telegram schreiben
 qs0 = Schnellstart:
 qsg1 = Websites
 qs1 = Website
@@ -78,7 +78,7 @@ pr-calc = Eigene Aufgabe? <a href="/kalkulyator-stoimosti-sayta.html" style="col
 pk1h = Visitenkarte oder Landingpage
 pk1w = Eine Leistung oder ein Produkt. Besucher sollen es verstehen und schreiben.
 pk1t = 2–3 Tage
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start — eine Seite, bis zu 6 Blöcke mit Ihrem Text
 pk1b = Standard — bis zu 10 Blöcke, Quiz, Texte schreiben wir
 pk1c = Premium — individuelles Design, Animation, Integrationen
@@ -183,7 +183,7 @@ r-src = Quellen:
 ey-f = FAQ
 f-h = Was vor der Bestellung<br>gefragt wird
 q1 = Was kostet eine Website?
-fa1 = Jede Website gibt es in drei Stufen: Visitenkarte oder Landingpage — 15 000, 22 000 oder 32 000 ₽; Firmenwebsite — 25 000, 35 000 oder 55 000 ₽; Onlineshop — 35 000, 50 000 oder 80 000 ₽. Die Stufen unterscheiden sich im Umfang (Anzahl der Seiten, wer die Texte schreibt, welche Funktionen); das Design ist auf jeder Stufe individuell. Die Plattform — Tilda, WordPress oder Code — ändert den Preis nicht. Jede Website enthält bereits Yandex Metrica mit Zielen und Basis-SEO. Der genaue Betrag wird nach einem kurzen Briefing genannt, schriftlich festgehalten und ändert sich nicht, solange sich die Aufgabe nicht ändert.
+fa1 = Jede Website gibt es in drei Stufen: Visitenkarte oder Landingpage — 10 000, 22 000 oder 32 000 ₽; Firmenwebsite — 25 000, 35 000 oder 55 000 ₽; Onlineshop — 35 000, 50 000 oder 80 000 ₽. Die Stufen unterscheiden sich im Umfang (Anzahl der Seiten, wer die Texte schreibt, welche Funktionen); das Design ist auf jeder Stufe individuell. Die Plattform — Tilda, WordPress oder Code — ändert den Preis nicht. Jede Website enthält bereits Yandex Metrica mit Zielen und Basis-SEO. Der genaue Betrag wird nach einem kurzen Briefing genannt, schriftlich festgehalten und ändert sich nicht, solange sich die Aufgabe nicht ändert.
 q2 = Was kostet ein Telegram-Bot?
 fa2 = Ein Telegram-Bot kostet laut Preisliste 15 000 ₽, Dauer ab 1 Tag. Inklusive Übertragung der Anfragen in eine Google-Tabelle und Benachrichtigung zu jeder; CRM-Anbindung ab 15 000 ₽.
 q3 = Wie lange dauert die Umsetzung?

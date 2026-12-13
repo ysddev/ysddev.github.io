@@ -78,7 +78,7 @@ pr-calc = 有自己的需求？<a href="/kalkulyator-stoimosti-sayta.html" style
 pk1h = 名片网站或落地页
 pk1w = 一项服务或产品。访客要看懂并联系您。
 pk1t = 2–3 天
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start——单页，最多 6 个版块，使用您的文案
 pk1b = Standard——最多 10 个版块、问答测验，文案由我们撰写
 pk1c = Premium——独特设计、动画、系统集成

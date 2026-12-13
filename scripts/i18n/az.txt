@@ -12,7 +12,7 @@ h1a = Saytlar və onlayn mağazalar, Telegram botları, <span class="nw">Sİ ass
 sub = Smeta və dəqiq müddəti ilk gün göndəririk, mərhələləri hər gün göstəririk, 14 gün düzəlişlər — pulsuz.
 proof = <a href="#works"><b>180+</b> onlayn iş</a><a href="#reviews"><b>60+</b> rəy, qiymət 4,9</a><a href="#prices"><b>200</b> xidmət vahid qiymət siyahısı ilə</a>
 cta1 = Müraciət et
-cta2 = Xidmətlərin qiymətləri
+cta2 = Telegram-da yazın
 qs0 = Sürətli başlanğıc:
 qsg1 = Saytlar
 qs1 = Sayt
@@ -85,7 +85,7 @@ pr-calc = Öz tapşırığınız var? <a href="/kalkulyator-stoimosti-sayta.html
 pk1h = Vizitka və ya lendinq
 pk1w = Bir xidmət və ya məhsul. İnsan anlamalı və yazmalıdır.
 pk1t = 2–3 gün
-pk1s = Start 15 000 · Standart 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standart 22 000 · Premium 32 000 ₽
 pk1a = Start — mətniniz əsasında 6 bloka qədər bir səhifə
 pk1b = Standart — 10 bloka qədər, kviz, mətnləri biz yazırıq
 pk1c = Premium — unikal dizayn, animasiya, inteqrasiyalar
@@ -192,7 +192,7 @@ r-src = Mənbələr:
 ey-f = Tez-tez verilən suallar
 f-h = Sifarişdən əvvəl<br>nə soruşurlar
 q1 = Sayt hazırlamaq neçəyə başa gəlir?
-fa1 = Hər saytın üç səviyyəsi var: vizitka və ya lendinq — 15 000, 22 000 və ya 32 000 ₽, şirkət saytı — 25 000, 35 000 və ya 55 000 ₽, onlayn mağaza — 35 000, 50 000 və ya 80 000 ₽. Səviyyələr həcmlə fərqlənir (neçə səhifə, mətnləri kim yazır, hansı funksiyalar), dizayn hər birində fərdidir. Platforma — Tilda, WordPress və ya kod — qiyməti dəyişmir. Hər sayta məqsədli Yandex Metrika və baza SEO artıq daxildir. Dəqiq məbləğ tapşırığı qısa dəqiqləşdirdikdən sonra deyilir, yazılı təsbit olunur və tapşırıq dəyişməyənə qədər dəyişmir.
+fa1 = Hər saytın üç səviyyəsi var: vizitka və ya lendinq — 10 000, 22 000 və ya 32 000 ₽, şirkət saytı — 25 000, 35 000 və ya 55 000 ₽, onlayn mağaza — 35 000, 50 000 və ya 80 000 ₽. Səviyyələr həcmlə fərqlənir (neçə səhifə, mətnləri kim yazır, hansı funksiyalar), dizayn hər birində fərdidir. Platforma — Tilda, WordPress və ya kod — qiyməti dəyişmir. Hər sayta məqsədli Yandex Metrika və baza SEO artıq daxildir. Dəqiq məbləğ tapşırığı qısa dəqiqləşdirdikdən sonra deyilir, yazılı təsbit olunur və tapşırıq dəyişməyənə qədər dəyişmir.
 q2 = Telegram bot sifariş etmək neçəyə başa gəlir?
 fa2 = Telegram bot hazırlanması — qiymət siyahısına görə 15 000 ₽, müddət 1 gündən. Qiymətə müraciətlərin Google Cədvələ yüklənməsi və hər biri haqqında bildiriş daxildir; CRM qoşulması — ən azı 15 000 ₽.
 q3 = Hazırlanma müddətləri necədir?
