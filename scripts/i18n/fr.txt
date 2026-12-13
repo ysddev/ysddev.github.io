@@ -78,7 +78,7 @@ pr-calc = Un besoin précis ? <a href="/kalkulyator-stoimosti-sayta.html" style=
 pk1h = Site vitrine ou landing
 pk1w = Un service ou un produit. Le visiteur doit comprendre et vous écrire.
 pk1t = 2–3 jours
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start — une page, jusqu'à 6 blocs avec votre texte
 pk1b = Standard — jusqu'à 10 blocs, quiz, nous rédigeons les textes
 pk1c = Premium — design unique, animation, intégrations
@@ -183,7 +183,7 @@ r-src = Sources :
 ey-f = FAQ
 f-h = Ce qu'on nous demande<br>avant de commander
 q1 = Combien coûte un site ?
-fa1 = Chaque site existe en trois niveaux : site vitrine ou landing — 15 000, 22 000 ou 32 000 ₽ ; site d'entreprise — 25 000, 35 000 ou 55 000 ₽ ; boutique en ligne — 35 000, 50 000 ou 80 000 ₽. Les niveaux diffèrent par le volume (nombre de pages, qui rédige les textes, quelles fonctions) ; le design est sur mesure à chaque niveau. La plateforme — Tilda, WordPress ou code — ne change pas le prix. Chaque site inclut déjà Yandex Metrica avec objectifs et un SEO de base. Le montant exact est donné après un court brief, fixé par écrit, et ne change pas tant que la tâche ne change pas.
+fa1 = Chaque site existe en trois niveaux : site vitrine ou landing — 10 000, 22 000 ou 32 000 ₽ ; site d'entreprise — 25 000, 35 000 ou 55 000 ₽ ; boutique en ligne — 35 000, 50 000 ou 80 000 ₽. Les niveaux diffèrent par le volume (nombre de pages, qui rédige les textes, quelles fonctions) ; le design est sur mesure à chaque niveau. La plateforme — Tilda, WordPress ou code — ne change pas le prix. Chaque site inclut déjà Yandex Metrica avec objectifs et un SEO de base. Le montant exact est donné après un court brief, fixé par écrit, et ne change pas tant que la tâche ne change pas.
 q2 = Combien coûte un bot Telegram ?
 fa2 = Un bot Telegram coûte 15 000 ₽ selon la grille, délai dès 1 jour. Inclus : envoi des demandes vers Google Sheets et notification pour chacune ; intégration CRM dès 15 000 ₽.
 q3 = Quels sont les délais ?

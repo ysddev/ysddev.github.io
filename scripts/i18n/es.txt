@@ -78,7 +78,7 @@ pr-calc = ¿Tiene una tarea concreta? <a href="/kalkulyator-stoimosti-sayta.html
 pk1h = Tarjeta de visita o landing
 pk1w = Un servicio o producto. El visitante debe entenderlo y escribirle.
 pk1t = 2–3 días
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start — una página, hasta 6 bloques con su texto
 pk1b = Standard — hasta 10 bloques, quiz, escribimos los textos
 pk1c = Premium — diseño único, animación, integraciones
@@ -183,7 +183,7 @@ r-src = Fuentes:
 ey-f = Preguntas frecuentes
 f-h = Lo que preguntan<br>antes de encargar
 q1 = ¿Cuánto cuesta una web?
-fa1 = Cada web tiene tres niveles: tarjeta de visita o landing — 15 000, 22 000 o 32 000 ₽; web de empresa — 25 000, 35 000 o 55 000 ₽; tienda online — 35 000, 50 000 u 80 000 ₽. Los niveles difieren en alcance (número de páginas, quién escribe los textos, qué funciones); el diseño es propio en todos. La plataforma — Tilda, WordPress o código — no cambia el precio. Cada web ya incluye Yandex Metrica con objetivos y SEO básico. El importe exacto se da tras un breve brief, se fija por escrito y no cambia mientras no cambie la tarea.
+fa1 = Cada web tiene tres niveles: tarjeta de visita o landing — 10 000, 22 000 o 32 000 ₽; web de empresa — 25 000, 35 000 o 55 000 ₽; tienda online — 35 000, 50 000 u 80 000 ₽. Los niveles difieren en alcance (número de páginas, quién escribe los textos, qué funciones); el diseño es propio en todos. La plataforma — Tilda, WordPress o código — no cambia el precio. Cada web ya incluye Yandex Metrica con objetivos y SEO básico. El importe exacto se da tras un breve brief, se fija por escrito y no cambia mientras no cambie la tarea.
 q2 = ¿Cuánto cuesta un bot de Telegram?
 fa2 = Un bot de Telegram cuesta 15 000 ₽ según tarifa, plazo desde 1 día. Incluye envío de solicitudes a Google Sheets y aviso de cada una; integración con CRM desde 15 000 ₽.
 q3 = ¿Cuáles son los plazos?

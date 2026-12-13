@@ -12,7 +12,7 @@ h1a = Saytlar va internet-doʻkonlar, Telegram-botlar, <span class="nw">SI-assis
 sub = Smeta va aniq muddatni birinchi kuni yuboramiz, har kuni bosqichlarni koʻrsatamiz, 14 kunlik tuzatishlar — bepul.
 proof = <a href="#works"><b>180+</b> ish onlayn</a><a href="#reviews"><b>60+</b> sharh, baho 4,9</a><a href="#prices"><b>200</b> xizmat yagona narxnoma boʻyicha</a>
 cta1 = Ariza qoldirish
-cta2 = Xizmatlar narxi
+cta2 = Telegramda yozing
 qs0 = Tez boshlash:
 qsg1 = Saytlar
 qs1 = Sayt
@@ -85,7 +85,7 @@ pr-calc = Oʻz vazifangizmi? <a href="/kalkulyator-stoimosti-sayta.html" style="
 pk1h = Vizitka yoki lending
 pk1w = Bitta xizmat yoki mahsulot. Odam tushunib, yozishi kerak.
 pk1t = 2–3 kun
-pk1s = Start 15 000 · Standart 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standart 22 000 · Premium 32 000 ₽
 pk1a = Start — matningiz asosida 6 blokkacha bitta sahifa
 pk1b = Standart — 10 blokkacha, kviz, matnlarni biz yozamiz
 pk1c = Premium — noyob dizayn, animatsiya, integratsiyalar
@@ -192,7 +192,7 @@ r-src = Manbalar:
 ey-f = Koʻp beriladigan savollar
 f-h = Buyurtmadan oldin<br>nimani soʻrashadi
 q1 = Sayt ishlab chiqish qancha turadi?
-fa1 = Har bir saytning uch darajasi bor: vizitka yoki lending — 15 000, 22 000 yoki 32 000 ₽, kompaniya sayti — 25 000, 35 000 yoki 55 000 ₽, internet-doʻkon — 35 000, 50 000 yoki 80 000 ₽. Darajalar hajm bilan farq qiladi (nechta sahifa, matnlarni kim yozadi, qanday funksiyalar), dizayn har birida oʻziniki. Platforma — Tilda, WordPress yoki kod — narxni oʻzgartirmaydi. Har bir saytga maqsadli Yandex Metrika va asosiy SEO allaqachon kiritilgan. Aniq summa vazifani qisqa aniqlashtirgandan keyin aytiladi, yozma ravishda belgilanadi va vazifa oʻzgarmaguncha oʻzgarmaydi.
+fa1 = Har bir saytning uch darajasi bor: vizitka yoki lending — 10 000, 22 000 yoki 32 000 ₽, kompaniya sayti — 25 000, 35 000 yoki 55 000 ₽, internet-doʻkon — 35 000, 50 000 yoki 80 000 ₽. Darajalar hajm bilan farq qiladi (nechta sahifa, matnlarni kim yozadi, qanday funksiyalar), dizayn har birida oʻziniki. Platforma — Tilda, WordPress yoki kod — narxni oʻzgartirmaydi. Har bir saytga maqsadli Yandex Metrika va asosiy SEO allaqachon kiritilgan. Aniq summa vazifani qisqa aniqlashtirgandan keyin aytiladi, yozma ravishda belgilanadi va vazifa oʻzgarmaguncha oʻzgarmaydi.
 q2 = Telegram-bot buyurtma qilish qancha turadi?
 fa2 = Telegram-bot ishlab chiqish — narxnoma boʻyicha 15 000 ₽, muddat 1 kundan. Narxga arizalarni Google Jadvalga yuklash va har biri haqida bildirishnoma kiradi; CRM ulash — kamida 15 000 ₽.
 q3 = Ishlab chiqish muddatlari qanday?

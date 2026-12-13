@@ -78,7 +78,7 @@ pr-calc = Hai un'esigenza tua? <a href="/kalkulyator-stoimosti-sayta.html" style
 pk1h = Sito vetrina o landing
 pk1w = Un servizio o un prodotto. Il visitatore deve capire e scriverti.
 pk1t = 2–3 giorni
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start — una pagina, fino a 6 blocchi con il tuo testo
 pk1b = Standard — fino a 10 blocchi, quiz, scriviamo noi i testi
 pk1c = Premium — design unico, animazioni, integrazioni
@@ -183,7 +183,7 @@ r-src = Fonti:
 ey-f = Domande frequenti
 f-h = Cosa chiedono<br>prima di ordinare
 q1 = Quanto costa un sito?
-fa1 = Ogni sito ha tre livelli: sito vetrina o landing — 15 000, 22 000 o 32 000 ₽; sito aziendale — 25 000, 35 000 o 55 000 ₽; negozio online — 35 000, 50 000 o 80 000 ₽. I livelli cambiano per quantità di lavoro (numero di pagine, chi scrive i testi, quali funzioni); il design è su misura a ogni livello. La piattaforma — Tilda, WordPress o codice — non cambia il prezzo. Ogni sito include già Yandex Metrica con obiettivi e SEO di base. L'importo esatto si stabilisce dopo un breve brief, si fissa per iscritto e non cambia finché non cambia il lavoro.
+fa1 = Ogni sito ha tre livelli: sito vetrina o landing — 10 000, 22 000 o 32 000 ₽; sito aziendale — 25 000, 35 000 o 55 000 ₽; negozio online — 35 000, 50 000 o 80 000 ₽. I livelli cambiano per quantità di lavoro (numero di pagine, chi scrive i testi, quali funzioni); il design è su misura a ogni livello. La piattaforma — Tilda, WordPress o codice — non cambia il prezzo. Ogni sito include già Yandex Metrica con obiettivi e SEO di base. L'importo esatto si stabilisce dopo un breve brief, si fissa per iscritto e non cambia finché non cambia il lavoro.
 q2 = Quanto costa un bot Telegram?
 fa2 = Un bot Telegram costa 15 000 ₽ da listino, tempi da 1 giorno. Include l'invio delle richieste su Google Sheets e una notifica per ciascuna; integrazione CRM da 15 000 ₽.
 q3 = Quali sono i tempi?

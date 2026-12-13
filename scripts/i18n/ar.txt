@@ -78,7 +78,7 @@ pr-calc = لديك مهمة خاصة؟ <a href="/kalkulyator-stoimosti-sayta.htm
 pk1h = موقع تعريفي أو صفحة هبوط
 pk1w = خدمة أو منتج واحد. على الزائر أن يفهم ويراسلك.
 pk1t = 2–3 أيام
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start — صفحة واحدة حتى 6 أقسام بنصّك
 pk1b = Standard — حتى 10 أقسام، اختبار تفاعلي، نكتب النصوص نحن
 pk1c = Premium — تصميم فريد، حركة، تكاملات

@@ -12,7 +12,7 @@ h1a = Web siteleri ve online mağazalar, Telegram botları, <span class="nw">yap
 sub = Fiyat teklifini ve kesin süreyi ilk gün gönderiyoruz, ilerlemeyi her gün gösteriyoruz, 14 gün düzeltme — ücretsiz.
 proof = <a href="#works"><b>180+</b> canlı proje</a><a href="#reviews"><b>60+</b> yorum, ortalama 4,9</a><a href="#prices"><b>200</b> hizmet, tek fiyat listesi</a>
 cta1 = Talep bırakın
-cta2 = Hizmet fiyatları
+cta2 = Telegram'dan yazın
 qs0 = Hızlı başlangıç:
 qsg1 = Web siteleri
 qs1 = Web sitesi
@@ -77,7 +77,7 @@ pr-calc = Kendi işiniz mi var? <a href="/kalkulyator-stoimosti-sayta.html" styl
 pk1h = Kartvizit site ya da landing
 pk1w = Tek hizmet ya da ürün. Ziyaretçi anlamalı ve size yazmalı.
 pk1t = 2–3 gün
-pk1s = Start 15 000 · Standart 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standart 22 000 · Premium 32 000 ₽
 pk1a = Start — metninizle 6 bloğa kadar tek sayfa
 pk1b = Standart — 10 bloğa kadar, quiz, metinleri biz yazarız
 pk1c = Premium — özel tasarım, animasyon, entegrasyonlar
@@ -182,7 +182,7 @@ r-src = Kaynaklar:
 ey-f = SSS
 f-h = Sipariş öncesi<br>sorulanlar
 q1 = Bir web sitesi ne kadar tutar?
-fa1 = Her sitenin üç seviyesi var: kartvizit site ya da landing — 15 000, 22 000 veya 32 000 ₽; şirket sitesi — 25 000, 35 000 veya 55 000 ₽; online mağaza — 35 000, 50 000 veya 80 000 ₽. Seviyeler kapsamla ayrılır (sayfa sayısı, metinleri kimin yazdığı, hangi özellikler); tasarım her seviyede özeldir. Platform — Tilda, WordPress ya da kod — fiyatı değiştirmez. Her sitede hedefli Yandex Metrica ve temel SEO zaten vardır. Kesin tutar kısa bir brifin ardından belirlenir, yazılı olarak sabitlenir ve iş değişmedikçe değişmez.
+fa1 = Her sitenin üç seviyesi var: kartvizit site ya da landing — 10 000, 22 000 veya 32 000 ₽; şirket sitesi — 25 000, 35 000 veya 55 000 ₽; online mağaza — 35 000, 50 000 veya 80 000 ₽. Seviyeler kapsamla ayrılır (sayfa sayısı, metinleri kimin yazdığı, hangi özellikler); tasarım her seviyede özeldir. Platform — Tilda, WordPress ya da kod — fiyatı değiştirmez. Her sitede hedefli Yandex Metrica ve temel SEO zaten vardır. Kesin tutar kısa bir brifin ardından belirlenir, yazılı olarak sabitlenir ve iş değişmedikçe değişmez.
 q2 = Telegram botu ne kadar?
 fa2 = Telegram botu fiyat listesine göre 15 000 ₽, süre 1 günden itibaren. Taleplerin Google Tablolar'a aktarılması ve her biri için bildirim dahildir; CRM entegrasyonu en az 15 000 ₽.
 q3 = Süreler ne kadar?

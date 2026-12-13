@@ -78,7 +78,7 @@ pr-calc = ご自身の要件がありますか？<a href="/kalkulyator-stoimosti
 pk1h = 名刺サイト・LP
 pk1w = サービスや商品がひとつ。見た人が理解して問い合わせることが目的。
 pk1t = 2〜3日
-pk1s = Start 15 000 · Standard 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standard 22 000 · Premium 32 000 ₽
 pk1a = Start —— 1ページ、最大6ブロック、原稿はお客様
 pk1b = Standard —— 最大10ブロック、診断クイズ、原稿は当方で作成
 pk1c = Premium —— オリジナルデザイン、アニメーション、外部連携

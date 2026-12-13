@@ -85,7 +85,7 @@ pr-calc = Öz meseläňiz barmy? <a href="/kalkulyator-stoimosti-sayta.html" sty
 pk1h = Wizitka ýa-da lending
 pk1w = Bir hyzmat ýa-da önüm. Adam düşünmeli we ýazmaly.
 pk1t = 2–3 gün
-pk1s = Start 15 000 · Standart 22 000 · Premium 32 000 ₽
+pk1s = Start 10 000 · Standart 22 000 · Premium 32 000 ₽
 pk1a = Start — siziň tekstiňiz boýunça 6 bloka çenli bir sahypa
 pk1b = Standart — 10 bloka çenli, kwiz, tekstleri biz ýazýarys
 pk1c = Premium — üýtgeşik dizaýn, animasiýa, integrasiýalar
@@ -192,7 +192,7 @@ r-src = Çeşmeler:
 ey-f = Ýygy berilýän soraglar
 f-h = Sargytdan öň<br>näme soraýarlar
 q1 = Saýt işläp düzmek näçä düşýär?
-fa1 = Her saýtyň üç derejesi bar: wizitka ýa-da lending — 15 000, 22 000 ýa-da 32 000 ₽, kompaniýanyň saýty — 25 000, 35 000 ýa-da 55 000 ₽, onlaýn dükan — 35 000, 50 000 ýa-da 80 000 ₽. Derejeler göwrümi bilen tapawutlanýar (näçe sahypa, tekstleri kim ýazýar, haýsy funksiýalar), dizaýn her birinde özüniňki. Platforma — Tilda, WordPress ýa-da kod — bahany üýtgetmeýär. Her saýta maksatly Yandex Metrika we esasy SEO eýýäm girýär. Takyk möçber meseläni gysgaça anyklandan soň aýdylýar, ýazmaça berkidilýär we mesele üýtgemese üýtgemeýär.
+fa1 = Her saýtyň üç derejesi bar: wizitka ýa-da lending — 10 000, 22 000 ýa-da 32 000 ₽, kompaniýanyň saýty — 25 000, 35 000 ýa-da 55 000 ₽, onlaýn dükan — 35 000, 50 000 ýa-da 80 000 ₽. Derejeler göwrümi bilen tapawutlanýar (näçe sahypa, tekstleri kim ýazýar, haýsy funksiýalar), dizaýn her birinde özüniňki. Platforma — Tilda, WordPress ýa-da kod — bahany üýtgetmeýär. Her saýta maksatly Yandex Metrika we esasy SEO eýýäm girýär. Takyk möçber meseläni gysgaça anyklandan soň aýdylýar, ýazmaça berkidilýär we mesele üýtgemese üýtgemeýär.
 q2 = Telegram-bot sargyt etmek näçä düşýär?
 fa2 = Telegram-bot işläp düzmek — baha sanawy boýunça 15 000 ₽, möhleti 1 günden. Baha haýyşlary Google Tablisa ýüklemek we her biri barada habarnama girýär; CRM birikdirmek — azyndan 15 000 ₽.
 q3 = Işläp düzmegiň möhletleri nähili?
