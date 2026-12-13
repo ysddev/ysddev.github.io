@@ -12,7 +12,7 @@ h1a = Saytlar va internet-doʻkonlar, Telegram-botlar, <span class="nw">SI-assis
 sub = Smeta va aniq muddatni birinchi kuni yuboramiz, har kuni bosqichlarni koʻrsatamiz, 14 kunlik tuzatishlar — bepul.
 proof = <a href="#works"><b>180+</b> ish onlayn</a><a href="#reviews"><b>60+</b> sharh, baho 4,9</a><a href="#prices"><b>200</b> xizmat yagona narxnoma boʻyicha</a>
 cta1 = Ariza qoldirish
-cta2 = Telegramda yozing
+cta2 = 15 daqiqada bepul smeta
 qs0 = Tez boshlash:
 qsg1 = Saytlar
 qs1 = Sayt
