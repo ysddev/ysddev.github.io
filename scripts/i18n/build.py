@@ -212,8 +212,10 @@ def with_chrome(s, code):
 def localize(src, code, dirn, fb, ogl):
     d = load_dict(code)
     if fb == 'en' and code != 'en':  # чего нет в словаре — по-английски, а не по-русски
-        d = {**{k: v for k, v in load_dict('en').items() if not k.startswith('_')}, **load_ex('en', 'en', src), **d}
-    d = {**load_ex(code, fb, src), **d}  # словарь страницы важнее (короткие слова в шапке)
+        d = {**{k: v for k, v in load_dict('en').items() if not k.startswith('_')}, **load_ex('en', 'en', src),
+             **load_ex(code, fb, src), **d}
+    else:
+        d = {**load_ex(code, fb, src), **d}  # словарь страницы важнее (короткие слова в шапке)
     if code != 'ru':  # статьи только на русском: блок статей и ссылку «Статьи» на других языках не показываем
         s0 = src
         src = re.sub(r'<!--blog--><section id="blog">.*?</section>', '', src, count=1, flags=re.S)

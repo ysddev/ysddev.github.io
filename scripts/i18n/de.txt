@@ -89,7 +89,7 @@ pk-tag = Am häufigsten gewählt
 pk2h = Firmenwebsite
 pk2w = Mehrere Leistungen oder Bereiche. Sie sollen über die Suche gefunden werden.
 pk2t = 3–5 Tage
-pk2s = Start 25 000 · Standard 35 000 · Premium 55 000 ₽
+pk2s = Start 20 000 · Standard 35 000 · Premium 55 000 ₽
 pk2a = Start — bis zu 5 Seiten, jede für ihre Suchanfrage
 pk2b = Standard — bis zu 8 Seiten plus Online-Buchung und CRM
 pk2c = Premium — bis zu 15 Seiten, Blog, Kundenkonto
@@ -120,7 +120,7 @@ ad-tag = Am häufigsten gewählt
 ad2h = SEO
 ad2w = Damit man Sie in der Suche findet, ohne für jeden Klick zu zahlen.
 ad2t = ab 3 Monaten
-ad2s = Audit 12 000 · Keywords 12 000 · Betreuung ab 25 000 ₽/Monat
+ad2s = Audit 12 000 · Keywords 12 000 · Betreuung ab 20 000 ₽/Monat
 ad2a = SEO-Audit und Plan für den ersten Monat
 ad2b = Keyword-Recherche und Seiten für jede Anfrage
 ad2c = Texte, Meta-Tags, strukturierte Daten, Geschwindigkeit
@@ -162,7 +162,7 @@ cmr6 = Wem gehört die Website
 cmv61 = der Plattform: Zahlung gestoppt — Website offline
 cmv62 = Ihnen
 cmv63 = Ihnen: Domain, Hosting und Quellcode
-cm-n = Preise der Wettbewerber gerundet, nach ihren öffentlichen Seiten im September 2026 (russischer Markt). Eine Firmenwebsite kostet bei uns ab 25 000 ₽. Domain und Hosting laufen auf Ihren Namen und werden direkt beim Anbieter bezahlt — wir verlangen kein Abo.
+cm-n = Preise der Wettbewerber gerundet, nach ihren öffentlichen Seiten im September 2026 (russischer Markt). Eine Firmenwebsite kostet bei uns ab 20 000 ₽. Domain und Hosting laufen auf Ihren Namen und werden direkt beim Anbieter bezahlt — wir verlangen kein Abo.
 g1b = Entwurf vor der Zahlung
 g1s = Zuerst zeigen wir das Design der Startseite. Gefällt es nicht — trennen wir uns, Sie schulden nichts.
 g2b = Der Preis steigt nicht
@@ -183,7 +183,7 @@ r-src = Quellen:
 ey-f = FAQ
 f-h = Was vor der Bestellung<br>gefragt wird
 q1 = Was kostet eine Website?
-fa1 = Jede Website gibt es in drei Stufen: Visitenkarte oder Landingpage — 15 000, 22 000 oder 32 000 ₽; Firmenwebsite — 25 000, 35 000 oder 55 000 ₽; Onlineshop — 35 000, 50 000 oder 80 000 ₽. Die Stufen unterscheiden sich im Umfang (Anzahl der Seiten, wer die Texte schreibt, welche Funktionen); das Design ist auf jeder Stufe individuell. Die Plattform — Tilda, WordPress oder Code — ändert den Preis nicht. Jede Website enthält bereits Yandex Metrica mit Zielen und Basis-SEO. Der genaue Betrag wird nach einem kurzen Briefing genannt, schriftlich festgehalten und ändert sich nicht, solange sich die Aufgabe nicht ändert.
+fa1 = Jede Website gibt es in drei Stufen: Visitenkarte oder Landingpage — 15 000, 22 000 oder 32 000 ₽; Firmenwebsite — 20 000, 35 000 oder 55 000 ₽; Onlineshop — 35 000, 50 000 oder 80 000 ₽. Die Stufen unterscheiden sich im Umfang (Anzahl der Seiten, wer die Texte schreibt, welche Funktionen); das Design ist auf jeder Stufe individuell. Die Plattform — Tilda, WordPress oder Code — ändert den Preis nicht. Jede Website enthält bereits Yandex Metrica mit Zielen und Basis-SEO. Der genaue Betrag wird nach einem kurzen Briefing genannt, schriftlich festgehalten und ändert sich nicht, solange sich die Aufgabe nicht ändert.
 q2 = Was kostet ein Telegram-Bot?
 fa2 = Ein Telegram-Bot kostet laut Preisliste 15 000 ₽, Dauer ab 1 Tag. Inklusive Übertragung der Anfragen in eine Google-Tabelle und Benachrichtigung zu jeder; CRM-Anbindung ab 15 000 ₽.
 q3 = Wie lange dauert die Umsetzung?
@@ -336,3 +336,105 @@ cerr0 = Schreiben Sie, wie wir Sie erreichen: Telefon, E-Mail oder Social Media.
 ~Previous = Zurück
 ~Next = Weiter
 =Открыть проект ↗ = Projekt öffnen ↗
+qs29 = Pitch-Deck
+qs2 = Landingpage
+qs21 = Quiz
+qs12 = Logo
+=Яндекс Директ = Yandex Direct
+=Telegram-бот @ysd_dev_bot = Telegram-Bot @ysd_dev_bot
+=Позвонить: +7 909 098-27-37 = Anrufen: +7 909 098-27-37
+=Избранные работы = Ausgewählte Arbeiten
+=Сравнение: конструктор, веб-студия и YSD DEV = Vergleich: Baukasten, Webagentur und YSD DEV
+=Чьи отзывы показать = Wessen Bewertungen anzeigen
+=Услуги = Leistungen
+=Разборы цен = Preisanalysen
+=Работы онлайн = Arbeiten online
+=YSD DEV — на главную = YSD DEV — Startseite
+=Студия = Studio
+=Документы = Dokumente
+=Консультант = Assistent
+sl1 = Websites schlüsselfertig — ab 15 000 ₽
+sl2 = Onlineshop — 35 000 ₽
+sl3 = WordPress-Website — 20 000 ₽
+sl4 = Telegram-Bot nach Maß — 15 000 ₽
+sl5 = Umsetzung aus Figma — ab 15 000 ₽
+sl6 = Präsentationen nach Maß — ab 15 000 ₽
+sl7 = Landingpage schlüsselfertig — ab 15 000 ₽
+sl8 = Tilda-Website schlüsselfertig — 15 000 ₽
+sl9 = Firmenwebsite — 20 000 ₽
+sl10 = Website-Überarbeitung — ab 10 000 ₽
+sl11 = Unternehmenspräsentation — ab 15 000 ₽
+sl12 = Präsentation für Investoren — ab 15 000 ₽
+sl13 = Videopräsentation — ab 15 000 ₽
+sl14 = Chatbot für Unternehmen — 15 000 ₽
+sl15 = Was kostet eine Website — Preisanalyse
+sl16 = Website für Kosmetiksalons — ab 15 000 ₽
+sl17 = Website für Autowerkstätten — ab 15 000 ₽
+sl18 = Website für Bauunternehmen — ab 15 000 ₽
+sl19 = Bot für Terminbuchungen — 15 000 ₽
+sl20 = Präsentation für Ausschreibungen — ab 15 000 ₽
+sl21 = Visitenkarten-Website schlüsselfertig — 15 000 ₽
+sl22 = Produktkatalog-Website — ab 25 000 ₽
+sl23 = Website für Zahnarztpraxen — ab 15 000 ₽
+sl24 = Website für Kosmetikkliniken — ab 15 000 ₽
+sl25 = Website für Restaurants und Cafés — ab 15 000 ₽
+sl26 = Website für Fitnessclubs und Studios — ab 15 000 ₽
+sl27 = Website für Juristen und Anwälte — ab 15 000 ₽
+sl28 = Website für Hotels und Ferienanlagen — ab 15 000 ₽
+sl29 = Website für Wohnungsrenovierung — ab 15 000 ₽
+sl30 = Website für Möbel und Küchen nach Maß — ab 15 000 ₽
+sl31 = Website für Immobilienagenturen und Wohnprojekte — ab 15 000 ₽
+sl32 = Website für Kinderzentren und Schulen — ab 15 000 ₽
+sl33 = Website für Online-Schulen und Kurse — ab 15 000 ₽
+sl34 = Website für Barbershops — ab 15 000 ₽
+sl35 = Website für Bäckereien und Konditoreien — ab 15 000 ₽
+sl36 = Website für Transport und Logistik — ab 15 000 ₽
+sl37 = Website für Fahrschulen — ab 15 000 ₽
+sl38 = Website für Fahrzeugaufbereitung und Autowäsche — ab 15 000 ₽
+sl39 = Website für Medizinzentren und Kliniken — ab 15 000 ₽
+sl40 = Website für Tierarztpraxen — ab 15 000 ₽
+sl41 = Website für Psychologen und Coaches — ab 15 000 ₽
+sl42 = Website für Nachhilfelehrer und Dozenten — ab 15 000 ₽
+sl43 = Website für Reisebüros und Touren — ab 15 000 ₽
+sl44 = Website für Essenslieferung — ab 15 000 ₽
+sl45 = Website für Nagelstudios — ab 15 000 ₽
+sl46 = Website für Massage und Spa — ab 15 000 ₽
+sl47 = Website für Reinigungsfirmen — ab 15 000 ₽
+sl48 = Website für Reparaturservices — ab 15 000 ₽
+sl49 = Website für Produktion und Fabriken — ab 15 000 ₽
+sl50 = Website für Franchises — ab 15 000 ₽
+sl51 = Website für Designstudios und Agenturen — ab 15 000 ₽
+sl52 = Website für Buchhalter — ab 15 000 ₽
+sl53 = Website für Fenster und Decken — ab 15 000 ₽
+sl54 = Website für Blumenläden — ab 15 000 ₽
+sl55 = Website für Tanzstudios — ab 15 000 ₽
+sl56 = Website für Fotografen — ab 15 000 ₽
+sl57 = Website für Experten und Personal Brands — ab 15 000 ₽
+sl58 = Website für Selbstständige — ab 15 000 ₽
+sl59 = Einrichtung von Yandex Direct — ab 15 000 ₽
+ar1 = Was kostet eine Präsentation
+ar2 = Was kostet eine Landingpage
+ar3 = Was kostet ein Onlineshop
+ar4 = Was kostet eine Tilda-Website
+ar5 = Was kostet eine Visitenkarten-Website
+ar6 = Was kostet ein Telegram-Bot
+ar7 = Landingpage oder Website: der Unterschied
+ar8 = Was kostet ein Chatbot
+ar9 = Tilda oder WordPress
+ar10 = Was kosten Domain und Hosting
+ar11 = Was kostet die Website-Betreuung
+ar12 = Was zur Website-Erstellung gehört
+ar13 = Website per KI: was dabei herauskommt
+ar14 = Präsentation per KI: was dabei herauskommt
+ar15 = Was kostet eine Firmenwebsite
+ar16 = Was kostet eine WordPress-Website
+ar17 = Was kostet ein Website-Design
+ar18 = Was kostet ein Quiz
+ar19 = Was kostet eine Telegram Mini App
+ar20 = Website oder Telegram-Bot
+ar21 = Website oder Avito
+ar22 = Was kostet ein KI-Berater
+ar23 = Was kostet ein Website-Redesign
+ar24 = Was kostet ein Pitch-Deck
+ar25 = Was kostet eine Katalog-Website
+ar26 = Freelancer oder Webagentur
