@@ -26,14 +26,14 @@
     return s.replace(/\/мес|\/mo(?![a-z])/g, t('_mo')).replace(/\/ч(?![а-я])|\/h(?![a-z])/g, t('_h'));
   }
 
-  var K = 'ysd_country', c = null, tz = '';
-  try { c = localStorage.getItem(K); } catch (e) {}
+  // Страна = выбор в шапке (версия сайта): /kk/ — тенге, /uz/ — сумы и т. д. Отдельного выбора валюты нет.
+  // Русская версия: страна по часовому поясу (Казахстан, Узбекистан…), иначе Россия. Английская: еврозона или США.
+  var c = null, tz = '';
   try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-  if (!c || !M[CM[c] || c]) {
-    c = TZ[tz] || (/^Europe\/(Moscow|Kaliningrad|Samara|Volgograd|Saratov|Astrakhan|Ulyanovsk|Kirov|Simferopol)$/.test(tz) || /^Asia\/(Yekaterinburg|Omsk|Novosibirsk|Barnaul|Tomsk|Novokuznetsk|Krasnoyarsk|Irkutsk|Chita|Yakutsk|Khandyga|Vladivostok|Ust-Nera|Magadan|Sakhalin|Srednekolymsk|Kamchatka|Anadyr)$/.test(tz) ? 'RU' : null)
-      || (UL !== 'ru' && /^Europe\//.test(tz) && !/Kyiv|Kiev|Uzhgorod|Zaporozhye/.test(tz) ? 'EU' : null)
-      || (UL !== 'ru' && /^America\//.test(tz) ? 'US' : null) || LDEF[UL] || 'RU';
-  }
+  try { localStorage.removeItem('ysd_country'); } catch (e) {}
+  if (UL === 'ru') c = TZ[tz] || 'RU';
+  else if (UL === 'en') c = /^Europe\//.test(tz) && !/Moscow|Kyiv|Kiev|Minsk/.test(tz) ? 'EU' : 'US';
+  else c = LDEF[UL] || (TZ[tz] || 'US');
   if (CM[c]) c = CM[c];
   if (!M[c]) c = UL === 'ru' || (window.__FB || 'ru') === 'ru' ? 'RU' : 'US';
   function mk() { return M[CM[c] || c]; }
@@ -140,26 +140,30 @@
     });
   }
 
-  /* выбор страны — под описанием цен */
+  /* страна цен — подпись под описанием цен; меняется выбором версии сайта в шапке */
+  var CHG = { ru: 'сменить', en: 'change', tg: 'иваз кардан', uz: 'oʻzgartirish', kk: 'өзгерту', ky: 'өзгөртүү', az: 'dəyişmək',
+    hy: 'փոխել', tr: 'değiştir', de: 'ändern' };
   function ui() {
     var host = document.querySelector('#prices [data-i="pr-l"]') || document.querySelector('#prices .lead');
-    if (!host || document.getElementById('ctySel')) return;
-    var box = document.createElement('label');
+    if (!host || document.getElementById('ctyNow')) return;
+    var box = document.createElement('p');
     box.className = 'cty r in';
-    box.innerHTML = '<span></span><select id="ctySel"></select>';
-    box.firstChild.textContent = t('_cty');
-    var sel = box.lastChild;
-    ORDER.forEach(function (k) {
-      var o = document.createElement('option'); var mm = M[CM[k] || k];
-      o.value = k; o.textContent = cname(k) + ' · ' + mm[0]; if (k === c) o.selected = true; sel.appendChild(o);
+    box.id = 'ctyNow';
+    var mm = mk();
+    box.innerHTML = '<span></span><b></b><button type="button"></button>';
+    box.children[0].textContent = t('_cty');
+    box.children[1].textContent = cname(CM[c] ? CM[c] : c) + ' · ' + mm[0];
+    var btn = box.children[2];
+    btn.textContent = CHG[UL] || CHG.en;
+    btn.addEventListener('click', function () {
+      var lb = document.getElementById('langBtn');
+      if (lb) { try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) {} setTimeout(function () { lb.click(); lb.focus(); }, 250); }
     });
-    if (!M[c] && !CM[c]) sel.value = 'RU';
-    sel.addEventListener('change', function () { c = sel.value; mark(); try { localStorage.setItem(K, c); } catch (e) {} apply(document.body); });
     host.parentNode.insertBefore(box, host.nextSibling);
   }
   var st = document.createElement('style');
   st.textContent = '.cty{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 0;font-size:14px;color:var(--dim,#8a8a8a)}' +
-    '.cty select{-webkit-appearance:none;appearance:none;background:#0d0d10 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2710%27 height=%276%27%3E%3Cpath d=%27M1 1l4 4 4-4%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%271.5%27/%3E%3C/svg%3E") no-repeat right 14px center;color:#fff;border:1px solid var(--line,rgba(255,255,255,.14));border-radius:999px;padding:9px 36px 9px 16px;font:inherit;font-size:14px;max-width:100%}.cty select option{color:#000;background:#fff}';
+    '.cty b{color:#fff;font-weight:600}.cty button{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.cty button:hover{color:#fff}';
   document.head.appendChild(st);
 
   function start() {
