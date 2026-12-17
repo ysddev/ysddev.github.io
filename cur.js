@@ -17,13 +17,15 @@
     'Europe/Madrid': 'ES', 'Europe/Rome': 'IT', 'Europe/Lisbon': 'PT' };
   var LDEF = { ru: 'RU', en: 'US', tg: 'TJ', uz: 'UZ', kk: 'KZ', ky: 'KG', az: 'AZ', hy: 'AM', tr: 'TR', de: 'DE' };
   var UL = window.__UL || 'ru', D = window.__EN || {};
-  var RUS = { _cty: 'Цены для страны:', _eu: 'Еврозона', _mo: '/мес', _h: '/ч' };
-  var ENS = { _cty: 'Prices for:', _eu: 'Eurozone', _mo: '/mo', _h: '/h' };
+  var RUS = { _cty: 'Цены для страны:', _eu: 'Еврозона', _mo: 'мес', _h: 'ч' };
+  var ENS = { _cty: 'Prices for:', _eu: 'Eurozone', _mo: 'mo', _h: 'h' };
   function t(k) { return UL === 'ru' ? RUS[k] : (D[k] || ENS[k]); }
   var FROM = D['~от '] || D['~from '] || 'from ';
   function sfx(s) {
     if (UL === 'ru') return s;
-    return s.replace(/\/мес|\/mo(?![a-z])/g, t('_mo')).replace(/\/ч(?![а-я])|\/h(?![a-z])/g, t('_h'));
+    // 17.12: без «/» в начале строк — Google принимал «/Monat», «/h» за адреса страниц и писал 404
+    var sl = String.fromCharCode(47), unit = function (k) { var v = String(t(k) || ''); return v.charAt(0) === sl ? v : sl + v; };
+    return s.replace(/\/мес|\/mo(?![a-z])/g, unit('_mo')).replace(/\/ч(?![а-я])|\/h(?![a-z])/g, unit('_h'));
   }
 
   // Страна = выбор в шапке (версия сайта): /kk/ — тенге, /uz/ — сумы и т. д. Отдельного выбора валюты нет.
