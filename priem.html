@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Приём заявок RedRitmo</title></head><body><script>
+/* Мост для формы на redritmo.com: принимает заявку от нашей страницы и передаёт её в приём заявок студии (Яндекс Облако, серверы в России). Ничего не хранит. */
+(()=>{const S='https://redritmo.com',U='https://functions.yandexcloud.net/d4e4uknrrn8stvorhfin';
+if(parent===window){location.replace(S+'/');return}
+addEventListener('message',async e=>{
+ if(e.origin!==S||e.source!==parent||!e.ports[0]||!e.data||e.data.t!=='rr-lead')return;
+ const p=e.ports[0],d=e.data.b||{},s=(k,n)=>String(d[k]||'').slice(0,n);let ok=false;
+ try{const b={text:s('text',3000),name:s('name',80),contact:s('contact',120),details:s('details',2500),page:s('page',300),ptitle:s('ptitle',160),consent:d.consent===true};
+  if(b.contact.length>3&&b.consent){const r=await fetch(U,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',body:JSON.stringify(b)});ok=r.ok&&(await r.json()).ok===true}}catch{}
+ p.postMessage({ok})});
+parent.postMessage('rr-ready',S)})();
+</script></body></html>
