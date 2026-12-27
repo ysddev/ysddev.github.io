@@ -1,5 +1,5 @@
-Contact: mailto:ysddev@yandex.ru
-Contact: https://t.me/ysddev
+Contact: mailto:hello@redritmo.com
+Contact: https://t.me/redritmo
 Expires: 2027-09-30T00:00:00.000Z
 Preferred-Languages: ru, en
-Canonical: https://ysddev.com/.well-known/security.txt
+Canonical: https://redritmo.com/.well-known/security.txt

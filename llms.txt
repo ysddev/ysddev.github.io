@@ -1,4 +1,4 @@
-# YSD DEV теперь RedRitmo
+# RedRitmo
 
-Студия сменила название и сайт. Все услуги, цены, проекты и контакты: https://redritmo.com/
+Все услуги, цены, проекты и контакты студии: https://redritmo.com/
 Справка для ассистентов: https://redritmo.com/llms.txt
