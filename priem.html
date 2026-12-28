@@ -1,12 +1,18 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Приём заявок RedRitmo</title></head><body><script>
-/* Мост для формы на redritmo.com: принимает заявку от нашей страницы и передаёт её в приём заявок студии (Яндекс Облако, серверы в России). Ничего не хранит. */
-(()=>{const S='https://redritmo.com',U='https://functions.yandexcloud.net/d4e4uknrrn8stvorhfin';
-if(parent===window){location.replace(S+'/');return}
-addEventListener('message',async e=>{
- if(e.origin!==S||e.source!==parent||!e.ports[0]||!e.data||e.data.t!=='rr-lead')return;
- const p=e.ports[0],d=e.data.b||{},s=(k,n)=>String(d[k]||'').slice(0,n);let ok=false;
- try{const b={text:s('text',3000),name:s('name',80),contact:s('contact',120),details:s('details',2500),page:s('page',300),ptitle:s('ptitle',160),consent:d.consent===true};
-  if(b.contact.length>3&&b.consent){const r=await fetch(U,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',body:JSON.stringify(b)});ok=r.ok&&(await r.json()).ok===true}}catch{}
- p.postMessage({ok})});
-parent.postMessage('rr-ready',S)})();
-</script></body></html>
+<!doctype html>
+<html lang="ru">
+<!--RR-MOVED-->
+<head>
+<meta charset="utf-8">
+<title>Приём заявок RedRitmo — RedRitmo</title>
+<link rel="canonical" href="https://redritmo.com/">
+<meta name="robots" content="noindex, follow">
+<meta http-equiv="refresh" content="0; url=https://redritmo.com/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;background:#171215;color:#fff9f5;display:grid;place-items:center;height:100vh;margin:0;text-align:center}a{color:#ff6b7c}</style>
+</head>
+<body>
+<p>Студия YSD DEV теперь называется <b>RedRitmo</b>.</p>
+<p>Страница переехала: <a href="https://redritmo.com/">Приём заявок RedRitmo</a></p>
+<script>location.replace('https://redritmo.com/');</script>
+</body>
+</html>
